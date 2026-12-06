@@ -1,0 +1,9 @@
+{
+	"new_cassidy_dialogue": "true",
+	
+	"molten_freddy": [["Oh... that's... that's really messed up... What are you?", "Toy Chica"]],
+	"circus_baby": [["_skip"], ["What? Wait, I didn't say anything about-", "Toy Chica"]],
+	"animdude": [["...Uh, hey?", "Toy Chica"], ["TOY CHICA!?", "Animdude"], ["...Uh ...yes?", "Toy Chica"], ["Huh... okay.", "Animdude"]],
+	"popgoes": [["I never heard of that one...", "Toy Chica"]],
+	"rodney": [["Really? I've never heard of ya.", "Toy Chica"]]
+}

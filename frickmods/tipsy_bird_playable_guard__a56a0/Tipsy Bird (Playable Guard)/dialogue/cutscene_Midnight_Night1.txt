@@ -1,0 +1,38 @@
+{"DIALOGUE":
+	[
+		["Phew, that was oddly stressful as a first night...", "Tipsy Bird"],
+		["_skip"],
+		["Now I can go back to my home sweet home, and-.", "Tipsy Bird"],
+		["_delay", 120],
+		["_func", [["playSound", "sfxPhoneRing", 10, true]]],
+		["...Who's calling at this hour?", "Tipsy Bird"],
+		["_func",
+			[
+				["stopSound", "sfxPhoneRing"],
+				["playSound", "sfxPhonePickup", 10, false]
+			]
+		],
+		["_delay", 120],
+		
+		["Ring ring! Hey, is this stupid thing on?", "The Boss"],
+		["_func", [["playMusic", "musMidnight_TheBoss", 0.5]]],
+		["Hey, stooge! Great work tonight or whatever.", "The Boss"],
+		["Big news! Your good-for-nothing coworker isn't picking up his calls, so it looks like you get to work overtime!", "The Boss"],
+		["Overtime? Sure, I can handle that.", "Tipsy Bird"],
+		["Wahahahaha! I knew I could count on you!", "The Boss"],
+		["Anyway, go to the address I sent you! Some chump will explain the rest when you get there.", "The Boss"],
+		["Good luck or whatever!", "The Boss"],
+		["_skip", true],
+		["Alright, I will head there in no-.", "Tipsy Bird"],
+		["_delay", 120],
+		["_func",
+			[
+				["stopSound", "musMidnight_TheBoss"],
+				["playSound", "sfxPhonePickup", 10, false]
+			]
+		],
+		
+		["This guy seems nice! I should tel him about Jr's, if he ever calls me again.", "Tipsy Bird"],
+		["_func", [["salvage"]]]
+	]
+} 

@@ -1,0 +1,38 @@
+{"DIALOGUE":
+	[
+		["Mweheheheh! Nobody suspected a thing!", "Vanny"],
+		["_skip"],
+		["Now it's time to go back home, and-.", "Vanny"],
+		["_delay", 120],
+		["_func", [["playSound", "sfxPhoneRing", 10, true]]],
+		["Oh! It's the boss!", "Vanny"],
+		["_func",
+			[
+				["stopSound", "sfxPhoneRing"],
+				["playSound", "sfxPhonePickup", 10, false]
+			]
+		],
+		["_delay", 120],
+		
+		["Ring ring! Hey, is this stupid thing on?", "The Boss"],
+		["_func", [["playMusic", "musMidnight_TheBoss", 0.5]]],
+		["Hey, stooge! Great work tonight or whatever.", "The Boss"],
+		["Big news! Your good-for-nothing coworker isn't picking up his calls, so it looks like you get to work overtime!", "The Boss"],
+		["Overtime? But, uhhh... I was just to-", "Vanny"],
+		["Bah, quit your whining! You're still getting paid for this, you know.", "The Boss"],
+		["Go to the address I sent you! Some chump will explain the rest when you get there.", "The Boss"],
+		["Good luck or whatever!", "The Boss"],
+		["_skip", true],
+		["Wait! A Freddy's loca-", "Vanny"],
+		["_delay", 120],
+		["_func",
+			[
+				["stopSound", "musMidnight_TheBoss"],
+				["playSound", "sfxPhonePickup", 10, false]
+			]
+		],
+		
+		["This 'Boss' guy is just helping me with my plan! Mwheheheheh! What an idiot!", "Vanny"],
+		["_func", [["salvage"]]]
+	]
+} 

@@ -1,0 +1,3 @@
+[
+	[ "HAHA! T-T-TAKE THAT, you, s-s-s...", 0], ["Stupid pieces of...SCRAP METAL!", 3.1]
+]

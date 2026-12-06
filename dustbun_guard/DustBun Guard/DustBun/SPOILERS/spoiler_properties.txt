@@ -1,0 +1,9 @@
+{
+	"new_cassidy_dialogue": "true",
+	
+	"molten_freddy": [["EEEK!!! WHAT THE HELL ARE YOU?!", "DustBun"]],
+	"circus_baby": [["_skip"], ["No! I didn't say I wanted to-", "DustBun"]],
+	"animdude": [["...Uhm, hi?", "DustBun"], ["Nice costume!", "Animdude"], ["...Thanks?", "DustBun"]],
+	"popgoes": [["If I did, would that make you myPOPGOES?", "DustBun"]],
+	"rodney": [["...You do look familiar...but I don't seem to remember you?", "DustBun"]]
+}

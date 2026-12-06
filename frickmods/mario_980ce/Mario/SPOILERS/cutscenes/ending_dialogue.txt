@@ -1,0 +1,1 @@
+{"DIALOGUE":["The software was closed because an error occurred.","Go to support.nintendo.com for more information."],"FIRST_PERSON":"true","PHOTO_CAPTION":"After his last shift, Mario decided to continue his adventures as if nothing had happened."} 

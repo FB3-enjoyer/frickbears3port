@@ -1,0 +1,43 @@
+{
+	"player_height": 48,
+	"player_sneak_height": 16,
+	"ability": 16,
+	
+	"theme_intro": ["musIntro.ogg", 1],
+	"theme_game_over": ["sfxGameOver.ogg", 1],
+	"theme_victory": ["sfxVictory.ogg", 1],
+	"theme_victory_night5": ["sfxVictory5.ogg", 1],
+	"theme_victory_night6": ["sfxVictory6.ogg", 1],
+	
+	"music_player":
+	[
+		["Tipsy Bird - Guard Introduction", "musIntro.ogg", 50, "Smashing Windshields", "FNaF 6: Pizzeria Simulator", [33.0755, 69.6519]],
+		["Tipsy Bird - Game Over", "sfxGameOver.ogg", 100, "Game Over", "Wario World"],
+		["Tipsy Bird - 6 A.M.", "sfxVictory.ogg", 150, "Stage Clear", "Wario World"],
+		["Tipsy Bird - 6 A.M. (Night 5)", "sfxVictory5.ogg", 200, "Gold Satue Clear", "Wario World"],
+		["Tipsy Bird - 6 A.M. (Night 6)", "sfxVictory6.ogg", 300, "Best Ending", "Wario World"]
+	],
+
+	"maze_rules_poster": [["...I'm not gonna ask why that fourth one was added...", "Tipsy Bird"]],
+	"maze_newspaper_1": [["...Cool.", "Tipsy Bird"]],
+	"maze_newspaper_2": [["...Since when can robots do that?", "Tipsy Bird"]],
+	"maze_newspaper_3": [["...The name's a little bit funny.", "Tipsy Bird"]],
+	
+	"upgrade_cadet_story": [["Oh this takes me back to when my mom Always told me this story.", "Tipsy Bird"],
+		["THIS IS THE SECOND TIME SOMEONE INTERUPTED MY STORY!", "Upgrade Cadet"],
+		["S-second? Who was the first if I may ask?", "Tipsy Bird"],
+		["NOT IN THE MOOD OF SAYING IT!", "Upgrade Cadet"],
+		["O-ok...keep going with the story...", "Tipsy Bird"]],
+	"withered_bonnie": "pollo grueso",
+	"bb_quiz_answer": "Kicked out",
+	"helpy": [["Who made you think I was gonna-.", "Tipsy Bird"]],
+	"psy_friend_fredbear_house": [["...I'm sorry but this seems like someone's house...", "Tipsy Bird"]],
+	"dreadbear": [["YOU! BIRD WOMAN!", "Dreadbear"]]
+
+"fld_parameters": {
+  "boosted_shops": [11],
+  "shop_discount": 1,
+  "power_rate": 0
+}
+
+}

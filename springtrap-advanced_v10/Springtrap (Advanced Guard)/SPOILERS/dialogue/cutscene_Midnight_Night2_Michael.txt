@@ -1,0 +1,72 @@
+{"DIALOGUE":
+	[
+		["...Is that?", "Springtrap"],
+		["_func",
+			[
+				["addActor", 1, "sTalksprites_Michael"], 
+				["playMusic", "musMidnight_Michael", 1], 
+				["fadeMusic", "musMidnight_Michael", 1, 0]
+			]
+		],
+		
+		["Pardon me, but...", "Hooded Man"],
+		["_func", [["setActor", 0]]],
+		["...", "Hooded Man"],
+		["_func", [["setActor", 3]]],
+		["...You!", "Hooded Man"],
+		["(ugh, Michael...)", "Springtrap"],
+		["Nice to see you again...", "Springtrap"],
+		["You have some nerve showing your face here again...", "Michael"],
+		["Now, Is that any way to talk to your own father like that?", "Springtrap"],
+		["I returned from that wretched loacation, and this is how I am greeted...?", "Springtrap"],
+		["...I guess 'They' haven't properly straighten you out yet.", "Springtrap"],
+		["_func", [["setActor", 0]]],
+		["I don't know what you're planning this time, father...", "Michael"],
+		["_func", [["setActor", 3]]],
+		["But, I won't let you have your way...", "Hooded Man"],
+		["Oh yeah? Why's that?.", "Springtrap"],
+		["_func", [["setActor", 0]]],
+		["Because...", "Michael"],
+		["_func", [["setActor", 1]]],
+		["I managed to take this from you.", "Michael"],
+		["Out from his dingy sweater, Michael presents something familiar...", ""],
+		["...It's that Freddy mask you pried from the puppet's hands last night!", ""],
+		["That Mask! How did you-?!", "Springtrap"],
+		["_func", [["setActor", 2]]],
+		["You were right about one thing, father...", "Michael"],
+		["_func", [["setActor", 3]]],
+		["I am not as important as 'them'.", "Michael"],
+		["...(Guess you're a lot more spoiled than I thought.)", "Springtrap"],
+		
+		["_func", [["setActor", 2]]],
+		["...Regardless.", "Michael"],
+		["_func", [["setActor", 5]]],
+		["I just couldn't help but wonder how you managed to get this...", "Michael"],
+		["I could wonder just the same about you.", "Springtrap"],
+		["but you should know, that mask does not belong to you.", "Springtrap"],
+		["_func", [["setActor", 4]]],
+		["Neither does it belong to you...", "Michael"],
+		["Hey, As the old saying goes:", "Springtrap"],
+		["'Finders Keepers'...", "Springtrap"],
+		["_func", [["setActor", 5]]],
+		["...", "Michael"],
+		["...Fine", "Michael"],
+		["_func", [["setActor", 0]]],
+		["But whatever you plan to do...", "Michael"],
+		["_func", [["setActor", 3]]],
+		["You better keep your hands off of those masks...", "Michael"],
+		["They don't belong to you...", "Michael"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Michael", 0, 1000]
+			]
+		],
+		
+		["...And, just as suddenly as he appeared, the mysterious hooded man disappeared into the darkness.", ""],
+		["...That brat.", "Springtrap"],
+		["I don't know what's he hiding from me, but I will find out eventually...", "Springtrap"],
+		["For now, I have bigger fish to fry...", "Springtrap"],
+		["_func", [["salvage"]]]
+	]
+} 

@@ -1,0 +1,19 @@
+{"DIALOGUE":
+	[
+        ["Thank you for the ride! Though, um...", "Jeremy"],
+        ["...This boat's wood seems kinda...rotty. Have you had it for a long time?", "Jeremy"],
+        ["Much longer than you would think.", "Old Man"],
+        ["I could help you fix it, if you wanted? You kinda just need to chisel it out and replace it with new timber!", "Jeremy"],
+        ["Well, unless you can get your hands on some epoxy. Not sure where we'd get that around here though...", "Jeremy"],
+        ["The rotting wood is of no concern, I assure you. I'll replace it as I have many times before.", "Old Man"],
+        ["...Though your advice does not go unheeded. I hadn't taken you for the nautical sort.", "Old Man"],
+        ["Oh, my dad took me out on a lot of fishing trips when I was younger! But gosh, I haven't gone on one in...how many years now?", "Jeremy"],
+        ["He showed me how to repair stuff like that, and I even got to help a few times!", "Jeremy"],
+        ["...But we had to get rid of our boat eventually, I think just because it was so old.", "Jeremy"],
+        ["Actually, for the past few years he's been trying to save up for a big boat... One our friends and family can come out on!", "Jeremy"],
+        ["...And I really hope he manages to make it work, because it actually feels really nice to be back on a boat, heheh.", "Jeremy"],
+        ["...Hearing that brings great joy to these old bones, Jeremy. ...Even if my face may not show it.", "Old Man"],
+        ["If you will indulge an old fool, might I impart some fishing wisdom before you go?", "Old Man"],
+        ["I can't guarantee I haven't heard it, but sure!", "Jeremy"],
+	]
+} 

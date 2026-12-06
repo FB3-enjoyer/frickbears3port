@@ -1,0 +1,33 @@
+{"DIALOGUE":
+	[
+		["Uh... I'm not really the best person to talk about this sort of stuff really...", "Toy Chica"],
+		["But, uh... Hey...", "Toy Chica"],
+		["I understand uncertainty is scary. Not knowing what's coming next.", "Toy Chica"],
+		["But I know you and your friends are strong. Trust me, I've spent several nights locked in a building with y'all!", "Toy Chica"],
+		["So I know you can face whatever comes next.", "Toy Chica"],
+		["Whether its nothing at all, or a whole new life afterwards...", "Toy Chica"],
+		["...", "Toy Chica"],
+		["But whatever it is that comes after death, you have face it...", "Toy Chica"],
+		["For your own sake.", "Toy Chica"],
+		["And that's not a decision you can make for your friends either.", "Toy Chica"],
+		["...But, after all that I did...", "Cassidy"],
+		["...Would they even st-still want to be my friends anymore?", "Cassidy"],
+		["...", "Toy Chica"],
+		["Maybe they'll wait for you on the other side, maybe not.", "Toy Chica"],
+		["You'll never know until you let go and cross to the other side.", "Toy Chica"],
+		["I...", "Cassidy"],
+		["...", "Cassidy"],
+		["...You're right.", "Cassidy"],
+		["It...it isn't right to keep them all down here.", "Cassidy"],
+		["...It isn't right to keep myself down here.", "Cassidy"],
+		["Whatever's there for us after everything's over...they're still my friends. At least, I still believe that...", "Cassidy"],
+		["...Still, I...I don't like saying goodbye.", "Cassidy"],
+		["I'll...I'll see you again someday, won't I?", "Cassidy"],
+		["Probably not, being an animatronic and all that, you know?", "Toy Chica"],
+		["...Haha, yeah...", "Cassidy"],
+		["...", "Cassidy"],
+		["But Hey! For this short time, while we're here together...", "Toy Chica"],
+		["Why don't I keep you company as we head out?", "Toy Chica"],
+		["Okay...", "Cassidy"]
+	]
+}

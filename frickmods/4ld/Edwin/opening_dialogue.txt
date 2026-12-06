@@ -1,0 +1,1 @@
+{"DIALOGUE":["Name's Edwin Murray. Used to run Murray's Costume Manor, back when things were... Well, simpler.","Spent most of my life building and fixing machines. Can't say I've ever been particularly good at much else.","Ah, well. No use thinking about the past. Just gotta keep my hands busy and get through the night.","...","Right. Let's get to work."],"FIRST_PERSON":"true"}

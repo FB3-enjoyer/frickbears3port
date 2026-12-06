@@ -1,0 +1,22 @@
+{
+	"GENERIC":
+	[
+		["Oh, sweet! Thank you! I really needed this.", "Toy Chica"],
+		["Now, come on! Lets get outta this tower.", "Toy Chica"],
+	],
+	"Vanessa":
+	[
+		["Why, thank you! How sweet!", "Toy Chica"],
+		["...", "Vanessa"],
+		["... What?", "Toy Chica"],
+		["You don't... remember me?", "Vanessa"],
+		["Should I? I don't think I've seen you from anywhere...", "Toy Chica"],
+		["You don't remember attacking me or anything?", "Vanessa"],
+		["What? I never attacked anyone! If anything, animatronics have been attacking ME!", "Toy Chica"],
+		["Huh... alright... Must've confused you for someone else...", "Vanessa"],
+		["It happens, not the first time someone confused me for a different Toy Chica. Heehee!", "Toy Chica"],
+		["Anyways, how about I help you out of this tower?", "Toy Chica"],
+		["Oh! Thanks, appreciated.", "Vanessa"],
+	],
+
+} 

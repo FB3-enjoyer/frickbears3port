@@ -1,0 +1,32 @@
+{"DIALOGUE":
+	[
+		["...Listen...Cassidy, was it?", "Vanny"],
+		["I have no idea how it feels being here for such a long time.", "Vanny"],
+		["I don't know what's on the other side, if that makes you happy...", "Vanny"],
+		["...But...whatever you face in there, it would be better than spending an eternity in here.", "Vanny"],
+		["I've been working here just as a cover up for my 'evil plan'...But I assume it's not as worse as being trapped here...", "Vanny"],
+		["...But, hey! You aren't alone! Your friends will go with you!", "Vanny"],
+		["...But, after all that I did...", "Cassidy"],
+		["...Would they even st-still want to be my friends anymore?", "Cassidy"],
+		["I...", "Vanny"],
+		["...", "Vanny"],
+		["...I can't say it for sure...", "Vanny"],
+		["But you still care for them, yeah? I feel like they deserve better than staying in a place like this.", "Vanny"],
+		["I'm sure they'll be mad at you at first, but they'll need some time.", "Vanny"],
+		["Just work on yourself to become a better person, alright? I did the same during this week.", "Vanny"],
+		["Trust me, Cassidy. As long as you have someone out there to keep fighting for...that's all you need.", "Vanny"],
+		["You gotta do what's best for your friends.", "Vanny"],
+		["I...", "Cassidy"],
+		["...", "Cassidy"],
+		["...You're right.", "Cassidy"],
+		["It...it isn't right to keep them all down here.", "Cassidy"],
+		["...It isn't right to keep myself down here.", "Cassidy"],
+		["Whatever's there for us after everything's over...they're still my friends. At least, I still believe that...", "Cassidy"],
+		["...Still, I...I don't like saying goodbye.", "Cassidy"],
+		["I'll...I'll see you again someday, won't I?", "Cassidy"],
+		["I hope too see you again. Maybe not too soon after all you did.", "Vanny"],
+		["That aside, take care of yourself, Cassidy, alright?", "Vanny"],
+		["...Haha, yeah...", "Cassidy"],
+		["It's...", "Cassidy"]
+	]
+}

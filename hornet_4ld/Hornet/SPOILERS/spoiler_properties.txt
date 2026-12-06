@@ -1,0 +1,9 @@
+{
+	"new_cassidy_dialogue": "true",
+	
+	"molten_freddy": [["This one is... seems barely functional.", "Hornet"]],
+	"circus_baby": [["_skip"], ["Wait a moment, I didn't-", "Hornet"]],
+	"animdude": [["...Greetings.", "Hornet"], ["Nice dress.", "Animdude"], ["It's not... Nevermind.", "Hornet"]],
+	"popgoes": [["...", "Hornet"]],
+	"rodney": [["...Big name? I've never heard of you.", "Hornet"]]
+}

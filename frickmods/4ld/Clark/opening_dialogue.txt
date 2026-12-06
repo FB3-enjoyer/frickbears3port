@@ -1,0 +1,1 @@
+{"DIALOGUE":["Name's Clark Fixy. Used to work for Fazbear's, back when things were... Well, better.","Been a while since I've worked a night shift. Can't say I've missed 'em.","Ah, well. Just gotta keep an eye on the equipment, make a few repairs if anything breaks. Simple enough.","...","Right. Let's get this over with."],"FIRST_PERSON":"true"}

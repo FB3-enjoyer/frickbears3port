@@ -1,0 +1,6 @@
+{
+	"FULL_NAME": "Jeremy Fitzgerald",
+	"DEV_NOTES": "The decision to make his face wrapped in bandages was meant to be a funny little homage to the fact that of all three Jeremies we know of in FNaF canon, two of them are directly known for some sort of facial injury.",
+	"DESCRIPTION": "Jeremy's always gotten the short end of the stick in life - although you'd have a hard time getting him to believe that. Despite how much bad luck seems to magnetize itself towards him, his cheery demeanor remains unbreakable. Through every scar, scrape, scare and scalding hot cup of coffee splattered across his face, he always looks forward to tomorrow, hoping it'll finally be the day where everything goes right. Will he ever get a break...?",
+	"VACredit": "G-Zone"
+} 

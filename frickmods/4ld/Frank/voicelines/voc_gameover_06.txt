@@ -1,0 +1,3 @@
+[
+	[ "Ugh, let me get out of this chair." , 0 ], [ "My buttcheeks's warm." , 3.1 ]
+]

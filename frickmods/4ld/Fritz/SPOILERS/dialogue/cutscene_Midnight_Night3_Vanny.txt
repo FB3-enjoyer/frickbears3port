@@ -1,0 +1,58 @@
+{"DIALOGUE":
+	[
+		["...Ah! Her again.", "Fritz"],
+		["_func",
+			[
+				["addActor", 1, "sTalksprites_Vanny"], 
+				["playMusic", "musMidnight_Vanny", 1], 
+				["fadeMusic", "musMidnight_Vanny", 1, 0]
+			]
+		],
+		
+		["Well, well, well! Look at you, you little lunatic! You actually pulled through!", "White Rabbit"],
+		["_func", [["setActor", 2]]],
+		["Mweeheehee, I was honestly expecting you to flake on me... I guess you must be some sorta masochist, huh?", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["Don't worry, don't worry... I like that about you.", "White Rabbit"],
+		["Hm? Oh! OH! No, no. Not a masochist. It's a cerebral thing.", "Fritz"],
+		["_func", [["setActor", 0]]],
+		["Ah, of course! Anyway, now that", "White Rabbit"],
+		["Blunt force trauma. I tried starting an animatronic fighting ring right after my shift yesterday.", "Fritz"],
+		["Didn't work out. Did NOT work out.", "Fritz"],
+		["_func", [["setActor", 2]]],
+		["_skip"],
+		["...You did", "White Rabbit"],
+		["So much oil. Not motor oil, mind you - OLIVE oil.", "Fritz"],
+		["See, we would lather the animatronics to prevent any foul play. Head to toe, mech to suit. ...Sorry, endoskeleton.", "Fritz"],
+		["I don't know why they use that term. Techncially it's incorrect.", "Fritz"],
+		["But when BB's on the top rope and Foxy's seconds from that Pirate's Cove in the sky, you don't really worry about stuff like that, y'know?", "Fritz"],
+		["_skip"],
+		["_func", [["setActor", 4]]],
+		["How did you even", "White Rabbit"],
+		["Anyways, we - I keep saying we, but it was actually just myself. See, I needed a referee, but nobody responded to my recruitment posters.", "Fritz"],
+		["Decided to just do the job myself, seeing as I was the only one who knew the rules...and how to resuscitate a mechanized mammal.", "Fritz"],
+		["_skip"],
+		["It was a grudge match between Chica and a cupcake plush I taped onto my cousin's fancy vacuum. She went for the piledriver. but she-", "Fritz"],
+		["_func", [["setActor", 2]]],
+		["Okay, okay, hang on.", "White Rabbit"],
+		["_func", [["setActor", 4]]],
+		["...You found Lefty, right? The black bear one?", "White Rabbit"],
+		["Oh? Oh, yep. It's up in the vents somewhere.", "Fritz"],
+		["_func", [["setActor", 0]]],
+		["Ah, alright! That's all I needed to hear.", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["Well, I hate to leave so soon, but I have, uh...stuff! Stuff I need to attend to!", "White Rabbit"],
+		["_func", [["setActor", 44]]],
+		["...So I'll see you around.", "White Rabbit"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Vanny", 0, 1000]
+			]
+		],
+		
+		["And so, the white rabbit disappeared into the darkness yet again.", ""],
+		["...Not everyone's prepared for Freddy's Tuesday Afternoon Beatdown.", "Fritz"],
+		["_func", [["salvage"]]]
+	]
+} 

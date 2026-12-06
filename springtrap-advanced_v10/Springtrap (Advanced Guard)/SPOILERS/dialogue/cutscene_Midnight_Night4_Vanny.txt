@@ -1,0 +1,61 @@
+{"DIALOGUE":
+	[
+		["Can you guess who it is?", ""],
+		["_func",
+			[
+				["addActor", 1, "sTalksprites_Vanny"], 
+				["playMusic", "musMidnight_Vanny", 1], 
+				["fadeMusic", "musMidnight_Vanny", 1, 0]
+			]
+		],
+		
+		["Third verse, same as the first! I'm so happy, I could burst!", "White Rabbit"],
+		["...", "Springtrap"],
+		["...Okay. Well, I got Circus Baby now, or what's left of her...", "Springtrap"],
+		["_func", [["setActor", 0]]],
+		["Ohh, so THAT'S where she was hiding!", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["Heehee, well, I'm sure she'll be happy to be back with family now!", "White Rabbit"],
+		["...Heh, Right.", "Springtrap"],
+		["(Sigh), She really brings back old memories, Huh?", "Springtrap"],
+		["_func", [["setActor", 2]]],
+		["Oh?", "White Rabbit"],
+		["i remember when I just finished her...", "Springtrap"],
+		["She was one of a kind, She was truly state-of-the-art...", "Springtrap"],
+		["She can dance, She can Sing...", "Springtrap"],
+		["She can inflate balloons from her fingertips, She can take song requests...", "Springtrap"],
+		["She can even dispense Ice cream...", "Springtrap"],
+		["Truly Magnificent...", "Springtrap"],
+			
+		["_func", [["setActor", 4]]],
+		["Wow...", "White Rabbit"],
+		["Guess she was one of your best crations, huh?", "White Rabbit"],
+		["Ah, but as you can see, she was just more than that...", "Springtrap"],
+		["Outside that cute little face of hers, lies her darkest secret...", "Springtrap"],
+		["She waits patiently for her prey to close in on her, and when they do...", "Springtrap"],
+		["SNAP! Lights out...", "Springtrap"],
+		["You see, my young apprentice, She is not just my perfect creation...", "Springtrap"],
+		["She is the BEST monster I have ever created...", "Springtrap"],
+		
+		["...", "White Rabbit"],
+		["_func", [["setActor", 2]]],
+		["Okay, I uh... appreciate the story...", "White Rabbit"],
+		["_func", [["setActor", 0]]],
+		["Anyway don't forget, you still have one more to find!", "White Rabbit"],
+		["_func", [["setActor", 3]]],
+		["Just one more, and it'll alllll come together...", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["...So I hope you're looking forward to tomorrow as much as I am! Mwwwwwah!", "White Rabbit"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Vanny", 0, 1000]
+			]
+		],
+		
+		["And so, the white rabbit disappeared into the darkness yet again.", ""],
+		["Just one more...", "Springtrap"],
+		["That shouldn't be a problem...", "Springtrap"],
+		["_func", [["salvage"]]]
+	]
+} 

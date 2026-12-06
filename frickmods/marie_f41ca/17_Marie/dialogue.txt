@@ -1,0 +1,15 @@
+{"DIALOGUE":
+	[
+		["Oh, my... It appears we have an unexpected visitor.", "Marie"],
+	["I do hope you haven't come looking for trouble, dear. I can be rather... intimidating company.", "Marie"],
+	["People tend to find my appearance a little unsettling. Quite understandable, wouldn't you agree?", "Marie"],
+	["...", "Marie"],
+	["Oh? You wish for ME to join your location? My, my... How delightfully unexpected.", "Marie"],
+	["Are you quite certain, little fellow? You may find me rather difficult to get rid of.", "Marie"],
+	["Well, I suppose I could make an exception. Lead the way, dear Salvager.", "Marie"]
+	],
+"REJECT":
+	[
+		["Probably best to peruse your other options first.", ""]
+	],
+} 

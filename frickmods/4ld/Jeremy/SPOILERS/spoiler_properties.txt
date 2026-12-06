@@ -1,0 +1,9 @@
+{
+	"new_cassidy_dialogue": "true",
+	
+	"molten_freddy": [["W-Who are you!?", "Jeremy"]],
+	"circus_baby": [["_skip"], ["Sorry, but I don't think I said anything about that-", "Jeremy"]],
+	"animdude": [["Uh...hi!?", "Jeremy"], ["Nice tie.", "Animdude"], ["Oh, uh...thank you!", "Jeremy"]],
+	"popgoes": [["If I did, would that make you myPOPGOES?", "Jeremy"]],
+	"rodney": [["I'm sorry, I don't mean to be rude, but...", "Jeremy"], ["Who are you exactly?", "Jeremy"]]
+}

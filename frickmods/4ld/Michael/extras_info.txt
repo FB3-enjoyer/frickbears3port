@@ -1,0 +1,6 @@
+{
+	"FULL_NAME": "Michael Afton",
+	"DEV_NOTES": "Michael's design here actually predates a LOT of stuff in the game; For some reason, even with how much the general direction of the game changed over time, Michael has always been an important character in it through every iteration and has also pretty much looked exactly the same since the start. You can see this if you look at his concept art!",
+	"DESCRIPTION": "The last living member of his family...although \"living\" might be a stretch. Having been around long enough to experience almost all of it firsthand, nobody is as familiar with the Fazbear brand's sordid history as he is. Despite being a rotting corpse, he's far from rotten to his core - in fact, he's given a lot to try and correct the misdeeds of the company. The odds that he can make things right are insurmountable...but he's defied death far too many times to give up now.",
+	"VACredit": "G-Zone"
+}

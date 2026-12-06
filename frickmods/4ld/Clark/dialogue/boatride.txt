@@ -1,0 +1,23 @@
+{"DIALOGUE":
+	[
+        ["This ride's gonna take a bit, right?", "Clark"],
+        ["...I'm gonna get comfortable.", "Clark"],
+        ["Do as you please.", "Old Man"],
+        ["Clark laid back with his arms behind his head, staring up at the sky.", ""],
+        ["He let out a deep sigh, and shut his eyes.", ""],
+        ["...", ""],
+        ["...He began rolling around trying to find a comfortable position.", ""],
+        ["I apologize, my...boat is not particularly designed for comfort.", "Old Man"],
+        ["Eh. I just wanna enjoy the ambience.", "Clark"],
+        ["Rare for me to get a break from the sound of crashing metal and electric sparks.", "Clark"],
+        ["...There's... Nothing you wish to talk about? Nothing troubles you?", "Old Man"],
+        ["Oh, god no. Of course there's something troubling me.", "Clark"],
+        ["But there's no point getting up in arms about it. The answer won't really matter.", "Clark"],
+        ["I'm gonna receive my judgement. And from there, who knows. Life will go on.", "Clark"],
+        ["I can't solve every little mystery, especially not with THIS damn company. I just ain't smart enough.", "Clark"],
+        ["Whatever's up with this place...someone else can exhaust themselves trying to figure it out.", "Clark"],
+        ["Me? I've either got friends to get back to, or I've got the rest of eternity to get on with.", "Clark"],
+        ["And until then... I'm gonna savor the sound of these waves.", "Clark"],
+        ["...As you wish.", "Old Man"],
+	]
+} 

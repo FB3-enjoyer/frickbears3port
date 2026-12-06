@@ -1,0 +1,60 @@
+{"DIALOGUE":
+	[
+		["_func",
+			[
+				["addActor", 1, "sTalksprites_Vanny"], 
+				["playMusic", "musMidnight_Vanny", 1], 
+				["fadeMusic", "musMidnight_Vanny", 1, 0]
+			]
+		],
+		
+		["...Oh, you beautiful, BEAUTIFUL little thing, you!", "White Rabbit"],
+		["_func", [["setActor", 2]]],
+		["You're...still not dead, huh?", "White Rabbit"],
+		["Of course not! I make it my life's purpose to not die.", "Fritz"],
+		["_func", [["setActor", 5]]],
+		["Riiiiight.", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["Anywho~, lemme hear the good news! I hear you dragged something REAL nice back with you last night!", "White Rabbit"],
+		["Oh, that I did! Four of a kind, and what a suit...", "Fritz"],
+		["...This one was a bit more talkative than the others, you know.", "Fritz"],
+		["_func", [["setActor", 3]]],
+		["Haha, well, I suppose that's to be expected out of THAT one...", "White Rabbit"],
+		["_func", [["setActor", 2]]],
+		["Just don't listen to too much of what he says, alright? After all, you SHOULD be saving that energy for ME!", "White Rabbit"],
+		["I couldn't have even if I wanted to! Its three voices kept talking over one another!", "Fritz"],
+		["Though I'm still curious about the choice of locale...", "Fritz"],
+		["These things were made for entertainment, and yet so much about their design continues to baffle me...", "Fritz"],
+		["_func", [["setActor", 5]]],
+		["Hey, don't get TOO interested. Remember, you're handing these things over to me!", "White Rabbit"],
+		["_func", [["setActor", 2]]],
+		["...What's with your interest, anyway? I thought you only learned about these things once you started working here.", "White Rabbit"],
+		["...Hm? Oh, well, that IS true, but these machines, they're...", "Fritz"],
+		["...Erm, incredibly weird-looking! Yes, the engineers must've been on quite the bender to design these things.", "Fritz"],
+		["Oh, what I wouldn't give to meet just one of the minds behind these machines!", "Fritz"],
+		["_func", [["setActor", 4]]],
+		["...Heh. Right.", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["Say, I can't let you leave here empty-handed! You still need your reward!", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["Meet me right here, same time, same place tomorrow. Something tells me you're gonna love it!", "White Rabbit"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Vanny", 0, 1000]
+			]
+		],
+		
+		["And so, the white rabbit disappeared into the darkness...for what may be the final time.", ""],
+		["...Well, I'd be a fool to stop now.", "Fritz"],
+		
+		["_split", false, "HasTalbert", true, 
+			[
+				["_money"]
+			],	
+			[
+				["_func", [["night6", "vanny"]]]
+			]
+		]
+	]
+} 

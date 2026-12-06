@@ -1,0 +1,3 @@
+[
+	[ "*GIGGLING* Again, again!" , 0 ], [ "*LAUGHTER*" , 2 ]
+]

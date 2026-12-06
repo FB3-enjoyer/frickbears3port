@@ -1,0 +1,63 @@
+{"DIALOGUE":
+	[
+		["...That man from last night is back.", ""],
+		["_func",
+			[
+				["addActor", 2, "sTalksprites_Michael"], 
+				["playMusic", "musMidnight_Michael", 1], 
+				["fadeMusic", "musMidnight_Michael", 1, 0]
+			]
+		],
+		
+		["You know...I can't help but wonder what it is you're trying to accomplish here, father.", "Hooded Man"],
+		["_func", [["setActor", 1]]],
+		["Is your boss giving you a bonus for these? Are you just...curious what might happen?", "Hooded Man"],
+		["_func", [["setActor", 3]]],
+		["...Or, have you really returned to your roots and messing with forces beyond your control?", "Hooded Man"],
+		["I...", "Springtrap"],
+		["...", "Springtrap"],
+		["_func", [["setActor", 0]]],
+		["...?", "Hooded Man"],
+		["Look, This is no longer about revenge...", "Springtrap"],
+		["...It's about something else.", "Springtrap"],
+		["_func", [["setActor", 1]]],
+		["Then tell me, father...", "Hooded Man"],
+		["...What is it that you truly seek?", "Hooded Man"],
+		["...", "Springtrap"],
+		["...I don't know.", "Springtrap"],
+		["...These Items, they all seem connected in some way.", "Springtrap"],
+		["...And I believe that, they might lead me to finding answers.", "Springtrap"],
+		["...Answers to something...", "Springtrap"],
+		["_func", [["setActor", 2]]],
+		["Answers to what, father...?", "Hooded Man"],
+		["...", "Springtrap"],
+		["...Look, you wouldn't really understand. This is my cross to bear.", "Springtrap"],
+		["...So just, let me do what needs to be done, and forget you even saw me.", "Springtrap"],
+		["_func", [["setActor", 4]]],
+		["...", "Hooded Man"],
+		["That's what He said years ago...", "Hooded Man"],
+		
+		["huh?", "Springtrap"],
+		["_func", [["setActor", 0]]],
+		["Let me ask you a question...", "Hooded Man"],
+		["_func", [["setActor", 1]]],
+		["Which way does a tree fall?", "Hooded Man"],
+		["(Is that a reference?)", "Springtrap"],
+		["Uh... It falls down...?", "Springtrap"],
+		["_func", [["setActor", 0]]],
+		["...A tree falls the way it leans.", "Hooded Man"],
+		["_func", [["setActor", 3]]],
+		["...Be careful which way you lean.", "Hooded Man"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Michael", 0, 1000]
+			]
+		],
+		
+		["...And so, the man vanishes back into the darkness yet again. His stare seems to pierce right through you as he walks away...", ""],
+		["...", "Springtrap"],
+		["...What is that supposed to mean?", "Springtrap"],
+		["_func", [["salvage"]]]
+	]
+} 

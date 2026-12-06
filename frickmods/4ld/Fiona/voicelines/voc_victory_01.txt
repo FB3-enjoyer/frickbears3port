@@ -1,0 +1,3 @@
+[
+	[ "Phew...", 0], ["For once, I think I would've liked an elevator.", 1.3]
+]

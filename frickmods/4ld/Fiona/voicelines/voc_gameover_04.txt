@@ -1,0 +1,3 @@
+[
+	[ "At a time like this, Foxy would say..." , 0 ], [ "\"Why ye look so down in the dumps, Kit?\"" , 2.7 ], [ "\"Our voyage is only getting started!\"" , 5.5 ], [ " and Captain Cobalt would get right back in there and guide his crew to victory!" , 8.3 ]
+]

@@ -1,0 +1,3 @@
+[
+	[ "I will keep trying..." , 0 ], [ "No matter how many times he sends me here." , 1.9 ]
+]

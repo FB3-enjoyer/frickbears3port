@@ -1,0 +1,3 @@
+[
+	[ "Lots of dead kids here..." , 0 ], [ "...I fit right in." , 1.8 ]
+]

@@ -1,0 +1,18 @@
+{"DIALOGUE":
+	[
+        ["...", "Old Man"],
+        ["Hm...hmmmm...♫", "Old Man"],
+        ["♫ \"A baby is born!\" cries the doctor, cries the doctor. ♫", "Old Man"],
+        ["♫ Together we cheer, the day's here at last ♫.", "Old Man"],
+        ["♫ \"A baby is born!\" cries the doctor, cries the doctor. ♫", "Old Man"],
+        ["♫ Together we fear, today is his last. ♫", "Old Man"],
+        ["♫ \"The baby's gone cold.\" cries the doctor, cries the doctor. ♫", "Old Man"],
+        ["♫ The mother did scream, it's all just too fast. ♫", "Old Man"],
+        ["♫ \"The baby's gone cold.\" cries the doctor, cries the doctor. ♫", "Old Man"],
+        ["♫ The father did cry, it's all just too fast. ♫", "Old Man"],
+        ["♫ \"The baby's a wonder.\" cries the doctor, cries the doctor. ♫", "Old Man"],
+        ["♫ The joy we felt could not be compared. ♫", "Old Man"],
+        ["♫ \"The baby's a wonder.\" cries the doctor, cries the doctor. ♫", "Old Man"],
+        ["Together we cheer...", "Old Man"],
+	]
+} 

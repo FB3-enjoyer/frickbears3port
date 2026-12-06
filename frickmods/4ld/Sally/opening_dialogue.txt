@@ -1,0 +1,4 @@
+{
+	"DIALOGUE":["Sassy."],
+	"FIRST_PERSON":"false"
+} 

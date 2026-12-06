@@ -1,0 +1,9 @@
+[ 
+	[ "What a loathsome cretin you are." , 0 ] ,
+	[ "Babbling on with your half-wit hypotheses, tampering with my creations..." , 3.6 ] ,
+	[ "I've had more than enough time to think about what to do when I got my hands on you." , 10.2 ] ,
+	[ "...Though, begrudgingly, I must also thank you." , 17.4 ],
+	[ "That old suit was...rather limiting, as much as it meant to me." , 21.4 ],
+	[ "But now...I've become something far greater." , 27 ],
+	[ "Far beyond anything the rest ever were!" , 32.3 ],
+]

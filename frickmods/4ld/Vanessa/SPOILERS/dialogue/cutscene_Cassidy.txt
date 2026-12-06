@@ -1,0 +1,24 @@
+{"DIALOGUE":
+	[
+                    [["...I get it, kid. I really do.", "Vanessa"],
+                    ["Stability is...nice. Knowing things won't change, that you can just stay put while everything keeps chugging along...", "Vanessa"],
+                    ["...Knowing that you won't need to change. Knowing you can cruise through life if you maintain the status quo.", "Vanessa"],
+                    ["But...I think we both need to face the facts.", "Vanessa"],
+                    ["This place...it's just kinda miserable now, isn't it? After everything that's happened, nothing really seems like it'll get better...", "Vanessa"],
+                    ["...And it'll just stay that way if you keep them believing in this sad fantasy. That everything's fine the way it is here.", "Vanessa"],
+                    ["Letting others pay in blood just so you can keep it up... Is that really how you want things to be? Forever?", "Vanessa"],
+                    ["...", "Cassidy"],
+                    ["...Don't get me wrong, it's scary to move on. Change is frightening to anyone.", "Vanessa"],
+                    ["...But change is natural, too. Nothing stays the same forever. Friends, trends, customers... All of them come and go.", "Vanessa"],
+                    ["You can never be sure how things'll turn out...", "Vanessa"],
+                    ["...But you can be sure that if you stay where you are now, things will never get any better.", "Vanessa"],
+                    ["...", "Cassidy"],
+                    ["...You're right.", "Cassidy"],
+                    ["All these years I thought this was where I was happiest, but it's getting harder to believe that every day...", "Cassidy"],
+                    ["...And if that's how I feel, my friends must be...", "Cassidy"],
+                    ["...Hey, you want what's best for them too, right?", "Vanessa"],
+                    ["A-And the only way things can get better is if I...", "Cassidy"],
+                    ["...", "Cassidy"],
+                    ["I...I think it's...", "Cassidy"]]
+	]
+}

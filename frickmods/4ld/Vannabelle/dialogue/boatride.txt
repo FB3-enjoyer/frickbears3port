@@ -1,0 +1,21 @@
+{"DIALOGUE":
+	[
+        ["Ough... my head hurts...", "Vannabelle"],
+        ["...After today, I don't think I ever want to see any of those stupid animals ever again.", "Vannabelle"],
+        ["That's a rather common sentiment for those who have reached this point.", "Old Man"],
+        ["No, I don't think you understand. I used to be OBSESSED with these guys. OBSESSED.", "Vannabelle"],
+        ["It was all I ever talked about, all I ever DID...at a certain point it kinda, just...BECAME me.", "Vannabelle"],
+        ["I can't believe THIS is what I lost so many of my friendships to...", "Vannabelle"],
+        ["...Oh god. Do you think how I felt climbing this tower is how they must've felt listening to me? Oh god.", "Vannabelle"],
+        ["...These interests you speak of, though racous, are what make the parts of life worth living, are they not?", "Old Man"],
+        ["If the Angel sees fit...perhaps you may seek new ones once you return to the mortal world.", "Old Man"],
+        ["Yeah... Yeah! I-I like other things! There's gotta be some other fandom I can get into!", "Vannabelle"],
+        ["...Fandom? That is a word rather...foreign to my ears.", "Old Man"],
+        ["...Oh, yeah, i-it's like, um...", "Vannabelle"],
+        ["...A group of people who are all, like, SUPER into something!", "Vannabelle"],
+        ["Like, think of something you like, and think of a bunch of people coming together to talk about how much they enjoy it! It's like that!", "Vannabelle"],
+        ["I...see...", "Old Man"],
+        ["...Is there a fandom for fishing?", "Old Man"],
+        ["...If there is, I might need to get into it.", "Vannabelle"],
+	]
+} 

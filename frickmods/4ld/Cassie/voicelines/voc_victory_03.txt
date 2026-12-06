@@ -1,0 +1,3 @@
+[
+	[ "Gregory? Hey, Gregory?" , 0 ], [ "I found the exit, come on!" , 1.9 ]
+]

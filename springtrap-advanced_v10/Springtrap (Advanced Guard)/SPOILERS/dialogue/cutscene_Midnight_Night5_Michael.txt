@@ -1,0 +1,70 @@
+{"DIALOGUE":
+	[
+		["_func",
+			[
+				["addActor", 0, "sTalksprites_Michael"], 
+				["playMusic", "musMidnight_Michael", 1], 
+				["fadeMusic", "musMidnight_Michael", 1, 0]
+			]
+		],
+		
+		["...And so you came through.", "Michael"],
+		["_func", [["setActor", 3]]],
+		["Father, I didn't know what to say, But... Thank you.", "Michael"],
+		["Eh, don't mention it.", "Springtrap"],
+		["...So, uh, that's it then? I guess I'll see you around...", "Springtrap"],
+		["_func", [["setActor", 0]]],
+		["...", "Michael"],
+		["...There's still more, is there.", "Springtrap"],
+		["_func", [["setActor", 4]]],
+		["...Yes. As much as I hate to say it, But I'm afraid our work here is not quite done.", "Michael"],
+		["_func", [["setActor", 1]]],
+		["First and foremost, you're going to need this.", "Michael"],
+		["Michael shuffles around in his pockets before pulling something out, leaning forward and placing it in your hands.", ""],
+		["It's...a portable game console?", ""],
+		
+		["_func", [["setActor", 2]]],
+		["You've no doubt noticed by now, but the animatronics you've encountered are...spirited, in the literal sense.", "Michael"],
+		["_func", [["setActor", 0]]],
+		["And I've reason to believe that electronics like that handheld can act as a sort of medium for these spirits to communicate with us.", "Michael"],
+        ["_func", [["setActor", 3]]],
+		["We'll need it to contact...Him.", "Michael"],
+		["...And the masks?", "Springtrap"],
+		["_func", [["setActor", 0]]],
+		["Those are to draw him out.", "Michael"],
+		["_func", [["setActor", 2]]],
+		["Father, This is our one and only chance. Meet me back here tomorrow, Same time as your regular shift.", "Michael"],
+		["...For Him?", "Springtrap"],
+		["_func", [["setActor", 4]]],
+		["...For him.", "Michael"],
+		["...I'll try to be here tomorrow.", "Springtrap"],
+		["_func", [["setActor", 0]]],
+		["Wonderful. Now, go home and rest...", "Michael"],
+		["_func", [["setActor", 5]]],
+		["Good night, Father...", "Michael"],
+		["...", "Springtrap"],
+		["...Michael, Wait...!", "Springtrap"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Michael", 0, 1000]
+			]
+		],
+		
+		["Before you can say anything else, Michael returns to the darkness...", ""],
+		["...But for a moment, he stops, looks you in the eye, and nods, before continuing on his way.", ""],
+		["There's a lot that could go wrong tomorrow, but in spite your natural reservations...", ""],
+		["...You steel yourself, and prepare for what's to come.", ""],
+		["...", "Springtrap"],
+		["...Michael.", "Springtrap"],
+		
+		["_split", false, "HasTalbert", true, 
+			[
+				["_money"]
+			],
+			[
+				["_func", [["night6", "michael"]]]
+			]
+		]
+	]
+} 

@@ -1,0 +1,55 @@
+{"DIALOGUE":
+	[
+		["...And would you look who it is?", ""],
+		["_func",
+			[
+				["addActor", 0, "sTalksprites_Michael"], 
+				["playMusic", "musMidnight_Michael", 1], 
+				["fadeMusic", "musMidnight_Michael", 1, 0]
+			]
+		],
+		
+		["Ah, hello again. I was hoping I'd see you.", "Michael"],
+		["Ah, well! I must say, that's...a feeling rather foreign to me.", "Fritz"],
+		["_func", [["setActor", 2]]],
+		["...Is that so?", "Michael"],
+		["_func", [["setActor", 1]]],
+		["Well, nonetheless...I see you've another mask to your name.", "Michael"],
+		["YES, yes! And one of remarkable quality, I must say...the craftmanship is immaculate!", "Fritz"],
+		["The felt feels as pristine as the day it was crafted...you can barely smell the decades-old grease stains lathering the plastic!", "Fritz"],
+		["_func", [["setActor", 4]]],
+		["Your comment garners a brief chuckle from Michael...", ""],
+		["...Before his laughter turns to a coughing fit.", ""],
+		["You give him time to recover...and he extends his hand towards you.", ""],
+		
+		["_func", [["setActor", 1]]],
+		["...Your assistance is much appreciated, Fritz", "Michael"],
+		["WHO TOLD YOU MY...Oh, right, the nametag, yes.", "Fritz"],
+		["Briefly, you raise a brow, staring at him in curiosity...", ""],
+		["He does the same, though his is prompted by confusion.", ""],
+		["...AHA! Summer of '91. Lucky you!", "Fritz"],
+		["_func", [["setActor", 3]]],
+		["W-What are you on about!?", "Michael"],
+		["The hoodie! The print is a dead giveaway. There was only a brief period of time wherein Freddy lacked the red band around his hat.", "Fritz"],
+		["That, of course, induced the \"Rebrand\" paranoia that Freddy's knew all too well. Ended with a dour statement from a shareholder and no more than...", "Fritz"],
+		["_func", [["setActor", 2]]],
+		["...37 Injured, 12 lawsuits, and a total recall.", "Michael"],
+		["_func", [["setActor", 0]]],
+		["...Have you a history with this establishment?", "Michael"],
+		["That depends. Are you a cop?", "Fritz"],
+		["_func", [["setActor", 4]]],
+		["That got a rise out of him. He covers his face as you hear what can be best described as a smoker's impression of a throttled hyena.", ""],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Michael", 0, 1000]
+			]
+		],
+		
+		["...And so, Michael vanished once more.", ""],
+		["As strange as it seems...what he said does make some sense to you.", ""],
+		["Given your experiences so far, the idea of there being more to these machines than they let on is one you've already considered.", ""],
+		["...But you still have a job to do. You'd best save that thinking for when you're off the clock.", ""],
+		["_func", [["salvage"]]]
+	]
+} 

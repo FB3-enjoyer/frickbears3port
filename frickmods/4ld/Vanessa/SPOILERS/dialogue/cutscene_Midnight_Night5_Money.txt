@@ -1,0 +1,79 @@
+{"DIALOGUE":
+	[
+		["First week done and dusted!", "Vanessa"],
+		["_skip"],
+		["I'm looking forward to getting some rest...This whole time I've been really hoping I could-.", "Vanessa"],
+		["_delay", 120],
+		["_func", [["playSound", "sfxPhoneRing", 10, true]]],
+		["...It's the boss...again.", "Vanessa"],
+		["_func",
+			[
+				["stopSound", "sfxPhoneRing"],
+				["playSound", "sfxPhonePickup", 10, false]
+			]
+		],
+		
+		["_delay", 120],
+		["WAAAAAAAAAAHH!!", "The Boss"],
+		["_effect", 0, 99, "Shake"],
+		["_func", [["playMusic", "musMidnight_TheBoss", 0.5]]],
+		["Woah, hey, is everything alright?", "Vanessa"],
+		["NO! EVERYTHING IS NOT ALRIGHT!", "The Boss"],
+		["_effect", 0, 2, "Shake"],
+		["_effect", 18, 20, "Shake"],
+		["I've been SCAMMED! SWINDLED! HOODWINKED!", "The Boss"],
+		["_effect", 10, 99, "Shake"],
+		["When were you gonna tell me about these files, huh!?", "The Boss"],
+		["Wait...what files?", "Vanessa"],
+		["The ones I found in your office, you stooge! I took a look through them, and as it turns out...", "The Boss"],
+		["Those jerks who sold me the company were hiding MILLIONS in property RIGHT UNDER MY NOSE!", "The Boss"],
+		["Look, you're the only chump I can trust with this, so shut your trap and listen up!", "The Boss"],
+		["According to these files, there's a secret bunker out there in the middle of the woods.", "The Boss"],
+		["And, more importantly...the place is stuffed to the brim with animatronics that could make me RRRRRRRICH!!", "The Boss"],
+		["_effect", 94, 128, "Shake"],
+		["_split", false, "IsGoodOrEvil", false,
+			[
+				["I don't know, I'm not super enthusiastic about going salvaging again...Is there anything in it for me?", "Vanessa"],
+				["Grrr...FINE! I'll sweeten the deal.", "The Boss"],
+				["If you do this for me, I'll take you out to a steakhouse I like. My treat!", "The Boss"],
+				["Y'know what, it's a deal.", "Vanessa"],
+				["Wahaha, excellent! I knew I could count on you.", "The Boss"],
+				["Now MOVE IT!! Time is money!", "The Boss"],
+				["_effect", 4, 13, "Shake"]
+			],
+			[
+				["I need you to crawl down there and retrieve those bots! And it better be NOW!", "The Boss"],
+				["...Oh, and if you do, I'll, uh...take you out to dinner or something. My treat!", "The Boss"],
+				["I BETTER see you there!", "The Boss"]
+			]
+		],
+		["_delay", 120],
+		["_func",
+			[
+				["stopSound", "musMidnight_TheBoss"],
+				["playSound", "sfxPhonePickup", 10, false]
+			]
+		],
+		
+		["_split", false, "IsGoodOrEvil", true,
+			[
+				["...Well, you can't do two things at once. You've got a choice to make here.", ""],
+				["Who will you along with?", ""],
+				["_option", ["Help the Boss", "ChoiceConfirm_Money"]],
+				["_split", false, "IsGood", true,
+					[
+						["_option", ["Help Michael", "ChoiceConfirm_Good"]]
+					],
+					[
+						["_option", ["Help the Rabbit", "ChoiceConfirm_Evil"]]
+					]
+				]
+			],
+			[
+				["I've come this far, I guess I might as well see it through to the end...", "Vanessa"],
+				["Time to investigate this bunker.", "Vanessa"],
+				["_func", [["salvage"]]]
+			]
+		]
+	]
+}

@@ -1,0 +1,3 @@
+[
+	[ "I-I swear I'm good at this!", 0], ["J-Just give me another try!", 1.7]
+]

@@ -1,0 +1,14 @@
+{
+	"DIALOGUE":["H-hi...m-my name is DustBun.",
+		"You probably have a lot of question, but I'll adress the big elephant in the room...",
+		"First of all: Why am i dressed like a bunny? Well...",
+		"I couldn't find an appropriate outfit, so I chose my waitress outfit...",
+		"Second of all: Why am I working at a place like this?",
+		"Jr's, my work place, closed temporarly due to gas leaks...",
+		"But being a waitress was my only way to get money, so I decided to find a part-time job.",
+		"And this place was the only place I was capable of getting a part-time job, since...",
+		"...I USED to work as a nightguard in a shopping mall.",
+		"So I KINDA know how it works. Only difference is that I'll need to check on some robots.",
+		"But anyway, it's almost midnight, I better get in."],
+	"FIRST_PERSON":"true"
+} 

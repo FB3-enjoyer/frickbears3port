@@ -1,0 +1,3 @@
+[
+	[ "Eh, a bit lousy, but..." , 0 ], [ "Still better than nothin'!" , 1.8 ]
+]

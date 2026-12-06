@@ -1,0 +1,3 @@
+[
+	[ "How can I resist a promise such as this?" , 0 ]
+]

@@ -1,0 +1,3 @@
+[
+	["Love always, and to the end.", 0]
+]

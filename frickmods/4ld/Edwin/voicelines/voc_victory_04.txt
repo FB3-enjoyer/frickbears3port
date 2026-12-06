@@ -1,0 +1,3 @@
+[
+	["\"We did it!\"", 0], ["That's right, Mr. Helpful! We sure did.", 1.7]
+]

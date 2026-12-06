@@ -1,0 +1,35 @@
+{
+	"player_height": 48,
+	"player_sneak_height": 16,
+	
+	"theme_intro": ["musIntro.ogg", 1],
+	"theme_game_over": ["sfxGameOver.ogg", 1],
+	"theme_victory": ["sfxVictory.ogg", 1],
+	"theme_victory_night5": ["sfxVictory5.ogg", 1],
+	"theme_victory_night6": ["sfxVictory6.ogg", 1],
+	
+	"music_player":
+	[
+		["Vanny - Guard Introduction", "musIntro.ogg", 50, "Melting Time Cells", "Freddy in Space 3: Chica in Space", [33.0755, 69.6519]],
+		["Vanny - Game Over", "sfxGameOver.ogg", 100, "Game Over", "Wario World"],
+		["Vanny - 6 A.M.", "sfxVictory.ogg", 150, "Stage Clear", "Wario World"],
+		["Vanny - 6 A.M. (Night 5)", "sfxVictory5.ogg", 200, "Gold Statue Complete", "Wario World"],
+		["Vanny - 6 A.M. (Night 6)", "sfxVictory6.ogg", 300, "Best Ending", "Wario World"]
+	],
+
+	"maze_rules_poster": [["...I don't even wanna think about what happened for that fourth one to be instated.", "Vanny"]],
+	"maze_newspaper_1": [["...Interesting article.", "Vanny"]],
+	"maze_newspaper_2": [["...Wait, the robots can do that?", "Vanny"]],
+	"maze_newspaper_3": [["...I mean, I guess the new name's a LITTLE funny.", "Vanny"]],
+	
+	"upgrade_cadet_story": [["Sorry, but this is just Jack and the beanstalk.", "Vanny"],
+		["YOU ASKED FOR A STORY. I AM TELLING YOU A STORY. I DO NOT SEE THE ISSUE.", "Upgrade Cadet"],
+		["I paid two bucks and fifty cents for this. At least come up with something original", "Vanny"],
+		["IT IS A GOOD STORY. ANY ALTERATIONS WOULD DISTRACT FROM ITS MESSAGE.", "Upgrade Cadet"],
+		["Whatever, keep going.", "Vanny"]],
+	"withered_bonnie": "coneja culona",
+	"bb_quiz_answer": "Evil business",
+	"helpy": [["Not one bit! I'm not insta-", "Vanny"]],
+	"psy_friend_fredbear_house": [["Isn't this Mr. Afton's house?!", "Vanny"]],
+	"dreadbear": [["YOU! BUNNY WOMAN!", "Dreadbear"]]
+}

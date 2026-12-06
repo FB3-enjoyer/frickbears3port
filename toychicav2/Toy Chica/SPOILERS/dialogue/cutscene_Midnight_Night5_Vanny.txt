@@ -1,0 +1,60 @@
+{"DIALOGUE":
+	[
+		["_func",
+			[
+				["addActor", 1, "sTalksprites_Vanny"], 
+				["playMusic", "musMidnight_Vanny", 1], 
+				["fadeMusic", "musMidnight_Vanny", 1, 0]
+			]
+		],
+		
+		["...Oh, you beautiful, BEAUTIFUL little robot, you!", "White Rabbit"],
+		["_func", [["setActor", 3]]],
+		["You really got them...ALL of them...", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["Oh, I'm so happy, I could KISS you!", "White Rabbit"],
+		["You wouldn't be the first, Heehee.", "Toy Chica"],
+		["Anyways, that's all four of them. So, about that reward?", "Toy Chica"],
+		["_func", [["setActor", 4]]],
+		["...Reward?", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["OH, right! Teehee, I nearly forgot!", "White Rabbit"],
+		["_func", [["setActor", 6]]],
+		["Yes, yes...I've got all the pieces I need now...I should be able to get it together for you in no time!", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["...If you can give me a day.", "White Rabbit"],
+		["A day? Weren't you going to pay?", "Toy Chica"],
+		["(What is this rabbit planning on doing?)", "Toy Chica"],
+		["_func", [["setActor", 2]]],
+		["Pay? Fahaha, don't make me laugh! It's something WAY better than payment!", "White Rabbit"],
+		["_func", [["setActor", 6]]],
+		["Once you get it, you'll feel like your whole life has been leading up to it! It's...it's priceless!", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["I'd even go as far to say it's to DIE for!", "White Rabbit"],
+		["I'm not ACTUALLY gonna die tho, right?", "Toy Chica"],
+		["_func", [["setActor", 2]]],
+		["Oh, calm down, it's only a joke...", "White Rabbit"],
+		["_func", [["setActor", 0]]],
+		["Really, come back here tomorrow, 12 AM. You will NOT wanna miss what I have for you.", "White Rabbit"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Vanny", 0, 1000]
+			]
+		],
+		
+		["And so, the white rabbit disappeared into the darkness...for what may be the final time.", ""],
+		["The restaurant isn't even open tomorrow!", "Toy Chica"],
+		["But I guess I did go through all this trouble to get them all for her.", "Toy Chica"],
+		["Guess the least I can do is see what all of this was for.", "Toy Chica"],
+		
+		["_split", false, "HasTalbert", true, 
+			[
+				["_money"]
+			],	
+			[
+				["_func", [["night6", "vanny"]]]
+			]
+		]
+	]
+} 

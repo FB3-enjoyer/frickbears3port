@@ -1,0 +1,10 @@
+{
+	"DIALOGUE":["Mweeeheeeheee! My name has no importance for now!",
+		"But you can call me 'Vanny' for the time being. I'm an animatronic collector...",
+		"...and a huge fan of the urban legends of the Fazbear brand!",
+		"Getting this job was only a cover up for my 'plan'!",
+		"Mweeeheeeheee! Oh, but I can't tell you what my 'plan' is for now.",
+		"It will be a surprise! And it will be the best thing you will ever see! Teehee!",
+		"It's almost midnight, time to get in and start my shift!"],
+	"FIRST_PERSON":"true"
+} 

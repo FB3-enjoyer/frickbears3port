@@ -1,0 +1,35 @@
+{
+	"player_height": 48,
+	"player_sneak_height": 16,
+	
+	"theme_intro": ["musIntro.ogg", 1],
+	"theme_game_over": ["sfxGameOver.ogg", 1],
+	"theme_victory": ["sfxVictory.ogg", 1],
+	"theme_victory_night5": ["sfxVictory5.ogg", 1],
+	"theme_victory_night6": ["sfxVictory6.ogg", 1],
+	
+	"music_player":
+	[
+		["DustBun - Guard Introduction", "musIntro.ogg", 50, "DustBun's Theme", "Green Frickbear's", [33.0755, 69.6519]],
+		["DustBun - Game Over", "sfxGameOver.ogg", 100, "Game Over", "Wario Wolrd"],
+		["DustBun - 6 A.M.", "sfxVictory.ogg", 150, "Stage Clear", "Wario Wolrd"],
+		["DustBun - 6 A.M. (Night 5)", "sfxVictory5.ogg", 200, "Gold Statue Complete", "Wario Wolrd"],
+		["DustBun - 6 A.M. (Night 6)", "sfxVictory6.ogg", 300, "Best Ending", "Wario World"]
+	],
+
+	"maze_rules_poster": [["...Oh dear...I don't wanna know what happened for that rule to be made...", "DustBun"]],
+	"maze_newspaper_1": [["...That's...somewhat interesting.", "DustBun"]],
+	"maze_newspaper_2": [["...H-hold on! The robots can do that?!", "DustBun"]],
+	"maze_newspaper_3": [["...The name's funny, I like it!", "DustBun"]],
+	
+	"upgrade_cadet_story": [["I...I heard this story before... wasn't it Jack and the Beanstalk? You are telling that story, yeah?", "DustBun"],
+		["DO NOT INTERUPT ME!", "Upgrade Cadet"],
+		["O-oh...S-sorry...I just asked...", "DustBun"],
+		["BUT YOU SHOULDN'T HAVE INTERUPTED ME!!!", "Upgrade Cadet"],
+		["O-ok...J-just... keep going", "DustBun"]],
+	"withered_bonnie": "coneja polvorienta",
+	"bb_quiz_answer": "Getting some cash",
+	"helpy": [["Uh?! I wasn't gonna-", "DustBun"]],
+	"psy_friend_fredbear_house": [["...In this creepy abandoned house?", "DustBun"]],
+	"dreadbear": [["YOU! THICC BUNNY WOMAN", "Dreadbear"]]
+}

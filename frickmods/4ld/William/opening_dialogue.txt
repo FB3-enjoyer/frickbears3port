@@ -1,0 +1,4 @@
+{
+	"DIALOGUE":["Narcissist."],
+	"FIRST_PERSON":"false"
+} 

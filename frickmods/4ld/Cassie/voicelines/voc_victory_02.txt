@@ -1,0 +1,3 @@
+[
+	[ "Didn't even need the Faz-Wrench for that one!", 0], ["If only I could toss this stupid mask...", 2.5]
+]

@@ -1,0 +1,3 @@
+[
+	[ "Gamers don't die..." , 0 ], [ "They respawn." , 2 ]
+]

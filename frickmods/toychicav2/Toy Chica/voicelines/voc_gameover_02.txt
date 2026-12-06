@@ -1,0 +1,4 @@
+[
+	[ "UGH! SON OF A- ..." , 0 ],
+	[ "I mean, darn it!" , 2.2 ]
+]

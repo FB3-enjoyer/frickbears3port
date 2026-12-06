@@ -1,0 +1,46 @@
+{"DIALOGUE":
+	[
+		["Can you guess who it is?", "Vanessa"],
+		["_func",
+			[
+				["addActor", 1, "sTalksprites_Vanny"], 
+				["playMusic", "musMidnight_Vanny", 1], 
+				["fadeMusic", "musMidnight_Vanny", 1, 0]
+			]
+		],
+		
+		["Third verse, same as the first! I'm so happy, I could burst!", "White Rabbit"],
+		["_func", [["setActor", 2]]],
+		["...You know, I gotta say, for as much as you act like you hate me, you sure seem to like going along with my plan...", "White Rabbit"],
+		["I just know these things are safer in my hands than they would be in yours.", "Vanessa"],
+		["_func", [["setActor", 3]]],
+		["Oh, sure, suuuuure...", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["...If you even have half an idea of what these things are.", "White Rabbit"],
+		["_func", [["setActor", 0]]],
+		["But hey, you're the expert right? Working here as long as you have...", "White Rabbit"],
+		["...Having the connections you do.", "White Rabbit"],
+		["...", "Vanessa"],
+		["...You know what?", "Vanessa"],
+		["Fine. I'll give you what you want.", "Vanessa"],
+		["I'll find the fourth one, and I'll bring it right here.", "Vanessa"],
+		["And once you finally get what you want, only for it to all blow up in your face...you'd better not show your face here ever again.", "Vanessa"],
+		["_func", [["setActor", 2]]],
+		["Ohh, so it's a bet, huh?", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["Heehee, now that's MY kind of fun!", "White Rabbit"],
+		["_func", [["setActor", 0]]],
+		["You know, maybe you aren't so bad after all, Vanessa! Suppose we'll be seeing each other tomorrow then, huh?", "White Rabbit"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Vanny", 0, 1000]
+			]
+		],
+		
+		["And so, the white rabbit disappeared into the darkness yet again.", ""],
+		["...", "Vanessa"],
+		["...Only one more night.", "Vanessa"],
+		["_func", [["salvage"]]]
+	]
+} 

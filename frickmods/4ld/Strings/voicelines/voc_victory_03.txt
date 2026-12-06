@@ -1,0 +1,3 @@
+[
+	[ "RESISTENCE IS FUTILE!", 0], ["Beg for my forgiveness! Or, better yet...", 1.6], ["JUST SCRAP YOURSELVES!!", 4]
+]

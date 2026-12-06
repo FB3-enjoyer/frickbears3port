@@ -1,0 +1,3 @@
+[
+	[ "This is no time to be slacking off!" , 0 ], [ "I got this!" , 2.4 ]
+]

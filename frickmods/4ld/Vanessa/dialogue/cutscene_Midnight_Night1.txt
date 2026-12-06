@@ -1,0 +1,37 @@
+{"DIALOGUE":
+	[
+		["Well, that wasn't so bad...", "Vanessa"],
+		["_skip"],
+		["This place is a bit more claustrophobic than what I'm used to, but-.", "Vanessa"],
+		["_delay", 120],
+		["_func", [["playSound", "sfxPhoneRing", 10, true]]],
+		["...It's the boss.", "Vanessa"],
+		["_func",
+			[
+				["stopSound", "sfxPhoneRing"],
+				["playSound", "sfxPhonePickup", 10, false]
+			]
+		],
+		["_delay", 120],
+		
+		["Ring ring! Hey, is this stupid thing on?", "The Boss"],
+		["_func", [["playMusic", "musMidnight_TheBoss", 0.5]]],
+		["Hey, stooge! Great work tonight or whatever.", "The Boss"],
+		["Big news! Your good-for-nothing coworker isn't picking up his calls, so it looks like you get to work overtime!", "The Boss"],
+		["That 'coworker' wouldn't happen to be the one I heard get crushed over the phone, would it?", "Vanessa"],
+		["Bah, that's none of your business! Just listen up and do what I say.", "The Boss"],
+		["Go to the address I sent you! Some chump will explain the rest when you get there.", "The Boss"],
+		["Good luck or whatever!", "The Boss"],
+		["_delay", 120],
+		["_func",
+			[
+				["stopSound", "musMidnight_TheBoss"],
+				["playSound", "sfxPhonePickup", 10, false]
+			]
+		],
+		
+		["This address seems to be another Freddy's Location...", "Vanessa"],
+		["...Here's hoping it isn't any more dangerous than this one.", "Vanessa"],
+		["_func", [["salvage"]]]
+	]
+} 

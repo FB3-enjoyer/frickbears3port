@@ -1,0 +1,50 @@
+{
+	"player_height": 48,
+	"player_sneak_height": 16,
+
+	"withered_bonnie": "clanker",
+	"dreadbear": [["YOU! ROBOT!", "Dreadbear"]],
+
+	"ability": 18,
+	"fld_parameters":
+	{
+		"animatronics":              [ 16 ],
+		"unkillable_animatronics":   [ ],
+		"upgrades":                  [ ],
+		"minigames":                 [ 1 , 2 , 8 ],
+		"consumables":               [ ],
+		"perma_challenge":           -1,
+		"extra_money":               0,
+		
+		"boosted_animatronics":      [ ],
+		"boosted_shops":             [ ],
+		"disabled_shops":            [ ],
+		"natural_regimen":           -1,
+
+		"upgrades_purchasable":      true,
+		"cartridges_purchasable":    true,
+		"consumables_purchasable":   true,
+
+		"starting_power":            100,
+		"starting_tokens":           0,
+		"minigame_token_multiplier": 1,
+		"blocked_token_multiplier":  1,
+		"minigame_power_gain":       0,
+
+		"power_bonus_multiplier":    1,
+		"token_bonus_multiplier":    1,
+		"salvage_bonus_multiplier":  1,
+
+		"shop_discount":             1,
+		
+		"power_rate":                1,
+		"temperature_rate":          1,
+		"aggro_multiplier":          1,
+		"starting_quota_increase":   0,
+		"nightly_quota_increase":    0,
+
+		"point_goal_base":           50,
+		"point_goal_nightly":        0,
+		"randomize_minigames":	     false,
+	}
+}

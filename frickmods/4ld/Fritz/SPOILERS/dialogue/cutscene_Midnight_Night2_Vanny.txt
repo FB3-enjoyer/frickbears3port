@@ -1,0 +1,78 @@
+{"DIALOGUE":
+	[
+		["Another shift down...", ""],
+		["You find yourself humming a tune as you walk out into the parking lot.", ""],
+		["_skip"],
+		["Ships were made for sinking, whiskey made for drinking, if we were made of-.", "Fritz"],
+		["_func",
+			[
+				["addActor", 1, "sTalksprites_Vanny"], 
+				["playMusic", "musMidnight_Vanny", 1], 
+				["fadeMusic", "musMidnight_Vanny", 1, 0]
+			]
+		],
+		
+		["Ah, THERE you are~!", "White Rabbit"],
+		["BAH!", "Fritz"],
+		["_effect", 0, 4, "Shake"],
+		["...Wait, no, that's not how the song goes.", "Fritz"],
+		["_func", [["setActor", 2]]],
+		["...Uh, AHEM.", "White Rabbit"],
+		["Ah, yes, hello! Didn't see you there. Did you...need something?", "Fritz"],
+		["_func", [["setActor", 5]]],
+		["Fuhuhu, oh, DO I! See, I've been keeping an eye on you for some time...but I was hoping I'd get to chat with you one-on-one.", "White Rabbit"],
+		["...Keeping an eye on me? For how long?", "Fritz"],
+		["_func", [["setActor", 4]]],
+		["About 23 hours and 17 minutes.", "White Rabbit"],
+		["_func", [["setActor", 6]]],
+		["And in that time, you've put on a SHOW! Seriously, watching you deal with that mechanized menagerie so effortlessly...", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["It's frankly psychotic, which tells me you've got what it takes.", "White Rabbit"],
+		["Oh, you're too kind!", "Fritz"],
+		["Far too kind. She wants something from you.", ""],
+		["_func", [["setActor", 1]]],
+		
+		["The way you were somehow able to tame Springtrap of all animatronics, too...I've never seen anything quite like it!", "White Rabbit"],
+		["...Springtrap?", "Fritz"],
+		["_func", [["setActor", 4]]],
+		["...Uh, yeah. Surely someone as skilled at this as you are knows who that is, right...?", "White Rabbit"],
+		["Ah, no! I'm actually rather new here, you see.", "Fritz"],
+		["_func", [["setActor", 2]]],
+		["...Seriously? But, wait...if you just started working here, how are you able to...y'know, do all that?", "White Rabbit"],
+		["Oh, it's a cerebral condition, I'm pretty sure.", "Fritz"],
+		["_func", [["setActor", 4]]],
+		["...Ah. I see.", "White Rabbit"],
+		["_func", [["setActor", 0]]],
+		["Well, WHATEVER it is...you getting your hands on Springtrap tells me you've got the eye of a collector!", "White Rabbit"],
+		["_func", [["setActor", 3]]],
+		["And while you found gold...you haven't yet struck oil.", "White Rabbit"],
+		["_func", [["setActor", 55]]],
+		["Although, if you'd like to listen...I can change that. I can help you find the rest.", "White Rabbit"],
+		["\"There's...more? More like him?\", you think to yourself.", ""],
+		["This could be...revolutionary. A breakthrough. Quite possibly everything you ever could have wanted.", ""],
+		["Where are they?", "Fritz"],
+		["_func", [["setActor", 2]]],
+		["...Woah, really? Just like that?", "White Rabbit"],
+		["Do you really think I could turn down such an opportunity? Just point me to them, and I'll get them.", "Fritz"],
+		["_func", [["setActor", 3]]],
+		["...Uh, okay, wow, alright! I guess I was right about you after all!", "White Rabbit"],
+		["_func", [["setActor", 0]]],
+		["Just keep an eye out at the next couple abandoned locations your boss sends you to. If anything looks particularly valuable, bring it to me.", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["I look forward to seeing what you drag back with you tomorrow! Mweeheehee...", "White Rabbit"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Vanny", 0, 1000]
+			]
+		],
+		
+		["...And, just as suddenly as she appeared, the mysterious white rabbit disappeared into the darkness.", ""],
+		["Surely she wants something out of this transaction...", ""],
+		["...And you know nobody would want such articulate machines just for the sake of collecting them.", ""],
+		["What could it be that she wants? What could these animatronics truly entail? Does she know how dumb she looks in that costume?", ""],
+		["And, most importantly...", ""],
+		["...How could you resist such an offer?", ""],
+		["_func", [["salvage"]]]
+	]
+} 

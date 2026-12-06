@@ -1,0 +1,3 @@
+[
+	[ "Ughh, I hate this place!" , 0 ], [ "How the heck am I gonna get out of here!?" , 2.6 ]
+]

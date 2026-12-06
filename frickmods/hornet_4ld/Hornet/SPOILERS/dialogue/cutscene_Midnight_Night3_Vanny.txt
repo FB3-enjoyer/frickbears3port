@@ -1,0 +1,56 @@
+{"DIALOGUE":
+	[
+		["...It's the 'collector'.", "Hornet"],
+		["_func",
+			[
+				["addActor", 1, "sTalksprites_Vanny"], 
+				["playMusic", "musMidnight_Vanny", 1], 
+				["fadeMusic", "musMidnight_Vanny", 1, 0]
+			]
+		],
+		
+		["Well, well, well! Look at you, you little lunatic! You actually pulled through!", "White Rabbit"],
+		["_func", [["setActor", 2]]],
+		["Mweeheehee, I was honestly expecting you to flake on me... I guess you must be some sorta masochist, huh?", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["Don't worry, don't worry... I like that about you.", "White Rabbit"],
+		["Do not confuse my dedication to such things. I still do not trust you fully.", "Hornet"],
+		["_func", [["setActor", 0]]],
+		["Oh, but it's not just that, y'know. I'm more referring to everything else that's gone on here!", "White Rabbit"],
+		["Everything else?", "Hornet"],
+		["_func", [["setActor", 2]]],
+		["...Oh. Right. I forgot you were new here.", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["Y'know, you REALLY should do more research before working with someone...I know I have!", "White Rabbit"],
+		["You speak much, yet I hear nothing useful.", "Hornet"],
+		["If you are so experienced, do tell me what you know.", "Hornet"],
+		["_func", [["setActor", 1]]],
+		["Oh, I'd LOVE to!", "White Rabbit"],
+		["_func", [["setActor", 2]]],
+		["...It'll have to wait for tomorrow, though.", "White Rabbit"],
+		["_func", [["setActor", 3]]],
+		["After all, we both have work to do, don't we?", "White Rabbit"],
+		["If you are trying to seem trustworthy, you are failing.", "Hornet"],
+		["Miserably.", "Hornet"],
+		["_func", [["setActor", 0]]],
+		["Well, I don't want to ruin a surprise!", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["Carrot-and-stick, my friend! What fun is a task if you don't have a prize waiting for you at the end?", "White Rabbit"],
+		["Carrot... and stick?", "Hornet"],
+		["_func", [["setActor", 2]]],
+		["...Oh, nothing, nothing! I think I just used the wrong saying there, mweehee...", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["Either way, I'll see you tomorrow. Don't let me down~!", "White Rabbit"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Vanny", 0, 1000]
+			]
+		],
+		
+		["And so, the white rabbit disappeared into the darkness yet again.", ""],
+		["...", "Hornet"],
+		["...What are you planning?", "Hornet"],
+		["_func", [["salvage"]]]
+	]
+} 

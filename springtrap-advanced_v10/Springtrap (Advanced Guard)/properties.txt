@@ -1,0 +1,27 @@
+{
+	"player_height": 48,
+	"player_sneak_height": 16,
+	
+	"theme_intro": ["musIntro.ogg", 1],
+	"theme_game_over": ["sfxGameOver.ogg", 1],
+	"theme_victory": ["sfxVictory.ogg", 1],
+	"theme_victory_night5": ["sfxVictory5.ogg", 1],
+	"theme_victory_night6": ["sfxVictory6.ogg", 1],
+	
+
+	"maze_rules_poster": [["...Ugh, I don't even want to know how the human mind would think such things.", "Springtrap"]],
+	"maze_newspaper_1": [["...Wow, How long have I been in that saferoom for?", "Springtrap"]],
+	"maze_newspaper_2": [["...(Maybe I should invest in stronger hydraulics. It's much more painless.)", "Springtrap"]],
+	"maze_newspaper_3": [["...Frickbear's? Is that the best he can come up with? Honestly, what even matters at this point?", "Springtrap"]],
+	
+	"upgrade_cadet_story": [["Oh come on, this is just the Jack and the Beanstalk story.", "Springtrap"],
+		["YOU ASKED FOR A STORY. I AM TELLING YOU A STORY. I DO NOT SEE THE ISSUE.", "Upgrade Cadet"],
+		["You made me pay for a story I once told to my kids! Can't you make something original for once?!", "Springtrap"],
+		["IT IS A GOOD STORY. ANY ALTERATIONS WOULD DISTRACT FROM ITS MESSAGE.", "Upgrade Cadet"],
+		["Fine, proceed with your story.", "Springtrap"]],
+	"withered_bonnie": "conejo gordo y mohoso",
+	"bb_quiz_answer": "Revenge",
+	"helpy": [["I appreciate it, but-", "Springtrap"]],
+	"psy_friend_fredbear_house": [["Wait a sec, This is MY house! Why would they lead me to my own home?!", "Springtrap"]],
+	"dreadbear": [["YOU! MISTER RABBIT MAN!", "Dreadbear"]]
+}

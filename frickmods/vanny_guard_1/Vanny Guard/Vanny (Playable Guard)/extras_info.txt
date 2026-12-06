@@ -1,0 +1,7 @@
+{
+	"FULL_NAME": "Vanny",
+	"DEV_NOTES": "Created by: LolzhaxEnjoyer123 and Im_Trovert.\n\nWhen I found out that Vanny was considered a custom guard but got scrapped I was kinda let down, but I understand why she wasn't included, but now she's a playable guard! Now you may be thinking: 'So there's 2 Vannys now or what?' to answer that question; one is the real Vanny and the other one is a clone of her, but I'll let your guys figure out who's the real Vanny and who's the clone Vanny. Another interesting fact is that the good ending was actually the first proper ending I modified (In terms of dialogues, of course) it was funny to give Vannabelle a redemption arc and also having a backstory with Michael. But anyway, this mod was really fun to make and I'm_Trovert did a really good job with the art!",
+	"DESCRIPTION": "DEBUT: FNaF: Security Breach and Frickbears 3 Mod (2021-2026)\n\n(Woah original description because Idk how to descibe this mod go brrrrr)
+
+Clad in a homemade rabbit costume, Vanny seeks to keep the Fazbear legacy alive by any means necessary - especially the worst parts of it. While always a big fan of horror movies and local legends ever since she was young, it wasn't until she learned of Freddy's that she went from a normal if a bit quirky girl to a full-on demented superfan. Former friends say she was never quite the same ever since she visited that horror attraction..."
+}

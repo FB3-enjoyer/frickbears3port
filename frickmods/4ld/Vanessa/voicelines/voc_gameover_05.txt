@@ -1,0 +1,3 @@
+[
+	[ "*SIGH*" , 0 ], [ "...Alright. I'm taking my fifteen." , 0.9 ]
+]

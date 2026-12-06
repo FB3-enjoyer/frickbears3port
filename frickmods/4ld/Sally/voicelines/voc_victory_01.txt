@@ -1,0 +1,3 @@
+[
+	[ "Huh? What?", 0], ["I...I can leave now?", 2.3], ["Finally!", 4.9]
+]

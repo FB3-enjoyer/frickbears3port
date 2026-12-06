@@ -1,0 +1,3 @@
+[
+	["That concludes training!", 0], ["Any questions before we do the real thing?", 1.7]
+]

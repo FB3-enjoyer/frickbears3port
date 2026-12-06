@@ -1,0 +1,78 @@
+{"DIALOGUE":
+	[
+		["...Is...someone outside?", "Tipsy Bird"],
+		["_func",
+			[
+				["addActor", 1, "sTalksprites_Michael"], 
+				["playMusic", "musMidnight_Michael", 1], 
+				["fadeMusic", "musMidnight_Michael", 1, 0]
+			]
+		],
+		
+		["Pardon me, but...you ARE the night watchwoman at this location, yes?", "Hooded Man"],
+		["Ayup! That's me!", "Tipsy Bird"],
+		["What's your name?", "Tipsy Bird"],
+		["_func", [["setActor", 4]]],
+		["O-oh...well...", "Hooded Man"],
+		["_func", [["setActor", 1]]],
+		["My name is Michael. Nice to meet you.", "Michael"],
+		["Nice to meet you, Michael! Name's Tipsy Bird!", "Tipsy Bird"],
+		["Why are you here out here this early in the morning?", "Tipsy Bird"],
+		["_func", [["setActor", 0]]],
+		["Oh, well...it's just that...there was something I wished to ask of you.", "Michael"],
+		["About what? I don't really have any money to give you or anything like that.", "Tipsy Bird"],
+		["_func", [["setActor", 1]]],
+		["Oh no, no no, nothing like that! It's, well...", "Michael"],
+		["_func", [["setActor", 1]]],
+		["Do you recognize this?", "Michael"],
+		["Out from his dingy sweater, Michael presents something familiar...", ""],
+		["...It's that Freddy mask you pried from the puppet's hands last night!", ""],
+		["The hell is that? Wait a minute...", "Tipsy Bird"],
+		["How the FRICK did you get your purple hands on that?", "Tipsy Bird"],
+		["_func", [["setActor", 2]]],
+		["I would've thought even you newer hires would at least remember to keep the entrances locked...", "Michael"],
+		["_func", [["setActor", 3]]],
+		["Or did your training go with the rest of the budget cuts?", "Michael"],
+		["I don't fully work here, but whatever...", "Tipsy Bird"],
+		
+		["_func", [["setActor", 2]]],
+		["...Regardless.", "Michael"],
+		["_func", [["setActor", 5]]],
+		["I just couldn't help but wonder what use you would have for something like this, knowing the hoops you must've jumped through to get it.", "Michael"],
+		["I...don't follow...?", "Tipsy Bird"],
+		["_func", [["setActor", 0]]],
+		["...Ah, right then, I suppose I never did explain myself, did I?", "Michael"],
+		["_func", [["setActor", 4]]],
+		["You see, as for myself...I suppose you could say I have a...loose end or two to tie up. A bit of a personal score to settle.", "Michael"],
+		["_func", [["setActor", 3]]],
+		["And in order to do so...I need these masks. All four of them.", "Michael"],
+		["So...?", "Tipsy Bird"],
+		["_func", [["setActor", 0]]],
+		["...You bring the masks to me, that's all you gotta do.", "Michael"],
+		["_func", [["setActor", 2]]],
+		["If you intend to continue visiting the other abandoned Freddy's locations as you have been already, you should quickly find the rest.", "Michael"],
+		["_func", [["setActor", 5]]],
+		["I simply ask that you continue to collect them all and bring them to me.", "Michael"],
+		["...Uhm...Alright! I'll try to help ya!", "Tipsy Bird"],
+		["_func", [["setActor", 2]]],
+		["Ah, thank you.", "Michael"],
+		["_func", [["setActor", 0]]],
+		["You know...I thought you weren't gonna be so cooperative.", "Michael"],
+		["_func", [["setActor", 1]]],
+		["...Just know that you'd be making an old friend of mine and me very, very happy.", "Michael"],
+		["_func", [["setActor", 3]]],
+		["Until next time, Tipsy.", "Michael"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Michael", 0, 1000]
+			]
+		],
+		
+		["...And, just as suddenly as he appeared, the mysterious hooded man disappeared into the darkness.", ""],
+		["...What a nice guy!", "Tipsy Bird"],
+		["Even if he looks like a homeless guy, he seemed nice!", "Tipsy Bird"],
+		["...Anyway, I have to get back to work!", "Tipsy Bird"],
+		["_func", [["salvage"]]]
+	]
+} 

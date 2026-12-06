@@ -1,0 +1,3 @@
+[
+	[ "Did you say somethin'?", 0], ["I-I couldn't...I couldn't hear you.", 0.9]
+]

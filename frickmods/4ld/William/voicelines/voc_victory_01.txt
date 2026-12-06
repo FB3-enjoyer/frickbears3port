@@ -1,0 +1,3 @@
+[
+	[ "*LAUGHTER*", 0], ["Look how SMALL you are!", 1.4]
+]

@@ -1,0 +1,37 @@
+{"DIALOGUE":
+	[
+		["First night.", "Hornet"],
+		["_skip"],
+		["Honestly, I expected more of a challe-", "Hornet"],
+		["_delay", 120],
+		["_func", [["playSound", "sfxPhoneRing", 10, true]]],
+		["...Hmph.", "Hornet"],
+		["_func",
+			[
+				["stopSound", "sfxPhoneRing"],
+				["playSound", "sfxPhonePickup", 10, false]
+			]
+		],
+		["_delay", 120],
+		
+		["Ring ring! Hey, is this stupid thing on?", "The Boss"],
+		["_func", [["playMusic", "musMidnight_TheBoss", 0.5]]],
+		["Hey, stooge! Great work tonight or whatever.", "The Boss"],
+		["Big news! Your good-for-nothing coworker isn't picking up his calls, so it looks like you get to work overtime!", "The Boss"],
+		["Overtime? Does it mean I have to deal with your killer creations even more?", "Hornet"],
+		["Oh yeah, you do! And you're still getting paid for this too!", "The Boss"],
+		["Go to the address I sent you! Some chump will explain the rest when you get there.", "The Boss"],
+		["Good luck or whatever!", "The Boss"],
+		["_delay", 120],
+		["_func",
+			[
+				["stopSound", "musMidnight_TheBoss"],
+				["playSound", "sfxPhonePickup", 10, false]
+			]
+		],
+		
+		["How obnoxious.", "Hornet"],
+		["Perhaps next time we meet, I should use my needle on him to shut him up.", "Hornet"],
+		["_func", [["salvage"]]]
+	]
+} 

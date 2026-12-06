@@ -1,0 +1,3 @@
+[
+	[ "UGH, NO! NOT AGAIN!" , 0 ], [ "Stupid, stupid, stupid, STUPID...!" , 2.4 ]
+]

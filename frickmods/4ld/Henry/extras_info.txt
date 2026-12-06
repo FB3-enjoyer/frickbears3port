@@ -1,0 +1,6 @@
+{
+	"FULL_NAME": "Henry Emily",
+	"DEV_NOTES": "There was a point in time where we were considering making Henry a bit more Morally Gray and having him be the one willingly cutting every corner he can just to keep the company alive for as long as possible... At one point, we were even considering making him the true identity of Fredbear! However, as you can probably tell, these ideas were scrapped pretty early on.",
+	"DESCRIPTION": "Henry was once just a lowly software developer, barely scraping by with his startup brand EmilySoft, desperately searching for a way he could turn his rudimentary arcade games into a living for himself. Fortunately, a chance meeting with a roboticist exhibiting his inventions at a local amusements expo would soon become a lifelong business partnership, and the eventual creation of Freddy Fazbear's Pizza! Even after tragedy after tragedy, including the death of his daughter and the disappearance of that business partner, he seems to be determined to keep the company alive at all costs - including but not limited to the reputation of the brand and the safety of his employees. Some say he's just sentimental to an unhealthy degree, but could there be a deeper reason...?",
+	"VACredit": "RecD"
+}

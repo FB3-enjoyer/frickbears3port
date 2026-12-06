@@ -1,0 +1,6 @@
+{
+	"FULL_NAME": "Fiona Murray",
+	"DEV_NOTES": "I feel like Fiona hasn't gotten much attention in fanworks, although to be fair that may just be because she's so new. Regardless, I thought she deserved to be here! Her being here alongside Henry, William and Edwin means the whole Fazbear Founder Quartet is in here together, which also meant I got to be cute and make each of their masks correspond to one of the four prototype springlock suits from SotM, much like how the main four guards correspond to the main four animatronics.",
+	"DESCRIPTION": "For what Edwin had in technical prowess, he sadly never could match his father when it came to designing appealing characters clients would actually want to buy costumes of...so it's fortunate for him that Fiona had come along! In a company largely only run by corporate suits and salesmen, Fiona brought a creative spark and artistic vision that MCM - and especially Edwin - were in desperate need of. Despite the story the company tries to peddle these days, many of Fazbear's most famous characters were first conceptualized by her! For all the tragedies that have transpired to taint the image of these characters in many's minds, it's thanks to her that they still manage to win over the hearts of so many... Do you think she would've been happy to see how far they've come?",
+	"VACredit": "angelfaise"
+}

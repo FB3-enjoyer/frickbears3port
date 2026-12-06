@@ -1,0 +1,63 @@
+{"DIALOGUE":
+	[
+		["(It's Michael again!)", "Fritz"],
+		["_func",
+			[
+				["addActor", 0, "sTalksprites_Michael"], 
+				["playMusic", "musMidnight_Michael", 1], 
+				["fadeMusic", "musMidnight_Michael", 1, 0]
+			]
+		],
+		
+		["Ah, good to see you again. You found the third one.", "Michael"],
+		["A veritable hat trick!", "Fritz"],
+		["What are you...", "Michael"],
+		["_func", [["setActor", 0]]],
+		["_skip"],
+		["Without another word, you procure the mask once more...", ""],
+		["...As well as a matching one.", ""],
+		["I've a theory, if you'll indulge me.", "Fritz"],
+		["One of these is the mask you're looking for. The other is simply a spare Chica head from backstage. Can you tell me which is the former?", "Fritz"],
+		["_func", [["setActor", 4]]],
+		["He gives a knowing glance, then confidently taps the one in your right hand.", ""],
+		["You forgo the mask, and toss the spare head into the nearby street gutter.", ""],
+		["Fascinating! I'd been wondering for some time what may make these so special.", "Fritz"],
+		["Any layman surely wouldn't tell the difference. Having guessed so assuredly, you must have some connection with them!", "Fritz"],
+		["_func", [["setActor", 1]]],
+		["...How much do you know, Fritz?", "Michael"],
+		["More than others, less than you. I've done my fair share of research, but I've still only theories to my name.", "Fritz"],
+		["I've shied away from questions for some time now, but, if you may, I would like you to enlighten me on your relationship with these masks!", "Fritz"],
+		
+		["_func", [["setActor", 5]]],
+		["Oh, Fritz...you have to understand I've kept such information from you for a reason.", "Michael"],
+		
+		["_func", [["setActor", 1]]],
+		["...But, perhaps I could indulge you, just a little.", "Michael"],
+		["_func", [["setActor", 2]]],
+		["Through a web of deceit and treachery, these masks have seen it all. Each is fueled by the suffering brought on by Fazbear's.", "Michael"],
+		["_func", [["setActor", 3]]],
+		["Since its conception, this restaurant has been a place of pure dread and delirium.", "Michael"],
+		["_func", [["setActor", 4]]],
+		["...All shrouded by the facade of an overweight cartoon bear.", "Michael"],
+		["_func", [["setActor", 1]]],
+		["If I were to explain any further, I fear even YOU wouldn't believe me. ...No offense, of course.", "Michael"],
+		["None taken! I wear the \"freak of nature\" title with pride.", "Fritz"],
+		["_func", [["setActor", 5]]],
+		["I know it's unfair to leave you in the dark...but the only true way to understand all of this is to see it through to the end.", "Michael"],
+		["_func", [["setActor", 3]]],
+		["Follow my word to the letter. Bring me the last mask, and trust that this all will not be for nothing.", "Michael"],
+		["_func", [["setActor", 0]]],
+		["...Please.", "Michael"],
+		["...I'll see you tomorrow, Michael.", "Fritz"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Michael", 0, 1000]
+			]
+		],
+		
+		["...And so, Michael vanished once more.", ""],
+		["...You'd best get going. You have work to do.", ""],
+		["_func", [["salvage"]]]
+	]
+}

@@ -1,0 +1,6 @@
+{
+	"FULL_NAME": "Cassie",
+	"DEV_NOTES": "Cassie was mainly added to fulfill a mechanical niche! As we were figuring out guard mechanics I quickly realized that a lot of guards' abilities rewarded staying in the cams while very few rewarded staying in the office. Cassie's ability was included to help correct that! The ability was actually thought up first, though Cassie wound up being a pretty natural fit since no other character in the series really has the close association with masks that she does. Plus, she IS another actual FNaF protagonist, and a pretty unique one at that!",
+	"DESCRIPTION": "Cassie's always been hard up for company. She's struggled to make connections in school, and not even her dad pulling some strings to throw her parties at the hottest megamall in town could bring people in... But that's not to say she has no friends at all! She became fast friends with Gregory, a fellow outcast with ambition too grand for any parent wrangle, and an attitude only Cassie would be kind enough to have the patience for. There's nothing Cassie wouldn't do to help a friend... But maybe she should learn to help herself first.",
+	"VACredit": "MayDoesAThing"
+}

@@ -1,0 +1,3 @@
+[
+	[ "As the old saying goes:" , 0 ], [ "Make hay while the sun shines!" , 1.8 ]
+]

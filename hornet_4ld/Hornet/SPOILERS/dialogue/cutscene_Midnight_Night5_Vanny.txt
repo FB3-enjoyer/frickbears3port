@@ -1,0 +1,62 @@
+{"DIALOGUE":
+	[
+		["_func",
+			[
+				["addActor", 1, "sTalksprites_Vanny"], 
+				["playMusic", "musMidnight_Vanny", 1], 
+				["fadeMusic", "musMidnight_Vanny", 1, 0]
+			]
+		],
+		
+		["...Oh, you beautiful, BEAUTIFUL little thing, you!", "White Rabbit"],
+		["_func", [["setActor", 3]]],
+		["You really got them...ALL of them...", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["Oh, I'm so happy, I could KISS you!", "White Rabbit"],
+		["Do. Not.", "Hornet"],
+		["...but, with everything done, what are you going to do now?", "Hornet"],
+		["_func", [["setActor", 4]]],
+		["...Now?", "White Rabbit"],
+		["_func", [["setActor", 6]]],
+		["Ah yes, yes...I've got all the pieces I need now...I should be able to get it together in no time!", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["...If you can give me a day.", "White Rabbit"],
+		["You think I would trust you to do anything you want to for a whole day?", "Hornet"],
+		["(Focus. I still don't know what is it she's planning.)", "Hornet"],
+		["_func", [["setActor", 2]]],
+		["Fahaha, oh come on! How can you not trust a pretty face like me~?", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["I just want to prepare my big ol' 'Thank you!' gift for your hard work~!", "White Rabbit"],
+		["_func", [["setActor", 6]]],
+		["Once you get it, you'll feel like your whole life has been leading up to it! It's...it's priceless!", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["I'd even go as far to say it's to DIE for!", "White Rabbit"],
+		["Yet it sounds like a threat.", "Hornet"],
+		["_func", [["setActor", 2]]],
+		["Oh, calm down, it's only a joke...", "White Rabbit"],
+		["_func", [["setActor", 0]]],
+		["Really though, come back here tomorrow, 12 AM. You will NOT wanna miss what I have for you.", "White Rabbit"],
+		["_skip"],
+		["Hold it-", "Hornet"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Vanny", 0, 1000]
+			]
+		],
+		
+		["And so, the white rabbit disappeared into the darkness...for what may be the final time.", ""],
+		["...It is fine.", "Hornet"],
+		["Once I am there, I will get the answers out of her.", "Hornet"],
+		["Even if I would need to use my needle.", "Hornet"],
+		
+		["_split", false, "HasTalbert", true, 
+			[
+				["_money"]
+			],	
+			[
+				["_func", [["night6", "vanny"]]]
+			]
+		]
+	]
+} 

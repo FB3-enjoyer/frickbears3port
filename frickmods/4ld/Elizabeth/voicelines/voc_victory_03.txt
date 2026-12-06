@@ -1,0 +1,3 @@
+[
+	[ "And that's why I'M the prettiest princess!" , 0 ], [ "Because I'M at the top of a tower" , 2.5 ], [ "where ALL pretty princesses are." , 4.4 ]
+]

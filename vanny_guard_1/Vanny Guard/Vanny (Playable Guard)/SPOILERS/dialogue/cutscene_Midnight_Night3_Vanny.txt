@@ -1,0 +1,57 @@
+{"DIALOGUE":
+	[
+		["Oooh! It's my clone again!", "Vanny"],
+		["_func",
+			[
+				["addActor", 1, "sTalksprites_Vanny"], 
+				["playMusic", "musMidnight_Vanny", 1], 
+				["fadeMusic", "musMidnight_Vanny", 1, 0]
+			]
+		],
+		
+		["Well, well, well! Look at you, my dear clone! You actually pulled through!", "White Rabbit"],
+		["_func", [["setActor", 2]]],
+		["Mweeheehee, I was honestly expecting you to flake on me... I guess you must be some sorta masochist, huh?", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["Don't worry, don't worry... I like that about you.", "White Rabbit"],
+		["The animatronics Mr. Afton built over the Years are super interesting!", "Vanny"],
+		["The way he built those machines simply fascinates me!", "Vanny"],
+		["_func", [["setActor", 4]]],
+		["...", "White Rabbit"],
+		["...?", "Vanny"],
+		["_func", [["setActor", 2]]],
+		["...Oh. Right. I forgot you were my clone for a second.", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["Y'know, clone, since we have the same objective in mind...uhm...", "White Rabbit"],
+		["Keep going, I'm listening.", "Vanny"],
+		["_func", [["setActor", 3]]],
+		["Oh, but that would ruin the surprise!", "White Rabbit"],
+		["_func", [["setActor", 3]]],
+		["...It'll have to wait for tomorrow, though.", "White Rabbit"],
+		["_func", [["setActor", 3]]],
+		["After all, we both have work to do, don't we?", "White Rabbit"],
+		["I'm sure your plan is similar to mine, so yeah, I'll wait until tomorrow.", "Vanny"],
+		["_func", [["setActor", 0]]],
+		["Yes, yes, our plans are VERY similar, but you'll have to do the heavy work for me.", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["I don't like getting my hands dirty...sometimes...", "White Rabbit"],
+		["I'm sure you're right! It's fun helping my clone, mweeheehee", "Vanny"],
+		["_func", [["setActor", 1]]],
+		["And I gotta thank you for helping me! I'm sure you'll love the surprise as much as I do!", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["...Just get the other two and the job is done, my dear clone!", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["Either way, I'll see you tomorrow, clone. Don't let me down~!", "White Rabbit"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Vanny", 0, 1000]
+			]
+		],
+		
+		["And so, the white rabbit that oddly looks like you disappeared into the darkness yet again.", ""],
+		["...", "Vanny"],
+		["I'm starting to like the idea that I have a clone of myself who has my same plan!", "Vanny"],
+		["_func", [["salvage"]]]
+	]
+} 

@@ -1,0 +1,63 @@
+{"DIALOGUE":
+	[
+		["_func",
+			[
+				["addActor", 0, "sTalksprites_Michael"], 
+				["playMusic", "musMidnight_Michael", 1], 
+				["fadeMusic", "musMidnight_Michael", 1, 0]
+			]
+		],
+		
+		["Wordlessly, you hand the final mask to Michael.", ""],
+		["You watch as he stares into its eyes...shuddering.", ""],
+		["_func", [["setActor", 4]]],
+		["...Right. It's time.", "Michael"],
+		["_func", [["setActor", 1]]],
+		["I've asked a lot of you, Fritz...but as we reach the final hurdle, I must tell you this here and now:", "Michael"],
+		["_func", [["setActor", 3]]],
+		["There's no turning back past this point.", "Michael"],
+		["OhoHO! Implying I would give up at the pinnacle of our success? I thought you'd know me better by now, Michael!", "Fritz"],
+		["_func", [["setActor", 5]]],
+		["...Heh. Fair enough.", "Michael"],
+		["_func", [["setActor", 1]]],
+		["Our stubbornness should prove fruitful, as we'll see with this.", "Michael"],
+		["Michael procures a portable game console from his pocket and hands it to you.", ""],
+		["You grasp it, testing its weight in your hands. Nothing special about it speaks to you.", ""],
+		
+		["_func", [["setActor", 2]]],
+		["You've no doubt noticed by now, but the animatronics you've encountered are...spirited, in the literal sense.", "Michael"],
+		["Paranormal activity IS the simplest explanation for everything that's transpired so far, yes.", "Fritz"],
+        ["_func", [["setActor", 5]]],
+		["Indeed...", "Michael"],
+		["_func", [["setActor", 0]]],
+		["And I've reason to believe that electronics like that handheld can act as a sort of medium for these spirits to communicate with us.", "Michael"],
+		["Right! Well, what do you say we head back inside and get this started?", "Fritz"],
+		["_skip"],
+		["_func", [["setActor", 1]]],
+		["No! No, not yet. Tomorrow. It has to be tomorrow.", "Michael"],
+		["...Right! Tomorrow, then.", "Fritz"],
+		["_func", [["setActor", 0]]],
+		["We'll reconvene here then. Get some good rest, Fritz.", "Michael"],
+		["_func", [["setActor", 5]]],
+		["And...thank you for everything.", "Michael"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Michael", 0, 1000]
+			]
+		],
+		
+		["And so, Michael returns to the darkness. For a moment, he stops, looks you in the eye, and nods, before continuing on his way.", ""],
+		["There's a lot that could go wrong tomorrow, but in spite your natural reservations...", ""],
+		["...You steel yourself, and prepare for what's to come.", ""],
+		
+		["_split", false, "HasTalbert", true, 
+			[
+				["_money"]
+			],
+			[
+				["_func", [["night6", "michael"]]]
+			]
+		]
+	]
+} 

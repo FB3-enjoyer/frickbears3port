@@ -1,0 +1,6 @@
+{
+	"FULL_NAME": "Vannabelle Dewlap",
+	"DEV_NOTES": "Vanny was never even intended to take off her mask at first, but I'm glad we changed our minds! I think it's really awesome how popular Vannabelle wound up being after the base game released, given she only appears like...twice throughout the entire thing, compared to her masked Vanny self who gets a gazillion lines of dialogue and a bunch of different talk sprites. Maybe it's a little strange that only her unmasked self gets to be playable here while Michael keeps the exact same appearance between his base game and Four Layers Down appearances...but I think it's what the people would've wanted anyway.",
+	"DESCRIPTION": "What started as a flicker of interest in the mind of this peppy new QA tester had soon turned into a full-on obsession. An obsession that turned into a downward spiral - one that cost her her family, her friends, her job - until her obsession was all that she was left with. It was only in her last breath, with a metallic coil pierced through her chest, that Vannabelle had finally become herself again.",
+	"VACredit": "Frostee"
+}

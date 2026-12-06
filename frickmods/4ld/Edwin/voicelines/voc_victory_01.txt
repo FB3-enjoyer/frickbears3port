@@ -1,0 +1,3 @@
+[
+	[ "Not to toot my own horn or anything, but...", 0], ["I was pretty incredible, wasn't I?", 1.9]
+]

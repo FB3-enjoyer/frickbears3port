@@ -1,0 +1,3 @@
+[
+	[ "It...could be worse!" , 0 ], [ "I could be fending off...caffeinated...knife-wielding grandmas!" , 1.7 ]
+]

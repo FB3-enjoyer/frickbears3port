@@ -1,0 +1,4 @@
+{
+	"DIALOGUE":["Corpse."],
+	"FIRST_PERSON":"false"
+} 

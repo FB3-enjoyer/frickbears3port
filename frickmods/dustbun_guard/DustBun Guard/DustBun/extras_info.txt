@@ -1,0 +1,5 @@
+{
+	"FULL_NAME": "DustBun 'Easter' Girl",
+	"DEV_NOTES": "Created by LolzhaxEnjoyer123 and Im_Trovert.\n\nWho is she???",
+	"DESCRIPTION": "DEBUT: Frickbear's 3 Twitter Art & Mod (2026)\n\nDustBun 'Easter' Girl is a waitress at the Jr's location, that sadly got closed temporary due to gas leaks, so, DustBun had to make money in some other way, so she decided to take the nightwatch job at the Frickbear's location! With... her waitress clothes on... (don't ask)"
+}

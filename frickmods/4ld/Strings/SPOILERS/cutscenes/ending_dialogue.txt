@@ -1,0 +1,8 @@
+{
+	"DIALOGUE":
+		[
+			"Clanker"
+		],
+	"FIRST_PERSON":"true",
+	"PHOTO_CAPTION":"Clanker"
+} 

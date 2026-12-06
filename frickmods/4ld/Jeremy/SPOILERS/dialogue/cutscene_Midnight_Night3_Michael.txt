@@ -1,0 +1,73 @@
+{"DIALOGUE":
+	[
+		["(...Ah, he's back!)", "Jeremy"],
+		["_func",
+			[
+				["addActor", 0, "sTalksprites_Michael"], 
+				["playMusic", "musMidnight_Michael", 1], 
+				["fadeMusic", "musMidnight_Michael", 1, 0]
+			]
+		],
+		
+		["Ah, hello again. I was hoping I'd see you.", "Michael"],
+		["_func", [["setActor", 3]]],
+		["...I see you have yourself another one of the masks.", "Michael"],
+		["Sure do! Here you go! ", "Jeremy"],
+		["_func", [["setActor", 2]]],
+		["Yes, excellent...I had a feeling I could count on you.", "Michael"],
+		["Ha, it's really no problem. You know, I wouldn't have found it if not for that puppet!", "Jeremy"],
+		["_func", [["setActor", 0]]],
+		["...Puppet?", "Michael"],
+		["Yeah! Real friendly one, too. It was what gave me that mask!", "Jeremy"],
+		["_func", [["setActor", 2]]],
+		["That's...hmm.", "Michael"],
+		["_func", [["setActor", 5]]],
+		["(...Well, there's certainly some purpose behind it...but still, it seems...unlike her. Why would she be so willing to give them up...?)", "Michael"],
+		["...Er, do you need something?", "Jeremy"],
+		["_func", [["setActor", 1]]],
+		["...Oh, it's nothing.", "Michael"],
+		["_func", [["setActor", 4]]],
+		["It's just...not often the puppets are so trusting, you know. If they're so willing to work with you...", "Michael"],
+		["_func", [["setActor", 1]]],
+		["Well, I suppose you were the right choice for this job after all.", "Michael"],
+		
+		["_func", [["setActor", 2]]],
+		["Believe it or not, I've actually tried to gather the masks myself on a fair few occasions. Though the Marionette...", "Michael"],
+		["_func", [["setActor", 4]]],
+		["...Well, she doesn't like me very much.", "Michael"],
+		["Oh, I'm sure it's not like that! The robots have been nothing but friendly to me!", "Jeremy"],
+		["_func", [["setActor", 1]]],
+		["That's...hard for me to believe, to be honest with you.", "Michael"],
+		["_func", [["setActor", 0]]],
+		["But I suppose I envy your outlook...most can't help but feel like the animatronics have sinister intentions.", "Michael"],
+		["_func", [["setActor", 2]]],
+		["Hell, I suppose that goes for all the technology around here. Surely you've noticed yourself with those arcade cabinets.", "Michael"],
+		["The arcade cabinets? Are you kidding? Those have been friendly to me too! The last one gave me a present!", "Jeremy"],
+		["...Oh, wait. That's the weird part, isn't it?", "Jeremy"],
+		["_func", [["setActor", 1]]],
+		["The electronics here are especially susceptible to...well, interference, you could call it.", "Michael"],
+		["_func", [["setActor", 4]]],
+		["Easily influenced by outside forces, to a point that they almost act like a medium.", "Michael"],
+		["_func", [["setActor", 2]]],
+		["So who knows? Maybe that arcade cabinet was trying to tell you something.", "Michael"],
+		["_func", [["setActor", 1]]],
+		["And given that you found this mask...I suppose the message got through.", "Michael"],
+		["...", "Jeremy"],
+		["_func", [["setActor", 0]]],
+		["...Ah, I apologize. I imagine all of this seems a bit...out there.", "Michael"],
+		["_func", [["setActor", 1]]],
+		["Regardless, you've done well, but we've still work to do. I hope to see you again tomorrow.", "Michael"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Michael", 0, 1000]
+			]
+		],
+		
+		["...And, just as suddenly as he appeared, the mysterious hooded man disappeared into the darkness.", ""],
+		["...You know, I suppose there IS something a little strange about these things, now that I think about it...", "Jeremy"],
+		["...Hey, maybe I can ask him about them tomorrow! I'm sure he knows all about these.", "Jeremy"],
+		["For now, though...", "Jeremy"],
+		["_func", [["salvage"]]]
+	]
+} 

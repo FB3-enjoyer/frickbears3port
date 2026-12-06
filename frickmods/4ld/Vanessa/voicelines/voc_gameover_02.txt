@@ -1,0 +1,3 @@
+[
+	[ "A swing and a miss..." , 0 ], [ "Let's try that again!" , 1.7 ]
+]

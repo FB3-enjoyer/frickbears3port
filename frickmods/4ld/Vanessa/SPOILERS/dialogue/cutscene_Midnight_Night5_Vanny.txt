@@ -1,0 +1,44 @@
+{"DIALOGUE":
+	[
+		["_func",
+			[
+				["addActor", 0, "sTalksprites_Vanny"], 
+				["playMusic", "musMidnight_Vanny", 1], 
+				["fadeMusic", "musMidnight_Vanny", 1, 0]
+			]
+		],
+		
+		["...Oh, you beautiful, BEAUTIFUL little thing, you!", "White Rabbit"],
+		["Let me make one thing clear: We are NOT working together.", "Vanessa"],
+		["_func", [["setActor", 2]]],
+		["Oh, give it up already! You do exactly what I want you to, and you still act like we're not on the same page here...?", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["...But hey, what does it really matter, huh? I got what I need, so what am I complaining about?", "White Rabbit"],
+		["_func", [["setActor", 0]]],
+		["...You wouldn't happen to be available tomorrow night, would you? I did have a bit of a reward for you.", "White Rabbit"],
+		["Oh, I'm available.", "Vanessa"],
+		["You and me are gonna end this right here, tomorrow night, 12 AM.", "Vanessa"],
+		["I know exactly what you're going to do...and I know exactly how it's gonna go.", "Vanessa"],
+		["_func", [["setActor", 1]]],
+		["Oh, perfect, perfect! It's a date, then!", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["...And something tells me it'll be a date to die for.", "White Rabbit"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Vanny", 0, 1000]
+			]
+		],
+		
+		["...It'll be to die for, alright.", "Vanessa"],
+		
+		["_split", false, "HasTalbert", true, 
+			[
+				["_money"]
+			],	
+			[
+				["_func", [["night6", "vanny"]]]
+			]
+		]
+	]
+} 

@@ -1,0 +1,3 @@
+[
+	["Yeah! YEAH! D-Do you know who I am!?", 0], ["I'm the man!", 3.2], ["I'm the man who does...the security guard stuff!", 4.4], ["YEAH! Five Nights at...STUPID'S!", 7.2], ["SHUT UP!!", 9.7]
+]

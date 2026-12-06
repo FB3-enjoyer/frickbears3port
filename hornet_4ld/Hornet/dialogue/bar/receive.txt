@@ -1,0 +1,195 @@
+{
+	"GENERIC":
+	[
+		["I appreciate the gesture, but I don't think this place has the beverage I would dri-", "Hornet"],
+		["(...Is that flea brew?)", "Hornet"],
+		["...I see.", "Hornet"],
+		["Feels like you might need my assistance. Working together might make our chances at escape much larger.", "Hornet"],
+	],
+	"Mike":
+	[
+		["Hey there, you uh. Kinda hard to not recognise out most clients this joint has.", "Mike"],
+		["It is true that I am not from around here-", "Hornet"],
+		["You mean literal Faz-Afterlife?", "Mike"],
+		["...", "Hornet"],
+		["...", "Mike"],
+		["Okay, how about instead of this awkward silence you help me getting out of here?", "Mike"],
+		["That's an acceptable alternative.", "Hornet"],
+	],
+	"Jeremy":
+	[
+		["Hello there, miss! You look tough.", "Jeremy"],
+		["Especially with... a giant weapon you are carrying around?...", "Jeremy"],
+		["That is a needle, a useful tool in combat.", "Hornet"],
+		["A needle? Does that mean you stitch stuff?", "Jeremy"],
+		["That is... not wrong, but it is used for way more.", "Hornet"],
+		["For example, I assume you need my protection from those wretched automatons.", "Hornet"],
+		["Oh the animatronics? Y-yeah, I wouldn't mind not... having my face hurt more than it is...", "Jeremy"],
+		["Very well then, let's move forward.", "Hornet"],
+	],
+	"Vanessa":
+	[
+		["So uhm...", "Vanessa"],
+		["Tsk...", "Vanessa"],
+		["Is that a costume or...", "Vanessa"],
+		["Is that an actually serious question?", "Hornet"],
+		["W-well, you can't blame me for assuming!", "Vanessa"],
+		["I am certain I can.", "Hornet"],
+		["But no, it's NOT a costume.", "Hornet"],
+		["I came from a kingdom far away from here.", "Hornet"],
+		["Oh, a kingdom? Sucks that you ended up dead here, huh?", "Vanessa"],
+		["...", "Hornet"],
+		["Y-you know what, I am just gonna leave incase you are trying to make me double dead.", "Vanessa"],
+		["But you uh, welcome to follow me if you have less... murdery plans.", "Vanessa"],
+	],
+	"Fritz":
+	[
+		["Gotta say for a BUG or SPIDER or WHATEVER you are I expected you to be freakier!", "Fritz"],
+		["Do you often start a conversation like that?", "Hornet"],
+		["As often as I speak with a GIANT INSECT.", "Fritz"],
+		["Though I do want to know how strong is your body.", "Fritz"],
+		["Usually bugs are so HARD to kill, especially nowadays!", "Fritz"],
+		["Or spiders.", "Fritz"],
+		["Or- Oh who CARES!", "Fritz"],
+		["What matters is if you can give those animatronics some struggle! Between their TEETH or not!", "Fritz"],
+		["If that's my assistance you need, you could have just said so.", "Hornet"],
+		["But if anything to happen, you will be the one between their jaws.", "Hornet"],
+		["HEY the works for me!", "Fritz"],
+	],
+	"Michael":
+	[
+		["Out of everyone to fall deep down here, I am the most suprised to see you.", "Michael"],
+		["You've got that fighting spirit in you. Like mine, but it actually gets stuff done.", "Michael"],
+		["We do what we can. It's admirable to fight for what you think is right, even with your limitations.", "Hornet"],
+		["Although I never heard your reasoning as to why.", "Hornet"],
+		["Let's just say, I got a lot to clean up after my father.", "Michael"],
+		["Father's sins... Suprising to you, I can relate to that.", "Hornet"],
+		["Really? ...Well, if you want to join me, I wouldn't mind.", "Michael"],
+	],
+	"Vannabelle":
+	[
+		["I must say, while a bit weird at first, I think you costume is kinda cute.", "Vannabelle"],
+		["And that red dress? Oh I almost envy you~", "Vannabelle"],
+		["This is no costume. And that is a cloak, not a dress.", "Hornet"],
+		["A dress has no value for me during hunt.", "Hornet"],
+		["Oh so that's- That's just you?", "Vannabelle"],
+		["...", "Vannabelle"],
+		["Well I said what I said! You are still pretty cute~", "Vannabelle"],
+		["Hehe, how about you and I team up against whatever this place throws at us?", "Vannabelle"],
+		["If you promise to keep such remarks to a minimum, I cannot see why not.", "Hornet"],
+		["Aww, you are no fun! But I will try my best, hehe~", "Vannabelle"],
+	],
+	"Clark Fixy":
+	[
+		["You ain't around from here, I take it?", "Clark Fixy"],
+		["And not this Flipside nonsense, I mean back on top. At Freddy's.", "Clark Fixy"],
+		["I suppose my appearence tells no lies.", "Hornet"],
+		["Hey listen, I don't really care where you came from, but I heard you are pretty good fighter.", "Clark Fixy"],
+		["Most of those animatronics are pretty old stuff, but they are still really dangerous.", "Clark Fixy"],
+		["What am I getting is at that I could use your help, and I can PROBABLY be useful to you too.", "Clark Fixy"],
+		["You make a great argument, sir.", "Hornet"],
+	],
+	"The Boss":
+	[
+		["Oh.", "Hornet"],
+		["It's you.", "Hornet"],
+		["I am almost glad I ended up down here, because it means I could strike you down with my needle.", "Hornet"],
+		["Right here and n-", "Hornet"],
+		["Now hold, hold on.", "The Boss"],
+		["I get it, you don't like me (which is pretty weird everyone likes a guy like me).", "The Boss"],
+		["But I have been doing some good progress with escaping this stinkin' hole.", "The Boss"],
+		["If ya stab that toothpick into animatronics and not me, I am sure we can get out in no time.", "The Boss"],
+		["I get to my money, and you-", "The Boss"],
+		["Whatever you usually do, ya freaky bug.", "The Boss"],
+		["...", "Hornet"],
+		["You are lucky I would rather escape this place than end you.", "Hornet"],
+
+	],	
+	"Henry":
+	[
+		["Ecxuse me, miss. Couldn't help but notice you are sitting all alone.", "Henry"],
+		["Usually I don't get into people's business.", "Henry"],
+		["But it feels like most unfortunate souls that end up here are here partly cause of me.", "Henry"],
+		["Is there any particular reason you would think that?", "Hornet"],
+		["Maybe because I didn't pay enough attention to what was happening around me.", "Henry"],
+		["Or my lack of action... Or...", "Henry"],
+		["...", "Henry"],
+		["...", "Hornet"],
+		["We all have sins. What matters is to try and fix what can be fixed.", "Hornet"],
+		["Allow me to help you to reach that goal.", "Hornet"],
+		["...Thank you, miss.", "Henry"],
+
+	],
+	"William":
+	[
+		["Well aren't you a freak?", "William"],
+		["So called 'freak' is still better than the monster you are. Mr. Afton.", "Hornet"],
+		["Oh, suprised someone like you knows who I am.", "William"],
+		["This place is full of many voices. Especially considering most of this place is full because of you.", "Hornet"],
+		["I wish I could end you right here and now, yet such honor is meant only for those metallic killers.", "Hornet"],
+		["Hahaha! Oh that's some talk!", "William"],
+		["You want to see me bite the bullet for good? I dare you to follow me.", "William"],
+		["It will be a pleasure seeing you fall.", "Hornet"],
+
+	],
+	"Elizabeth":
+	[
+		["Oh, little miss, what are you doing here by yourself?", "Hornet"],
+		["My daddy said to 'not bother him' and 'run around somewhere while I'm busy'.", "Elizabeth"],
+		["...And he just left you here?", "Hornet"],
+		["Who is your father?", "Hornet"],
+		["Oh his name is William! William Afton.", "Elizabeth"],
+		["Of course...", "Hornet"],
+		["Little miss, how about I come with you?", "Hornet"],
+		["(And when I find that scum...)", "Hornet"],
+	],
+	"Cassie":
+	[
+		["What is a child doing here all by herself?", "Hornet"],
+		["I-", "Cassie"],
+		["I might be lost...", "Cassie"],
+		["I'm looking for my friend, Gregory, but I can't really find him!", "Cassie"],
+		["Starting to get worried too...", "Cassie"],
+		["I see.", "Hornet"],
+		["Do you... need some assistance?", "Hornet"],
+		["Oh please, if you could!", "Cassie"],
+	],
+		"Hudson":
+	[
+		["...", "Hudson"],
+		["...", "Hornet"],
+		["...", "Hudson"],
+		["Are you capable of speaking?", "Hornet"],
+		["S-s-sorry! It's just- Y-you are kinda scary looking.", "Hudson"],
+		["Those two pich b-black eyes feel like they are staring at me!..", "Hudson"],
+		["I promise you I am not planning on hurting you.", "Hornet"],
+		["But I could offer you my protection.", "Hornet"],
+		["Really?! Y-yeah that would be- That would be pretty c-cool.", "Hudson"],
+		["Yeah...", "Hudson"],
+	],
+	"Mary":
+	[
+		["What is a child doing here all by herself?", "Hornet"],
+		["Hey, I am more competent than most adults in this hell hole!", "Mary"],
+		["Got quite an attitude as well, I see.", "Hornet"],
+		["I- I do not!", "Mary"],
+		["It's just I am confident enough in myself.", "Mary"],
+		["So you don't need my help.", "Hornet"],
+		["Well-", "Mary"],
+		["You COULD tag along, but like.", "Mary"],
+		["I personally don't need you.", "Mary"],
+		["Of course, of course.", "Hornet"],
+	],
+	"Old Man Consequences":
+	[
+		["Weaver. Red Maiden. Knight Princess.", "Old Man"],
+		["Hallownest's Sentinel.", "Old Man"],
+		["You seem to know a lot about myself.", "Hornet"],
+		["Yet I know nothing of you, sir.", "Hornet"],
+		["Who I am, same as my name, is lost to time long ago.", "Old Man"],
+		["Now? I help those who wish to see the Angel.", "Old Man"],
+		["Such as yourself.", "Old Man"],
+		["It is a noble task, sir. Allow me to follow you then.", "Hornet"],
+	],
+
+} 

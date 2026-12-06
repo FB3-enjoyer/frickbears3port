@@ -1,0 +1,76 @@
+{"DIALOGUE":
+	[
+		["Can you guess who it is?", ""],
+		["_func",
+			[
+				["addActor", 1, "sTalksprites_Vanny"], 
+				["playMusic", "musMidnight_Vanny", 1], 
+				["fadeMusic", "musMidnight_Vanny", 1, 0]
+			]
+		],
+		
+		["Third verse, same as the first! I'm so happy, I could burst!", "White Rabbit"],
+		["...Uh, yeah! I, uh, brought you another one of those robots you wanted!", "Jeremy"],
+		["_func", [["setActor", 0]]],
+		["Ohh, so THAT'S where she was hiding!", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["Heehee, well, I'm sure she'll be happy to be back with family now!", "White Rabbit"],
+		["Huh, yeah! I guess being part of a collection is like being part of a family, isn't it?", "Jeremy"],
+		["...Oh, right! So, did you wanna tell me about these guys?", "Jeremy"],
+		["_func", [["setActor", 2]]],
+		["Eh?", "White Rabbit"],
+		["These robots you're collecting, remember? You seemed pretty eager to tell me about them last night!", "Jeremy"],
+		["_func", [["setActor", 0]]],
+		["Ooh, THAT! Of course, of course! I did promise you, didn't I?", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["And, haha...someone would have to be a real JERK to break a promise, wouldn't they?", "White Rabbit"],
+		["_func", [["setActor", 2]]],
+		["...So, uh...which one did you wanna learn about?", "White Rabbit"],
+		["Well, that black bear one came with some notes, and the clown said she'd tell me herself, so...", "Jeremy"],
+		["How about the first one? Spring...uh...the green one? You seem to be enthusiastic about him!", "Jeremy"],
+		
+		["_func", [["setActor", 1]]],
+		["Well, well, don't you know me well? You couldn't have picked a better one to ask about!", "White Rabbit"],
+		["_func", [["setActor", 6]]],
+		["The other two have been through a lot, but Spingtrap? Hoo BOY, Springtrap, he's seen it ALL!", "White Rabbit"],
+		["_func", [["setActor", 3]]],
+		["He's half the duo that started this whole company! Always a sideshow...but boy, what a sideshow it was!", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["He might not have been the face of the place, but real Fazbear aficionados like me know the truth...he was the REAL backbone of all of this.", "White Rabbit"],
+		["_func", [["setActor", 6]]],
+		["Nobody put things into action like he did! Knew things like he did! Reshaped the world to his very own like he did!", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["Ahhh, he's so dreamy...", "White Rabbit"],
+		["Gosh, for such an old robot, you sure seem to like him!", "Jeremy"],
+		["_func", [["setActor", 2]]],
+		["...Oh, of course, of course! A robot, yeah...", "White Rabbit"],
+		["_func", [["setActor", 0]]],
+		["Though, personally...I like to think of him as a LOT more than that.", "White Rabbit"],
+		["_func", [["setActor", 2]]],
+		["It's really a shame though, isn't it? He spent so long in the big guy's shadow, he never got a chance to shine...", "White Rabbit"],
+		["...Oh, of course! He was part of a duo, wasn't he?", "Jeremy"],
+		["The \"big guy\"...Is that the last robot I'm looking for?", "Jeremy"],
+		["_func", [["setActor", 0]]],
+		["Oh, pfft, nah. Nobody knows what happened to that one. Not even me!", "White Rabbit"],
+		["_func", [["setActor", 3]]],
+		["HE'S not the important one here, though...mweeheehee...", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["Anyway, have I talked your ear off enough now? Don't forget, you still have one more to find!", "White Rabbit"],
+		["_func", [["setActor", 3]]],
+		["Just one more, and it'll alllll come together...", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["...So I hope you're looking forward to tomorrow as much as I am! Mwwwwwah!", "White Rabbit"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Vanny", 0, 1000]
+			]
+		],
+		
+		["And so, the white rabbit disappeared into the darkness yet again.", ""],
+		["Wow, she really knows her stuff...", "Jeremy"],
+		["It seems these poor robots have had it rough for a while! I can see why she'd want them to all be together again.", "Jeremy"],
+		["Well, what am I waiting for? It's time to bring this family back together!", "Jeremy"],
+		["_func", [["salvage"]]]
+	]
+} 

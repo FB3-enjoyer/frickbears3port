@@ -1,0 +1,3 @@
+[
+	[ "I still got it!" , 0 ], [ "*CHUCKLES*" , 0.9 ]
+]

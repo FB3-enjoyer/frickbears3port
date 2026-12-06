@@ -1,0 +1,31 @@
+{
+	"DIALOGUE":
+		[
+			"...H-Heh... We're two guys who've had it a little rough, huh?",
+                    "I get where you're coming from...",
+                    "...Okay, well, not ENTIRELY, b-but...",
+                    "After everything that led to me working here, a lot of my friends were surprised I kept on looking for work.",
+                    "They called it a \"comedy of errors.\" They said if they were in my shoes, they'd just...",
+                    "...Stop. Give up. Accept life as it is, and all that stuff...",
+                    "But, y'know what they say... Nothing is born of resignation right?",
+                    "Bad stuff happens, 'cause it kinda...has to, at some point...",
+                    "It's like, um... Do you like rollercoasters?",
+                    "Oh, I was a rollercoaster attendant a couple summers ago, I...er...",
+                    "What I mean is, life's like a rollercoaster, right?",
+                    "It comes at you fast! Sometimes you can barely process it all as it flies past you...",
+                    "And...yeah, bad things happen. The coaster has to go down at some point...and it can be really scary when it does.",
+                    "But when it goes down, that just means it'll go back up again!",
+                    "Sure, maybe I could've just gotten some rest for once, or stayed home to focus on my studies...",
+                    "...But then I wouldn't have gotten to experience one of the craziest weeks of my life!",
+                    "...And I wouldn't have gotten to meet you!",
+                    "...Life can be threatening, but...that's all the more reason to make the most of it, right?",
+                    "Maybe you'll make some mistakes along the way...but hey, everyone does! That's just part of growing as a person!",
+                    "...Right. Henry...",
+                    "...B-But, hey! From how those papers of his sounded, it seems like all he really wanted was to help you guys move on.",
+                    "Maybe it took a bit more time and a bit more hardship than he would've wagered, but...",
+                    "...I think he'd really like for you all to join him, wherever he is now.",
+                    "Just remember to say you're sorry, yeah?"
+		],
+	"FIRST_PERSON":"true",
+	"PHOTO_CAPTION":"Thanks to a gracious scholarship provided by the Boss (in exchange for his silence about his business practices), Jeremy was able to graduate debt-free! (He did fall on his face on his way up to accept his diploma, though...)"
+} 

@@ -1,0 +1,32 @@
+{"DIALOGUE":
+	[
+		["...Listen kiddo...", "Tipsy Bird"],
+		["I...don't know what being here for a long time feels like...", "Tipsy Bird"],
+		["I too don't know what's on the other side...if it makes you happy.", "Tipsy Bird"],
+		["But...whatever you end up face there, your friends will follow you, right?", "Tipsy Bird"],
+		["I've only been here for like a week, and to be honest? I hate it! But it's not as worse as being here, no?", "Tipsy Bird"],
+		["But hey! Your friends will go along with you, right?", "Tipsy Bird"],
+		["...But, after all that I did...", "Cassidy"],
+		["...Would they even st-still want to be my friends anymore?", "Cassidy"],
+		["Well...", "Tipsy Bird"],
+		["...", "Tipsy Bird"],
+		["...Oh god...I don't know...", "Tipsy Bird"],
+		["But they still care about you, yeah? But they deserve better rather then staying in a stinky place like this, no?", "Tipsy Bird"],
+		["They'll be mad at first, I just know it. Just give them some time.", "Tipsy Bird"],
+		["If they are angry at you...Just work on yourself to be a better person, okay?", "Tipsy Bird"],
+		["Just trust me. If you have someone to fight for, that's all you really need.", "Tipsy Bird"],
+		["You just gotta do the best for them, no?", "Tipsy Bird"],
+		["I...", "Cassidy"],
+		["...", "Cassidy"],
+		["...You're right.", "Cassidy"],
+		["It...it isn't right to keep them all down here.", "Cassidy"],
+		["...It isn't right to keep myself down here.", "Cassidy"],
+		["Whatever's there for us after everything's over...they're still my friends. At least, I still believe that...", "Cassidy"],
+		["...Still, I...I don't like saying goodbye.", "Cassidy"],
+		["I'll...I'll see you again someday, won't I?", "Cassidy"],
+		["Yeah! I hope to see you again soon too!", "Tipsy Bird"],
+		["Just take care of yourself, alright?", "Tipsy Bird"],
+		["...Haha, yeah...", "Cassidy"],
+		["It's...", "Cassidy"]
+	]
+}

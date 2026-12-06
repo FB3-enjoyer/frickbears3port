@@ -1,0 +1,6 @@
+{
+	"FULL_NAME": "William Afton",
+	"DEV_NOTES": "This is technically like the fifth variant of William that gets its own extras menu page.",
+	"DESCRIPTION": "A shrewd businessman and brilliant roboticist, William Afton is one of the two minds that originally founded the Freddy's brand. Many remarked a While his contributions to the company are unquantifiable, current management tends to sweep him under the rug - both due to the many accounts of his generally unpleasant demeanor, and the bad PR that came with his sudden disappearance in the mid-90's. Despite how employees describe him, he actually seemed to get along great with the kids!",
+	"VACredit": "G-Zone"
+}

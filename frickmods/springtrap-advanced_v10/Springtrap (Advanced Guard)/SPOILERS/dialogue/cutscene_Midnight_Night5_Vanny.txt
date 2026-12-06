@@ -1,0 +1,83 @@
+{"DIALOGUE":
+	[
+		["_func",
+			[
+				["addActor", 1, "sTalksprites_Vanny"], 
+				["playMusic", "musMidnight_Vanny", 1], 
+				["fadeMusic", "musMidnight_Vanny", 1, 0]
+			]
+		],
+		
+		["...Oh, you beautiful, BEAUTIFUL little thing, you!", "White Rabbit"],
+		["The word \"Beautiful\" is a bit of an understatement.", "Springtrap"],
+		["_func", [["setActor", 5]]],
+		["Oh come on, you're a little pretty for me...", "White Rabbit"],
+		["Whatever...", "Springtrap"],
+		["...So, How are we doing this?", "Springtrap"],
+		["_func", [["setActor", 4]]],
+		["Well, My original plan was to just merge everyone onto you...", "White Rabbit"],
+		["_func", [["setActor", 2]]],
+		["But, Remnant tends to be... \"Unpredictable\" Sometimes...", "White Rabbit"],
+		["And if I'm not careful, well...", "White Rabbit"],
+		["...", "Springtrap"],
+		["_func", [["setActor", 0]]],
+		["...But, Not to worry, I have an idea:", "White Rabbit"],
+		["_func", [["setActor", 3]]],
+		["We can use the other rabbit in the back as a test subject.", "White Rabbit"],
+		["...", "Springtrap"],
+		["_skip"],
+		["...You want to shove every-", "Springtrap"],
+		["_func", [["setActor", 4]]],
+		["Now, now, Here me out...", "White Rabbit"],
+		["_func", [["setActor", 3]]],
+		["Once I find the perfect mix, we can then extract the remnant from the test subject and give it to you.", "White Rabbit"],
+		["See? It's that easy.", "White Rabbit"],
+		["Okay...", "Springtrap"],
+		["But... How do we extract the remnant from the subject?", "Springtrap"],
+		["_func", [["setActor", 4]]],
+		["Extract...?", "White Rabbit"],
+		["...", "White Rabbit"],
+		["_func", [["setActor", 2]]],
+		["you know, I did not think that part through...", "White Rabbit"],
+		["(sigh...)", "Springtrap"],
+		["...Well, You're lucky I know a place where we can extract it.", "Springtrap"],
+		["_func", [["setActor", 4]]],
+		["Woah, Really?", "White Rabbit"],
+		["It's usually hidden, but it does have what we need for remnant extraction.", "Springtrap"],
+		["We can take it there once we're done testing.", "Springtrap"],
+		["Wow...", "White Rabbit"],
+		["_func", [["setActor", 3]]],
+		["You're so smart, Mr. Springtrap Sir!.", "White Rabbit"],
+		["Thanks...", "Springtrap"],
+		["_func", [["setActor", 0]]],
+		["Don't worry, Sir! You can count on me.", "White Rabbit"],
+		["_func", [["setActor", 3]]],
+		["Just be back here tomorrow to see the project in action.", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["(Oh boy, this is going to be so exciting!)", "White Rabbit"],
+		["_func", [["setActor", 6]]],
+		["Hope to see you tomorrow, Sir!", "White Rabbit"],
+		["Right, I'll see you tomorrow, then.", "Springtrap"],
+		["Just don't go blowing yourself up when you merge the animatronics, you hear?.", "Springtrap"],
+		["Don't worry, I won't.", "White Rabbit"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Vanny", 0, 1000]
+			]
+		],
+		
+		["And so, the white rabbit disappeared into the darkness...for what may be the final time.", ""],
+		["...Finally.", "Springtrap"],
+		["...Soon, I will have my revenge.", "Springtrap"],
+		
+		["_split", false, "HasTalbert", true, 
+			[
+				["_money"]
+			],	
+			[
+				["_func", [["night6", "vanny"]]]
+			]
+		]
+	]
+} 

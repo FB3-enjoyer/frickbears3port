@@ -1,0 +1,21 @@
+{"DIALOGUE":
+	[
+        ["Woah... wicked cool boat, dude! It's rustic as all get out!", "Frank"],
+        ["You catch any cool fish in this freaky river?", "Frank"],
+        ["The water is quite shallow, I'm afraid. My hook merely bobs against the waves.", "Old Man"],
+        ["...How familiar are you with fishing?", "Old Man"],
+        ["I've done plenty of it in video games! You ever play Deedee Dredge before? That game is great!", "Frank"],
+        ["...I may have aaalso tried Fishing With Candy once, but don't let the bossman hear that...", "Frank"],
+        ["...Say... What's YOUR favorite game, sage guy?", "Frank"],
+        ["I've not permitted myself a moment for leisure for quite some time...besides fishing, of course.", "Old Man"],
+        ["Though... I do suppose I'm quite fond of backgammon.", "Old Man"],
+        ["Oh man, you can't beat the classics! I like the one with all those grids and stats and those freaky twenty-sided dice!", "Frank"],
+        ["...You probably haven't tried any of the arcade games here, though, huh?", "Frank"],
+        ["...I tried, once.", "Old Man"],
+        ["I didn't understand what was happening, and then I lost. Called me something rash and crude.", "Old Man"],
+        ["...I didn't care for it. It wasn't made for my time, it seems.", "Old Man"],
+        ["Awww, whaaat!", "Frank"],
+        ["Next time I'm here, remind me to teach you the ropes! Seriously!", "Frank"],
+        ["...\"Next time\"?", "Old Man"],
+	]
+} 

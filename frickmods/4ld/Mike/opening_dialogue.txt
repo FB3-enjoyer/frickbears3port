@@ -1,0 +1,11 @@
+{
+	"DIALOGUE":["The name's Mike. Mike Schmidt.",
+                    "The job market's been rough...Well, for me at least. Haven't exactly had the best track record, especially with my resume being...how it is.",
+                    "I didn't expect to end up working at a place like this, but the career counseler told me it was, quote...",
+                    "...'Probably the last place in town that would even think about hiring a blasphemously incompetent neanderthal like you'...as he put it.",
+                    "I'm not really used to night shifts...part of me wonders if I could just sleep through it, but I can't risk getting caught. I'm on thin ice as is.",
+                    "Even then, this gig seems...odd. Not sure what at this run-down pizza joint is important enough to justify hiring a security guard...",
+                    "But hey, I'm getting paid for it, and I need this job. Better keep my eyes peeled regardless.",
+                    "...Right, looks like it's almost midnight. Time to get this started."],
+	"FIRST_PERSON":"true"
+} 

@@ -1,0 +1,26 @@
+{"DIALOGUE":
+	[
+        ["You know, I have some harsh words for this \"Angel\" once I finally face them.", "William"],
+        ["To take my creations- my LEGACY, and turn it against me?", "William"],
+        ["It's a mockery... and one I will NOT take sitting down.", "William"],
+        ["Don't stand on my boat.", "Old Man"],
+        ["I'll do as I please! Do you have any idea who I am?", "William"],
+        ["I practically built this world with my own two hands, with all they've plagiarized!", "William"],
+        ["And the nonsense they've created is a bastardization of my vision!", "William"],
+        ["\"Candy the Cat\". \"Morse the Mole.\" And don't even get me started on \"Trash and the Gang\"!", "William"],
+        ["They have no respect for me... Just envy.", "William"],
+        ["Oh, but they don't know who they're messing with! This is far from my first resurrection, and it won't be my last!", "William"],
+				["_skip", true],
+        ["Yes, and I ALWAYS-.", "William"],
+        ["But it's different, ain't it?", "Old Man"],
+        ["...What?", "William"],
+        ["This ain't a second chance.", "Old Man"],
+        ["It's judgement.", "Old Man"],
+        ["Judgement for the kind of man you are. Judgement for the kind of man you make others. Judgement for you.", "Old Man"],
+        ["...You don't know me.", "William"],
+        ["No...", "Old Man"],
+        ["...But I know your legacy.", "Old Man"],
+        ["...Row your silly boat.", "William"],
+        ["As you wish.", "Old Man"],
+	]
+} 

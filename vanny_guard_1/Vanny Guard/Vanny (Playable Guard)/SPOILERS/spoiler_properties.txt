@@ -1,0 +1,9 @@
+{
+	"new_cassidy_dialogue": "true",
+	
+	"molten_freddy": [["You are the last animatronic my clone needed!", "Vanny"]],
+	"circus_baby": [["_skip"], ["Wait what? I never said-", "Vanny"]],
+	"animdude": [["...Hello?", "Vanny"], ["Nice bunny costume!", "Animdude"], ["Thank you! I made it myself!", "Vanny"]],
+	"popgoes": [["If I did, would that make you myPOPGOES?", "Vanny"]],
+	"rodney": [["...Big name? Never heard of a 'Rodney' guy before...", "Vanny"]]
+}

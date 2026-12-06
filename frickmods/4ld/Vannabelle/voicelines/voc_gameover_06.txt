@@ -1,0 +1,3 @@
+[
+	[ "Just because I'm down doesn't mean I'm bad!" , 0 ], [ "I'll get in next time!" , 2.2 ]
+]

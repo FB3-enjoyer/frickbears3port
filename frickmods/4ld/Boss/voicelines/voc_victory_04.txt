@@ -1,0 +1,3 @@
+[
+	["Eh-nyeh nyehnyeh-nyeh!", 0], ["I won, I won~!", 2.1]
+]

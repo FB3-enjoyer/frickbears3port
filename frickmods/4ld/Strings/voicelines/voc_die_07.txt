@@ -1,0 +1,3 @@
+[
+	[ "DEATH! DEATH! DEATH!" , 0 ], [ "OOOOWWWWW!!" , 1.6 ]
+]

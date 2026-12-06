@@ -1,0 +1,22 @@
+{
+  "Name":"Marie",
+  "Debut":"",
+  "VACredit":"Morgan Lauré , Huniepop",
+  "Tips":[
+    "You can reset the music box even when it's not low, just to be safe."
+  ],
+  "Description":"No Description",
+  "Mechanic":"Reset the music box when you see the warning flash.",
+  "SalvageLocation_SayVoiceLine":true,
+  "ButtonText":"Reset Green Music",
+  "SalvageLocation_Height":64.0,
+  "ReplaceVoice":true,
+  "JumpscarePositions":[
+    -1.0
+  ],
+  "DevNotes":"Created by AlexC \nOriginal Design by CryptiaCurves. \nOriginal audio from HuniePop 2
+
+So there was another character who many people requested and i completly forgot existed, Marie. TBH i wasn't too big on her at first, didn't really catch my attention like the others did. but after doing this mod i can say that... yeah, She's W Goons, i definetly want her to bite me now....
+
+oh also uhhh no description... she doesn't an official bio aaaaand im not in the mood to write it down. its not like anyone really reads theses anyway."
+} 

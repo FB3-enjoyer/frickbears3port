@@ -1,0 +1,50 @@
+{"DIALOGUE":
+	[
+		["What...a....RUSH!", "Fritz"],
+		["Those animatronics, they're like something I've never seen! The movements, the intelligence, it's...simply fascinating!", "Fritz"],
+		["And the chance to see them face-to-face...oh, could this night get any better?", "Fritz"],
+		["_delay", 120],
+		["_func", [["playSound", "sfxPhoneRing", 10, true]]],
+		["...Oh?", "Fritz"],
+		["_func",
+			[
+				["stopSound", "sfxPhoneRing"],
+				["playSound", "sfxPhonePickup", 10, false]
+			]
+		],
+		["_delay", 120],
+		
+		["Ring ring! Hey, is this stupid thing on?", "The Boss"],
+		["_func", [["playMusic", "musMidnight_TheBoss", 0.5]]],
+		["Hey, stooge! Great work tonight or whatever.", "The Boss"],
+		["Big news! Your good-for-nothing coworker isn't picking up his calls, so it looks like you get to work overtime!", "The Boss"],
+		["Over....overtime?", "Fritz"],
+		["_skip"],
+		["That's right, OVERTIME! Now move your butt before I-", "The Boss"],
+		["_func",
+			[
+				["stopSound", "musMidnight_TheBoss"],
+				["playSound", "sfxPhonePickup", 10, false]
+			]
+		],
+		["The phone drops from your hand, and clatters as it hits the pavement.", ""],
+		["Your hands are trembling.", ""],
+		["Hey! Stooge! Can you hear me? Hellooooo?", "The Boss"],
+		["...I'm the luckiest man alive.", "Fritz"],
+		["Ah, wonderful! I was hoping I'd get a chance to go back in and-", "Fritz"],
+		["NOT HERE, YOU IDIOT! I need you somewhere else!", "The Boss"],
+		["Go to the address I sent you! Some chump will explain the rest when you get there.", "The Boss"],
+		["Good luck or whatever!", "The Boss"],
+		["_delay", 120],
+		["_func",
+			[
+				["stopSound", "musMidnight_TheBoss"],
+				["playSound", "sfxPhonePickup", 10, false]
+			]
+		],
+		
+		["Somewhere else...", "Fritz"],
+		["...Wherever this leads me, I'm sure it will at least be interesting.", "Fritz"],
+		["_func", [["salvage"]]]
+	]
+} 

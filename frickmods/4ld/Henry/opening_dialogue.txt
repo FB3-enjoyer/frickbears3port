@@ -1,0 +1,1 @@
+{"DIALOGUE":["Henry Emily. Founder of Freddy Fazbear's Pizza, among other things.","Been in this business for a long time now. Longer than I'd care to admit.","...","There's still work to be done. There always is.","Right. Best not keep anyone waiting."],"FIRST_PERSON":"true"}

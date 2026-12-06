@@ -1,0 +1,1 @@
+{"DIALOGUE":["Name's Hudson. Been around the block a few times, though I doubt that matters much.","People tend to have a lot to say about me. Most of it's rubbish, if you ask me.","Can't say I pay much attention to what others think.","...","Ah, well. No use dwelling on it. Just gotta get through the night."],"FIRST_PERSON":"true"}

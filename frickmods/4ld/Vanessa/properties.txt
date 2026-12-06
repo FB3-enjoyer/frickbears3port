@@ -1,0 +1,81 @@
+{
+	"player_height": 48,
+	"player_sneak_height": 16,
+	
+	"theme_intro": ["musIntro.ogg", 1],
+	"theme_game_over": ["sfxGameOver.ogg", 1],
+	"theme_victory": ["sfxVictory.ogg", 1],
+	"theme_victory_night5": ["sfxVictory5.ogg", 1],
+	"theme_victory_night6": ["sfxVictory6.ogg", 1],
+	
+	"music_player":
+	[
+		["Guard Introduction", "musIntro.ogg", 50, "Intro Theme", "Frickbears's 3", [33.0755, 69.6519]],
+		["Game Over", "sfxGameOver.ogg", 100, "Lose Theme", "Frickbears's 3"],
+		["6 A.M.", "sfxVictory.ogg", 150, "Win Theme", "Frickbears's 3"],
+		["6 A.M. (Night 5)", "sfxVictory5.ogg", 200, "Night 5 Win Theme", "Frickbears's 3"],
+		["6 A.M. (Night 6)", "sfxVictory6.ogg", 300, "Night 6 Theme", "Frickbears's 3"]
+	],
+
+	"maze_rules_poster": [["I still remember the incident that made us include that fourth one.", "Vanessa"],
+				["...Never again.", "Vanessa"]],
+	"maze_newspaper_1": [["...For better or for worse.", "Vanessa"]],
+	"maze_newspaper_2": [["Sheesh, these journalists have their priorities all out of order...", "Vanessa"],
+				["They didn't even mention that the carousel broke down!", "Vanessa"]],
+	"maze_newspaper_3": [["That former owner...didn't he...?", "Vanessa"],
+				["...", "Vanessa"]],
+
+	"upgrade_cadet_story": [["Isn't this just Jack and the Beanstalk?", "Vanessa"],	
+		["YOU ASKED FOR A STORY. I AM TELLING YOU A STORY. I DO NOT SEE THE ISSUE.", "Upgrade Cadet"],
+		["Well I dunno, I guess I was just expecting", "Vanessa"],
+		["IT IS A GOOD STORY. ANY ALTERATIONS WOULD DISTRACT FROM ITS MESSAGE.", "Upgrade Cadet"],
+		["...Y'know what, never mind, just continue.", "Vanessa"]],
+	"withered_bonnie": "nina fea",
+	"bb_quiz_answer": "Work environment",
+	"helpy": [["I appreciate the offer, but I actually already have one over-", "Vanessa"]],
+	"psy_friend_fredbear_house": [["...Surely this can't be the place, right?", "Vanessa"]],
+	"dreadbear": [["YOU! MISS NIGHT GUARD WOMAN!", "Dreadbear"]],
+	
+		"ability": 2,
+	"fld_parameters":
+	{
+		"animatronics":              [ 16 ],
+		"unkillable_animatronics":   [ ],
+		"upgrades":                  [ ],
+		"minigames":                 [ 1 , 2 , 8 ],
+		"consumables":               [ ],
+		"perma_challenge":           -1,
+		"extra_money":               0,
+		
+		"boosted_animatronics":      [ ],
+		"boosted_shops":             [ ],
+		"disabled_shops":            [ ],
+		"natural_regimen":           -1,
+
+		"upgrades_purchasable":      true,
+		"cartridges_purchasable":    true,
+		"consumables_purchasable":   true,
+
+		"starting_power":            100,
+		"starting_tokens":           0,
+		"minigame_token_multiplier": 1,
+		"blocked_token_multiplier":  1,
+		"minigame_power_gain":       0,
+
+		"power_bonus_multiplier":    1,
+		"token_bonus_multiplier":    1,
+		"salvage_bonus_multiplier":  1,
+
+		"shop_discount":             1,
+		
+		"power_rate":                1,
+		"temperature_rate":          1,
+		"aggro_multiplier":          1,
+		"starting_quota_increase":   0,
+		"nightly_quota_increase":    0,
+
+		"point_goal_base":           50,
+		"point_goal_nightly":        0,
+		"randomize_minigames":	     false,
+	}
+}

@@ -1,0 +1,9 @@
+{
+	"new_cassidy_dialogue": "true",
+	
+	"molten_freddy": [["Who the FRICK are you?!", "Tipsy Bird"]],
+	"circus_baby": [["_skip"], ["Uh, I actually don't deal with childre-.", "Tipsy Bird"]],
+	"animdude": [["...Hi?", "Tipsy Bird"], ["I'm not even gonna ask about your attire...", "Animdude"], ["Wow...rude...", "Tipsy Bird"]],
+	"popgoes": [["If I did, would that make you myPOPGOES?", "Tipsy Bird"]],
+	"rodney": [["...RODNEY?!- I-i mean...no, I never heard anyone named Rodney! Eh eh...", "Tipsy Bird"]]
+}

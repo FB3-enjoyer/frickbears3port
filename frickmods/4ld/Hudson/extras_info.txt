@@ -1,0 +1,6 @@
+{
+	"FULL_NAME": "Hudson Foster",
+	"DEV_NOTES": "Hudson was really the only new guard designed with the same philosophy as the original four. The idea of each guard lining up with an animatronic was mostly dropped for the new ones, though not for Hudson - his hair color and general build are meant to line up with Springtrap! I felt like it was appropriate, especially since Hudson was briefly considered to be one of the base guards before Vanessa and Fritz won out.",
+	"DESCRIPTION": "People make a lot of scalding accusations about Hudson's past. They say the house fire wasn't natural, and there's only one man who could've started it. But to Hudson, these are all just baseless accusations. Sure, he doesn't remember his childhood that well, but it's not like they were there! He experienced it all firsthand, yet they pretend to know what happened so well. They could never understand what he went through in that house. The house just so happened to catch fire... And, to Hudson, nothing of value was lost.",
+	"VACredit": "Saltydkdan"
+}

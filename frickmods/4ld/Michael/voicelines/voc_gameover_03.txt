@@ -1,0 +1,3 @@
+[
+	[ "I've tarried before...", 0], ["But I won't tarry much longer.", 2]
+]

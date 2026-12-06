@@ -1,0 +1,3 @@
+[
+	[ "A maze with no prize..." , 0 ]
+]

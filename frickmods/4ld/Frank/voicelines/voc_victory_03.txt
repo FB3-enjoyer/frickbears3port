@@ -1,0 +1,3 @@
+[
+	[ "NOW it's time for New Game+!" , 0 ]
+]

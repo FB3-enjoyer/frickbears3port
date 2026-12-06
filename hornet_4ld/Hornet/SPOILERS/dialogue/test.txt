@@ -1,0 +1,7 @@
+{
+  "my_custom.sound": {
+    "sounds": [
+      "dialogue/test.ogg"
+    ]
+  }
+}

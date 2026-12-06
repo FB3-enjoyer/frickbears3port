@@ -1,0 +1,49 @@
+{"DIALOGUE":
+	[
+		["...It's about time she showed up.", "Springtrap"],
+		["_func",
+			[
+				["addActor", 1, "sTalksprites_Vanny"], 
+				["playMusic", "musMidnight_Vanny", 1], 
+				["fadeMusic", "musMidnight_Vanny", 1, 0]
+			]
+		],
+		
+		["Well, well, well! There's my favorite little bunny!", "White Rabbit"],
+		["Please don't call me that...", "Springtrap"],
+		["_func", [["setActor", 5]]],
+		["Oh come on, Mr. Springtrap. Learn to laugh a litle.", "White Rabbit"],
+		["Whatever...", "Springtrap"],
+		["...Anyway, I got the Black Bear animatronic.", "Springtrap"],
+		["_func", [["setActor", 3]]],
+		["That's great to hear!", "White Rabbit"],
+		["Yeah except, this one is... interesting...", "Springtrap"],
+		["_func", [["setActor", 2]]],
+		["Huh? Why's that?", "White Rabbit"],
+		["Well, for once... I don't remember Freddy's having a black bear animatronic.", "Springtrap"],
+		["In fact, I don't even remember building him at all.", "Springtrap"],
+		["_func", [["setActor", 4]]],
+		["...", "White Rabbit"],
+		["...you make a good point.", "White Rabbit"],
+		["_func", [["setActor", 2]]],
+		["To be honest, even I don't know who created him. I just assume he belongs to you.", "White Rabbit"],
+		["_func", [["setActor", 0]]],
+		["But that doesn't matter. What matters is that we have two animatronics now.", "White Rabbit"],
+		["Right, that means two more to find.", "Springtrap"],
+		["Yep, just two more, and we'll have the complete set.", "White Rabbit"],
+		["Right, Well, I better get going, then.", "Springtrap"],
+		["_func", [["setActor", 1]]],
+		["Okie-Dokie! See you around.", "White Rabbit"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Vanny", 0, 1000]
+			]
+		],
+		
+		["And so, the white rabbit disappeared into the darkness yet again.", ""],
+		["...", "Springtrap"],
+		["...Weirdo.", "Springtrap"],
+		["_func", [["salvage"]]]
+	]
+} 

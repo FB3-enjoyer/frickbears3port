@@ -1,0 +1,1 @@
+{"DIALOGUE":["Hi! Name's Elizabeth Afton.","Daddy used to make all sorts of wonderful things. Toys, presents, even animatronics!","He was always busy with work, though. Never really had much time to spend with me.","...","Ah, well. I'm sure he had his reasons.","Anyway! Best not stand around chatting. Let's get going!"],"FIRST_PERSON":"true"}

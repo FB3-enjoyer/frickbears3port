@@ -1,0 +1,3 @@
+[
+	[ "Now, we return to darkness." , 0 ]
+]

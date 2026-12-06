@@ -1,0 +1,17 @@
+{
+  "DIALOGUE": [
+    "...I get it, kid. I really do.",
+    "Stability is...nice. Knowing things won't change, that you can just stay put while everything keeps chugging along...",
+    "...Knowing that you won't need to change. Knowing you can cruise through life if you maintain the status quo.",
+    "But...I think we both need to face the facts.",
+    "This place...it's just kinda miserable now, isn't it? After everything that's happened, nothing really seems like it'll get better...",
+    "...And it'll just stay that way if you keep them believing in this sad fantasy. That everything's fine the way it is here.",
+    "Letting others pay in blood just so you can keep it up... Is that really how you want things to be? Forever?",
+    "...Don't get me wrong, it's scary to move on. Change is frightening to anyone.",
+    "...But change is natural, too. Nothing stays the same forever. Friends, trends, customers... All of them come and go.",
+    "You can never be sure how things'll turn out...",
+    "...But you can be sure that if you stay where you are now, things will never get any better."
+  ],
+  "FIRST_PERSON": "true",
+  "PHOTO_CAPTION": "Vanessa decided it was high time that the public knew what happened at Freddy's. She's made an effort to reach out to the parents of the missing children, hoping to help them find some closure."
+}

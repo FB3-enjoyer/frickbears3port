@@ -1,0 +1,3 @@
+[
+	[ "It'll be different next time!", 0], ["Not a doubt in my mind.", 1.8]
+]

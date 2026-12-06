@@ -1,0 +1,3 @@
+[
+	[ "I can finally meet the one who's pulling the strings!", 0], ["Ha. Ha. Ha.", 3.8], ["Very funny.", 6.4]
+]

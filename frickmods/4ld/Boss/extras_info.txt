@@ -1,0 +1,6 @@
+{
+	"FULL_NAME": "The Boss",
+	"DEV_NOTES": "Okay, yeah, you and I both know who this is SUPPOSED to be, especially if you've played the previous two games. While I wanted to avoid bringing in any non-FNaF-adjacent copyrighted characters for this entry, I couldn't NOT include who's arguably the most important character across both of the first two entries! Even if his role is much smaller here, I'm glad I found a way to sneak him in regardless.",
+	"DESCRIPTION": "The Boss just seemed to appear in Hurricane one day. Claiming to be a local entrepreneur who managed to strike it rich with his video game business, he was the only bidder interested in purchasing Fazbear Entertainment when it went up for sale - mostly because he figured it was a cheap way to make a quick buck. It seems no matter what trouble he lands himself in, be it his arrest just a week into his newfound ownership or the PR disaster that came with being the new face of such a controversial brand, nothing can stop him from scraping the bottom of the barrel if it means making a few extra cents. He's greedy and heartless - in other words, he's perfect for this company!",
+	"VACredit": "RedTv53"
+}

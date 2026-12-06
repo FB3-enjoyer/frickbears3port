@@ -1,0 +1,20 @@
+{"DIALOGUE":
+	[
+    ["...I envy you, my friend.", "Old Man"],
+    ["Billy looks up from the floorboards, tracing their grooves with his eyes.", ""],
+    ["Some may find naivety in your simplicity. Maybe even redundancy.", "Old Man"],
+    ["But your actions tonight have shown you in a far greater light.", "Old Man"],
+    ["It is not mere luck that has brought you this far. Nor gullibility, or inexperience.", "Old Man"],
+    ["It's your drive. Pure and simple.", "Old Man"],
+    ["You have a goal. A goal that resides in the deepest crevice of your soul.", "Old Man"],
+    ["And yet, from that crevice, it shines through brighter than any star in the sky.", "Old Man"],
+    ["Your actions speak more than words ever could. So action you will take.", "Old Man"],
+    ["No matter the odds, you've never wavered or stumbled.", "Old Man"],
+    ["You've a great fire in your heart. Never take that for granted.", "Old Man"],
+    ["Because confuse not my praise for celebration.", "Old Man"],
+    ["Judgement is nigh. Even the most hardened of spirits may falter in the end.", "Old Man"],
+    ["While looking forward, they may forget the rubble they leave in their wake.", "Old Man"],
+    ["After all... Death has a shadow.", "Old Man"],
+    ["...Oh, like the Family Guy episode!", "Billy"],
+	]
+} 

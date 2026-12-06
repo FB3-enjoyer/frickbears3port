@@ -1,0 +1,3 @@
+[
+	["As somebody once taught me...", 0], ["\"Later, alligator.\"", 3.5]
+]

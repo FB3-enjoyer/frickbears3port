@@ -1,0 +1,4 @@
+{
+	"DIALOGUE":["I'm old!"],
+	"FIRST_PERSON":"true"
+} 

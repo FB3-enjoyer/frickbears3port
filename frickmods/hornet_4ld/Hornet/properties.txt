@@ -1,0 +1,77 @@
+{
+	"player_height": 48,
+	"player_sneak_height": 16,
+	
+	"theme_intro": ["musIntro.ogg", 1],
+	"theme_game_over": ["sfxGameOver.ogg", 1],
+	"theme_victory": ["sfxVictory.ogg", 1],
+	"theme_victory_night5": ["sfxVictory.ogg", 1],
+	"theme_victory_night6": ["sfxVictory.ogg", 1],
+	
+	"music_player":
+		[
+			["Hornet - Introduction", "musIntro.ogg", 50, "Bone Bottom", "Hollow Knight: Silksong", [33.0755, 69.6519]],
+			["Hornet - Defeat", "sfxGameOver.ogg", 100, "Abyss", "Hollow Knight: Silksong"],
+			["Hornet - 6 A.M.", "sfxVictory.ogg", 150, "Needolin (Elegy of the Deep)", "Hollow Knight: Silksong"]
+		],
+
+	"maze_rules_poster": [["...What was that fourth one?", "Hornet"]],
+	"maze_newspaper_1": [["...What even is Pizzeria?", "Hornet"]],
+	"maze_newspaper_2": [["...Why would you give an automaton a mouth to begin with?", "Hornet"]],
+	
+
+	"upgrade_cadet_story": [["This tale is.. rather weak compared to other one.", "Hornet"],
+		["YOU ASKED FOR A STORY. I AM TELLING YOU A STORY. I DO NOT SEE THE ISSUE.", "Upgrade Cadet"],
+		["I paid you, and yet you did not deliver a good enough service.", "Hornet"],
+		["IT IS A GOOD STORY.", "Upgrade Cadet"],
+		["Hmph, very well. Continue, I suppose. No use arguing with you.", "Hornet"]],
+		
+	"withered_bonnie": "chica puntiaguda roja",
+	"helpy": [["What... what is a be-", "Hornet"]],
+	"bb_quiz_answer": "Automaton investigation",
+	"psy_friend_fredbear_house": [["Pardon me, but... isn't this someone's residence? ", "Hornet"]],
+	"dreadbear": [["YOU! RED MISS BUG!", "Dreadbear"]],
+
+	"ability": 11,
+	"fld_parameters":
+	{
+		"animatronics":              [ ],
+		"unkillable_animatronics":   [ ],
+		"upgrades":                  [ ],
+		"minigames":                 [ 1 , 2 , 8 ],
+		"consumables":               [ ],
+		"perma_challenge":           -1,
+		"extra_money":               0,
+		
+		"boosted_animatronics":      [ ],
+		"boosted_shops":             [ ],
+		"disabled_shops":            [ ],
+		"natural_regimen":           10,
+
+		"upgrades_purchasable":      true,
+		"cartridges_purchasable":    true,
+		"consumables_purchasable":   true,
+
+		"starting_power":            100,
+		"starting_tokens":           0,
+		"minigame_token_multiplier": 1,
+		"blocked_token_multiplier":  2,
+		"minigame_power_gain":       0,
+
+		"power_bonus_multiplier":    1,
+		"token_bonus_multiplier":    1,
+		"salvage_bonus_multiplier":  1,
+
+		"shop_discount":             1,
+		
+		"power_rate":                1,
+		"temperature_rate":          1,
+		"aggro_multiplier":          1.5,
+		"starting_quota_increase":   0,
+		"nightly_quota_increase":    0,
+
+		"point_goal_base":           50,
+		"point_goal_nightly":        0,
+		"randomize_minigames":	     false,
+	}
+}

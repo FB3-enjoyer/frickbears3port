@@ -1,0 +1,15 @@
+{
+	"DIALOGUE":["Hey, the name's Toy Chica!.",
+		"I'm just your average, everyday, rogue animatronic that escaped and wanders around town aimlessly.",
+		"Crazy how random circumstances found me right at the doors of Frickbear Pizzeria!",
+		"I was just roaming around, minding my business, when suddenly I see this fella laying on the ground in the back alley!",
+		"I saw they were wearing a real snazzy security guard uniform, so I...",
+		"Yoink!",
+		"Snatched it for myself!",
+		"And that's when I noticed they were working at Frickbears, and I thought,",
+		"How funny would it be if an Animatronic like me was working with OTHER animatronics!",
+		"It'd be hilarious!",
+		"And now here I am!",
+		"Maybe I'll even snag some pizza slices during my shift!"],
+	"FIRST_PERSON":"true"
+}

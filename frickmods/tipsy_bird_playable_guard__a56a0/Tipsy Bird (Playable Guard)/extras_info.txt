@@ -1,0 +1,5 @@
+{
+	"FULL_NAME": "Tipsy Bird",
+	"DEV_NOTES": "Created by LolzhaxEnjoyer123 and Im_Trovert.\n\nAs always, I gotta thank Im_Trovert for the amazing art! No really, you are an awesome artist and an awesome friend! Anyway, this mod exists now and a lot of people are happy. (I don't have anything else to say in this dev note lol)",
+	"DESCRIPTION": "DEBUT: Five Nights at Frickbear's 3 and Mod (2026)\n\nThe mascot of Jr's! ...or, well, not until she was kicked due to an accident and sent to work as a nightguard at Frickbear's... but that's beside the point! She's the mascot and waitress of Jr's, and will always kindly hand over drinks to customers. (Unless she drinks a ton of alcohol and get's wasted...) She known Rodney Redbird since they are good friends, but Rodney always says they aren't affiliated, but Tipsy and Rodney are 'good' friends!"
+}

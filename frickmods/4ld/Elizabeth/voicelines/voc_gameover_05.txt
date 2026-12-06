@@ -1,0 +1,3 @@
+[
+	[ "I am shocked! SHOCKED!" , 0 ], [ "...Well, not THAT shocked." , 2.6 ]
+]

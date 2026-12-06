@@ -1,0 +1,6 @@
+{
+	"FULL_NAME": "Mike Schmidt",
+	"DEV_NOTES": "While commonly-agreed-upon fandom knowledge seems to point to Mike Schmidt, Michael Afton, Jeremy Fitzgerald and Fritz Smith all just being the same guy in the original canon, they were all split up into different characters here, mainly for the sake of there being enough night guards for each difficulty to be covered. The same split also happened with Vanessa and Vanny!",
+	"DESCRIPTION": "Mike does not think of himself as a particularly lucky man, nor a particularly ambitious one. His large stature and general irritability has made it difficult for him to make many friends...or hold a job. He's grown sardonic, seldom giving any more effort than he needs to, knowing he'll probably wind up fired from any job he gets...though he keeps pushing on regardless. Could there be someone out there that motivates him to keep on trying...?",
+	"VACredit": "G-Zone"
+} 

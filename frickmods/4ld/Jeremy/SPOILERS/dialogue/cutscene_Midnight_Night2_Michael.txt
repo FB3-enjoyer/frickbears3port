@@ -1,0 +1,76 @@
+{"DIALOGUE":
+	[
+		["...Oh! Looks like somebody's outside.", "Jeremy"],
+		["_func",
+			[
+				["addActor", 1, "sTalksprites_Michael"], 
+				["playMusic", "musMidnight_Michael", 1], 
+				["fadeMusic", "musMidnight_Michael", 1, 0]
+			]
+		],
+		
+		["Pardon me, but...you ARE the night watchman at this location, yes?", "Hooded Man"],
+		["(Sheesh, this guy looks like he's been roughed up real bad! ...Though I suppose I'm not one to judge.)", "Jeremy"],
+		["Yep, that's me! And you are?", "Jeremy"],
+		["_func", [["setActor", 4]]],
+		["Ah, where are my manners?", "Hooded Man"],
+		["_func", [["setActor", 1]]],
+		["My name is Michael. Nice to meet you.", "Michael"],
+		["Jeremy! It's a pleasure!", "Jeremy"],
+		["(For as scary-looking as he is, he's at least got good manners!)", "Jeremy"],
+		["_func", [["setActor", 0]]],
+		["Pardon my sudden appearance, it's just that...there was something I wished to ask of you.", "Michael"],
+		["Well, whatever you need, I'd be happy to help! What's up?", "Jeremy"],
+		["_func", [["setActor", 1]]],
+		["Do you recognize this?", "Michael"],
+		["Out from his dingy sweater, Michael presents something familiar...", ""],
+		["...It's that Freddy mask you pried from the puppet's hands last night!", ""],
+		["Oh! I didn't know you had one of those too!", "Jeremy"],
+		["Pretty cool, huh? I found one myself last night!", "Jeremy"],
+		["_func", [["setActor", 0]]],
+		["...Yes, I know. This IS the one you found last night.", "Michael"],
+		["...Oh! Neat!", "Jeremy"],
+		
+		["_func", [["setActor", 2]]],
+		["...Regardless.", "Michael"],
+		["_func", [["setActor", 5]]],
+		["I just couldn't help but wonder what use you would have for something like this, knowing the hoops you must've jumped through to get it.", "Michael"],
+		["I just thought it looked important! If you really need it, I wouldn't mind letting you have it.", "Jeremy"],
+		["...Though, why DO you need it, anyway?", "Jeremy"],
+		["_func", [["setActor", 0]]],
+		["...Ah, right then, I suppose I never did explain myself, did I?", "Michael"],
+		["_func", [["setActor", 4]]],
+		["You see, as for myself...I suppose you could say I have a...loose end or two to tie up. A bit of a personal score to settle.", "Michael"],
+		["_func", [["setActor", 3]]],
+		["And in order to do so...I need these masks. All four of them.", "Michael"],
+		["Ooh, are you hosting some sort of Halloween party?", "Jeremy"],
+		["_func", [["setActor", 0]]],
+		["...Sure. I suppose you could call it that.", "Michael"],
+		["_func", [["setActor", 2]]],
+		["If you intend to continue visiting the other abandoned Freddy's locations as you have been already, you should quickly find the rest.", "Michael"],
+		["_func", [["setActor", 5]]],
+		["I simply ask that you continue to collect them all and bring them to me.", "Michael"],
+		["Well, I suppose I could, especially if they'd help you out!", "Jeremy"],
+		["Though, if I do...will I have to deal with those scary robots again?", "Jeremy"],
+		["_func", [["setActor", 2]]],
+		["...Yes, unfortunately so. The endoskeletons are...very protective.", "Michael"],
+		["_func", [["setActor", 0]]],
+		["Though, if you do choose to collect them regardless...", "Michael"],
+		["_func", [["setActor", 1]]],
+		["...Know that you'd be making an old friend of mine very, very happy.", "Michael"],
+		["_func", [["setActor", 3]]],
+		["I trust you to make the right decision.", "Michael"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Michael", 0, 1000]
+			]
+		],
+		
+		["...And, just as suddenly as he appeared, the mysterious hooded man disappeared into the darkness.", ""],
+		["Strange guy...", "Jeremy"],
+		["Those robots WERE scary, but if it would mean helping someone in need...", "Jeremy"],
+		["...Oop, right! I gotta get going! There's salvages to be made!", "Jeremy"],
+		["_func", [["salvage"]]]
+	]
+} 

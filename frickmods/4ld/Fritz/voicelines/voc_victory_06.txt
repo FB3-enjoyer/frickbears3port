@@ -1,0 +1,3 @@
+[
+	["Yes, yes, the exit is all fine and dandy...", 0], ["But I can keep going and come back later, yes?", 2.9]
+]

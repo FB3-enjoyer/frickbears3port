@@ -1,0 +1,59 @@
+{"DIALOGUE":
+	[
+		["Can you guess who it is?", ""],
+		["_func",
+			[
+				["addActor", 1, "sTalksprites_Vanny"], 
+				["playMusic", "musMidnight_Vanny", 1], 
+				["fadeMusic", "musMidnight_Vanny", 1, 0]
+			]
+		],
+		
+		["Third verse, same as the first! I'm so happy, I could burst!", "White Rabbit"],
+		["After all, things could have gone worse. I could be leaving here in a hearse!", "Fritz"],
+		["_func", [["setActor", 2]]],
+		["...Yeah, no, don't rhyme. That's MY thing, sweetie.", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["Anywhooo~, GREAT work so far! You've been hauling these little delights into my plush mittens like it's nothing!", "White Rabbit"],
+		["_func", [["setActor", 4]]],
+		["...You didn't need to bring it back outside with you, though.", "White Rabbit"],
+		["Indeed, Scrap Baby is stood right behind you as you have this conversation.", ""],
+		["Ah! My apologies. I figured I'd need to show proof of my efforts.", "Fritz"],
+		["Either way, it's...quite interesting, isn't it?", "Fritz"],
+		["_func", [["setActor", 2]]],
+		["Interesting? Interesting how?", "White Rabbit"],
+		["Well, I'd generally consider myself well-versed in this company's design choices, but...", "Fritz"],
+		["...This clown. This clown is something I've NEVER seen.", "Fritz"],
+		["_func", [["setActor", 5]]],
+		["Oh, believe me, barely ANYONE has. You can consider yourself lucky in that regard!", "White Rabbit"],
+		["You fiddle with the animatronic's exterior, careful not to prick your fingers on any of its many stray wires.", ""],
+		["Unmistakably Fazbear crafted, or at least a subsidiary...these design choices were something only they would be bold enough to make.", "Fritz"],
+		["The decision to ditch the rubber masks was a risky one. Could've lead to much higher repair costs if things happened to go south...", "Fritz"],
+		
+		["_func", [["setActor", 2]]],
+		["...Gosh, you really did your homework, huh?", "White Rabbit"],
+		
+		["_func", [["fadeOut", 4]]],
+		
+		["...But you're not listening.", ""],
+		["You give the animatronic's wheels a quick flick, but they do not spin...", ""],
+		["You run the design through your head a thousand times, trying to decipher what it was intended to be, before realizing...", ""],
+		["...Nothing fits.", ""],
+		["The wiring isn't just frayed - it's out of place entirely. Desperately holding together an endoskeleton to which it does not belong.", ""],
+		["Who put this thing together? Why was it where you found it? ...How does SHE know about it?", ""],
+		["But before you can speak up to ask...", ""],
+		["_delay", 120],
+		
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Vanny", 0, 1000],
+				["fadeIn", -1]
+			]
+		],
+		
+		["...She's already gone.", ""],
+		["...And you cannot wait for tomorrow.", ""],
+		["_func", [["salvage"]]]
+	]
+} 

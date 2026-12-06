@@ -1,0 +1,3 @@
+[
+	[ "...Okay. I'm ready.", 0], ["I deserve this.", 2.5]
+]

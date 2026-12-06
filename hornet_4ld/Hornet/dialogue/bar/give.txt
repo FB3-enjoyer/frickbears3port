@@ -1,0 +1,22 @@
+{
+	"Jeremy":
+	[
+		["Should I be concerned with the amount of bandages on your face?", "Hornet"],
+		["Well I mean- It's just-", "Jeremy"],
+		["I-it's fine! Just healing from a minor injury, hehe...", "Jeremy"],
+		["...Do you receive minor injuries often?", "Hornet"],
+		["Please don't make me answer that.", "Jeremy"],
+		["Understood. Shall we go?", "Hornet"],
+	],
+	"Michael":
+	[
+		["It is unfortunate to see you in a place like this.", "Hornet"],
+		["Sometimes it feels like I was here once before.", "Michael"],
+		["But... It feels like a faint memory. The pain is what I can sense with ease.", "Michael"],
+		["What could have happened for you to end up like this?", "Hornet"],
+		["It's... a lot.", "Michael"],
+		["Then come with me. I do not mind listening while we fight back against our foes.", "Hornet"],
+		["Hah... That sounds great.", "Michael"],
+	],
+
+} 

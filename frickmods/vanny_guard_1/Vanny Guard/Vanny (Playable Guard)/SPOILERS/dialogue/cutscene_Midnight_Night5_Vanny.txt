@@ -1,0 +1,60 @@
+{"DIALOGUE":
+	[
+		["_func",
+			[
+				["addActor", 1, "sTalksprites_Vanny"], 
+				["playMusic", "musMidnight_Vanny", 1], 
+				["fadeMusic", "musMidnight_Vanny", 1, 0]
+			]
+		],
+		
+		["...Oh, you beautiful, BEAUTIFUL little thing, you!", "White Rabbit"],
+		["_func", [["setActor", 3]]],
+		["You really got them...ALL of them...", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["Oh, I'm so happy, I could HUG you!", "White Rabbit"],
+		["I'm not that much of a hugs person, but thanks.", "Vanny"],
+		["...Now tell me, what is your plan all about?", "Vanny"],
+		["_func", [["setActor", 4]]],
+		["...My plan?", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["OH, right! Teehee, I nearly forgot!", "White Rabbit"],
+		["_func", [["setActor", 6]]],
+		["I could tell you...", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["...If you can give me a day.", "White Rabbit"],
+		["Ugh...", "Vanny"],
+		["(Why won't she tell me already?! We have the same plan, no?)", "Vanny"],
+		["_func", [["setActor", 2]]],
+		["C'mon, don't make that face! My plan is something WAY better that yours!", "White Rabbit"],
+		["_func", [["setActor", 6]]],
+		["Once you get it, you'll feel like your whole life has been leading up to it! It's...it's priceless!", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["I'd even go as far to say it's to DIE for!", "White Rabbit"],
+		["...Better than mine?! and also... 'DIE for'???", "Vanny"],
+		["_func", [["setActor", 2]]],
+		["Oh, calm down, it's only a joke...but yeah, my plan is better than yours even if you didn't tell me your plan.", "White Rabbit"],
+		["_func", [["setActor", 0]]],
+		["Really though, come back here tomorrow, 12 AM. You will NOT wanna miss what I have for you.", "White Rabbit"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Vanny", 0, 1000]
+			]
+		],
+		
+		["And so, the white rabbit that oddly looks like you disappeared into the darkness...for what may be the final time.", ""],
+		["Better than my plan?!", "Vanny"],
+		["...I swear if her plan is to make an abomination of an animatronic, I'll scream!", "Vanny"],
+		["...Wait...that was my plan to begin with...whatever!", "Vanny"],
+		
+		["_split", false, "HasTalbert", true, 
+			[
+				["_money"]
+			],	
+			[
+				["_func", [["night6", "vanny"]]]
+			]
+		]
+	]
+} 

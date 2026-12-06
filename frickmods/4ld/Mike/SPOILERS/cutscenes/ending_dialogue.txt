@@ -1,0 +1,23 @@
+{
+	"DIALOGUE":
+		[
+			"...Listen, kid.",
+                    "I don't know anything about what it must be like to be stuck here for so long.",
+                    "I don't know what's on the other side... [And I sure as hell don't know how to handle children...]",
+                    "...But whatever you end up facing there, it can't be any worse than spending an eternity here, right?",
+                    "I've only been here a week and I already hate this place. I can't imagine how you've felt being trapped here.",
+                    "...And, hey, it's not like you have to go it alone, right? Your friends'll go with you.",
+                    "I...",
+                    "...",
+                    "...Look. I can't say for sure.",
+                    "But you still care about them, right? Don't you think they deserve better than to be stuck in a place like this?",
+                    "Maybe they'll be mad. Maybe they'll need some time away.",
+                    "If they do...you'll just have to work on yourself for them. You'll find it in yourself to become a better person, for their sake.",
+                    "Trust me, kid. As long as you have someone out there to keep fighting for...that's all you need.",
+                    "You gotta do what's best for them.",
+                    "Heh...well, hopefully not too soon.",
+                    "...But you take care of yourself until then, alright?"
+		],
+	"FIRST_PERSON":"true",
+	"PHOTO_CAPTION":"After everything, Mike was just happy to finally spend some time at home."
+} 

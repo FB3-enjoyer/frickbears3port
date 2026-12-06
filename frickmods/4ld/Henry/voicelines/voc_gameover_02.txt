@@ -1,0 +1,3 @@
+[
+	[ "It was all too much to bear." , 0 ]
+]

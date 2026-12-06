@@ -1,0 +1,6 @@
+{
+	"FULL_NAME": "Strings",
+	"DEV_NOTES": "Strings was pretty close to being cut in favor of other guards...although we decided to squeeze him in anyway after seeing the surprising amount of fan demand for him. His personality's based on his sticky notes from the original Popgoes, and him being generally anxious and sporadic is based on the fact that he has a dedicated panic meter.",
+	"DESCRIPTION": "Paranoid. Alert! SPORADIC! These words describe Strings, full name Sec-Strings, who was once a lifeless dreamcatcher doll, made by a man riddled with paranoia to fend off his own night terrors. As his worries tore his life apart, he sought advice, any kind of guidance, anyone to simply listen to him... and from that desire, Strings gained sentience. But Strings was not the objective, perfect problem solver he desired - Strings was curious, and the endless possibilities of life overwhelmed him, unable to act or advise without considering every little possibility... and Strings found himself wrought with the same paranoia as his creator. Though relegated to a security droid, Strings never was stripped of his sentience... nor his curiosity. And as he learned the full origins of his creation, Strings learned to keep one lesson close to his chassis: Paranoia is no excuse for cowardice.",
+	"VACredit": "RedTv53"
+}

@@ -1,0 +1,3 @@
+[
+	["Y'know, come to think of it...", 0], ["Nothing's stopping me from jumping back down and doing this all again, is there?", 1.4]
+]

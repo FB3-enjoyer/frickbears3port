@@ -1,0 +1,33 @@
+{"DIALOGUE":
+	[
+		["...Time is a scary thing.", "Fritz"],
+        ["No matter what we do, time won't wait for us.", "Fritz"],
+        ["Whether we're out in the yard, unaware of its presence, or watching it slowly tick away on the clock overhead...", "Fritz"],
+        ["...Time will not stop.", "Fritz"],
+        ["...So why should we?", "Fritz"],
+        ["..Why should we sit in contempt, willing to let this idea of \"eternity\" frighten us?", "Fritz"],
+        ["Why shouldn't we take action? Make time catch up with us?", "Fritz"],
+        ["Complacency is tempting, yes, but could you just DREAM of what may come next?", "Fritz"],
+        ["What if there's MORE on the other side? What if there's something NEW?", "Fritz"],
+        ["...B-But...", "Cassidy"],
+        ["...What if it's...what if it's just more suffering? What if it hurts?", "Cassidy"],
+        ["Then we'll let it hurt. We'll let it TRY.", "Fritz"],
+        ["We'll push beyond whatever waits for us, heads to the sky!", "Fritz"],
+        ["You and I have survived more than death itself. I'd like to see it TRY and make us hurt!", "Fritz"],
+        ["We've felt more than pain. We've felt pride. We've felt dread.", "Fritz"],
+        ["And now, there's nothing left for you here...", "Fritz"],
+        ["...But there's EVERYTHING beyond.", "Fritz"],
+        ["No more dingy backrooms, no more greasy floors...and no more hideous nightguards!", "Fritz"],
+        ["Seriously, talk about low standards! Have you SEEN the last guy they hired?", "Fritz"],
+        ["...Hehe...", "Cassidy"],
+        ["No, really! Have you seen that big red clown hair of his? His weirdo rat eyes? And the way he WALKS?", "Fritz"],
+        ["...Heheh, an- and his shabby tie! And his grimy shirt!", "Cassidy"],
+        ["Oh my god, has he even HEARD of a shower?", "Fritz"],
+        ["Hehehahaha!", "Cassidy"],
+        ["...Gosh, now I REALLY feel bad about trying to kill you.", "Cassidy"],
+        ["Eh, so has everyone else in this building. I'm used to it.", "Fritz"],
+        ["Now... You've got somewhere to be, don't you?", "Fritz"],
+        ["...Haha, yeah...", "Cassidy"],
+        ["It's...", "Cassidy"]
+	]
+}

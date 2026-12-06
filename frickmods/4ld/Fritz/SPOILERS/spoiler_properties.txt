@@ -1,0 +1,9 @@
+{
+	"new_cassidy_dialogue": "true",
+	
+	"molten_freddy": [["Incredible form...just who might you be?", "Fritz"]],
+	"circus_baby": [["_skip"], ["Hm? Oh, did I say that? I'm sorry, I wasn't exactly paying-", "Fritz"]],
+	"animdude": [["Hello yourself.", "Fritz"], ["Nice tie.", "Animdude"], ["Ah, thanks! It's not mine.", "Fritz"]],
+	"popgoes": [["If I did, would that make you myPOPGOES?", "Fritz"]],
+	"rodney": [["Oh yeah, right! You're a big star!", "Fritz"], ["...Who are you again?", "Fritz"]]
+}

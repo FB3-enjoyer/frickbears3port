@@ -1,0 +1,11 @@
+{
+	"DIALOGUE":["Hi! The name's Tipsy Bird!",
+		"I'm the mascot and a waitress at the Jr's Location.",
+		"Now you might be wondering: 'Tipsy, what's a gal like you doing in a place like this?'",
+		"The answer is...odd...basically the restaurant closed temporarly...",
+		"Due to an accident with the drinks a 'certain bird' caused.",
+		"And so they told me to get a job here.",
+		"Wait...",
+		"Were they talking about me...? Did they lied to me and kicked me out?!-"],
+	"FIRST_PERSON":"true"
+} 

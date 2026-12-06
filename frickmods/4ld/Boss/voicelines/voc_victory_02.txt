@@ -1,0 +1,3 @@
+[
+	[ "Hail to the king, baby!", 0], ["*LAUGHTER*", 1.7]
+]

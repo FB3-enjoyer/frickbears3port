@@ -1,0 +1,34 @@
+{"DIALOGUE":
+	[
+		["...You gotta be kidding me.", "Vanessa"],
+		["_func",
+			[
+				["addActor", 2, "sTalksprites_Vanny"], 
+				["playMusic", "musMidnight_Vanny", 1], 
+				["fadeMusic", "musMidnight_Vanny", 1, 0]
+			]
+		],
+		
+		["What's with that look? We're on the same page here, aren't we?", "White Rabbit"],
+		["_func", [["setActor", 0]]],
+		["If you really hated me that much, I doubt you'd be going along with my plan.", "White Rabbit"],
+		["...Just go away.", "Vanessa"],
+		["_func", [["setActor", 2]]],
+		["Jeez, you're such a sourpuss, you know that?", "White Rabbit"],
+		["_func", [["setActor", 3]]],
+		["Oh well, you can be that way now...but I know you'll come around.", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["...So I guess I'll see you then, sweetheart~!", "White Rabbit"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Vanny", 0, 1000]
+			]
+		],
+		
+		["And so, the white rabbit disappeared into the darkness yet again.", ""],
+		["...", "Vanessa"],
+		["...Right. I have a job to do.", "Vanessa"],
+		["_func", [["salvage"]]]
+	]
+} 

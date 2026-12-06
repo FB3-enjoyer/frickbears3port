@@ -1,0 +1,15 @@
+{
+	"DIALOGUE":["Hello there! My name's Jeremy. Jeremy Fitzgerald!",
+                    "Now, you may be wondering, 'Gosh Jeremy, what's a fella like you doing working at a place like this?'",
+                    "Well, it's quite simple, really! My tuition won't pay for itself, so I figured it was the perfect time to get a summer job.",
+                    "...Well, ANOTHER summer job. The last couple never seemed to end well...",
+                    "First there was that time that old lady's nails almost poked my eye out, and that time I spilled that scalding hot coffee all over my face...",
+                    "...Then that mishap with the knives, THAT was a close one, and that one time the car I was chauffeuring got hijacked...",
+                    "...And that accident I got into during that OTHER chauffeuring job that sent me hurtling through the windshield towards that old lady...",
+                    "...Who was carrying a big tray of hot coffee and knives...",
+                    "But on the bright side, my time in the hospital gave me plenty of time to send out applications, and wouldn't you know it, this one got accepted!",
+                    "I'm confident that this will finally be the one! A kiddie pizza place is just about as safe as it gets, after all.",
+                    "And hey, you know what they say - thirteenth time's the charm!",
+                    "...Oh, right, what am I doing standing out here in the rain? There's mascots to be monitored!"],
+	"FIRST_PERSON":"true"
+} 

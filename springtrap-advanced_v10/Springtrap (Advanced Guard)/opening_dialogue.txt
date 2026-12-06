@@ -1,0 +1,16 @@
+{
+	"DIALOGUE":["I go by many names...",
+		"But one name has always been common among them...",
+		"Springtrap...",
+		"For years, I've rotten in that old safe room...",
+		"But now, after all this time, I have returned...",
+		"Too finally exact my revenge...",
+		"...Until I made one mistake.",
+		"Turns out killing a guy who has a JOB was not my best idea.",
+		"Now I have to fill his place in so no one will find out.",
+		"Of all jobs he could've picked, He chose the one with the Big Brown Bear Himself.",
+		"I'm honestly not too fond with this place, not after LAST time.",
+		"But, If it just means keeping a low profile, so be it.",
+		"Let's just hope even 'they' won't recognise me."],
+	"FIRST_PERSON":"true"
+} 

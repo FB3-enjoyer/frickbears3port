@@ -1,0 +1,9 @@
+{
+	"new_cassidy_dialogue": "true",
+	
+	"molten_freddy": [["Uh...what ARE you, exactly?", "Vanessa"]],
+	"circus_baby": [["_skip"], ["Huh? Wait, no, I never said-", "Vanessa"]],
+	"animdude": [["Hey?", "Vanessa"], ["Nice hat.", "Animdude"], ["Uh...thanks.", "Vanessa"]],
+	"popgoes": [["If I did, would that make you myPOPGOES?", "Vanessa"]],
+	"rodney": [["Uh...am I...supposed to recognize you?", "Vanessa"]]
+}

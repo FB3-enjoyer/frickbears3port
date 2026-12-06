@@ -1,0 +1,1 @@
+{"DIALOGUE":["Oh, um... I'm Cassie.","Gregory told me to check out this place.","He said I might get to meet some new animatronics here.","Not really sure what he meant, but I guess I'll take a look.","Looks pretty old...","Hopefully, this won't be a waste of time.","...","Alright, let's see what's inside."],"FIRST_PERSON":"true"}

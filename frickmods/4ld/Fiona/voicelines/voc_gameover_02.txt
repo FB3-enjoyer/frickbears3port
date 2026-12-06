@@ -1,0 +1,3 @@
+[
+	[ "Won't someone teach me how this touch screen device works...?" , 0 ], [ "There's so many buttons..." , 3.5 ]
+]

@@ -1,0 +1,3 @@
+[
+	[ "I win! I WIN!", 0], ["*LAUGHTER*", 1.9]
+]

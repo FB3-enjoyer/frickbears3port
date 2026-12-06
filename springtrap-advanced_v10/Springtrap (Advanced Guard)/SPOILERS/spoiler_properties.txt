@@ -1,0 +1,9 @@
+{
+	"new_cassidy_dialogue": "true",
+	
+	"molten_freddy": [["What the-?! How-?! What the heck did you guys become?!", "Springtrap"]],
+	"circus_baby": [["_skip"], ["I don't remember saying that, but-", "Springtrap"]],
+	"animdude": [["...Uh, hey?", "Springtrap"], ["Nice rabbit mask.", "Animdude"], ["...Thanks?", "Springtrap"]],
+	"popgoes": [["If I did, would that make you myPOPGOES? (this joke is getting old.)", "Springtrap"]],
+	"rodney": [["Big shot? Last I checked, No one ordered a Big Red Bird Animatronic. I don't even remember building you.", "Springtrap"]]
+}

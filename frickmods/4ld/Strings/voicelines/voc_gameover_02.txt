@@ -1,0 +1,3 @@
+[
+	[ "IT WAS BEARTRAPS!" , 0 ], [ "The unprecedented variable!" , 1.2 ], [ "MUST BUY MORE BEARTRAPS!" , 2.8 ]
+]

@@ -1,0 +1,25 @@
+{"DIALOGUE":
+	[
+        ["Bahaha! Easy peasy garlic squeezy! I owned those metalheads! In fact, I STILL own them! Legally! WAHAHA!!", "The Boss"],
+        ["...", "Old Man"],
+        ["Bah, can't wait to get out of this dump and get back to the dump I can make money off of!", "The Boss"],
+        ["Your jubilance is certainly palpable.", "Old Man"],
+        ["Do you...feel that you've learned anything from this?", "Old Man"],
+        ["Nyah? Learned anything...?", "The Boss"],
+        ["Oh, oh yeah! I learned that I should buy out this Candy's place! And maybe that Popgoes guy too!", "The Boss"],
+        ["I'll form a MEGA MONOPOLY on these joints! And when they stop being profitable, I'll sell 'em all for scrap!", "The Boss"],
+        ["Ka-POW! I'm a GENIUS!!", "The Boss"],
+        ["...I see.", "Old Man"],
+        ["You're...aware of this event's significance to your fate, surely.", "Old Man"],
+        ["To meet with the Angel is to lie your feats bare in the eyes of Judgement itself.", "Old Man"],
+        ["Your selflessness will dance alongside your vanity. Your ego will expose your greed and envies.", "Old Man"],
+        ["And if the Angel so sees fit, you may return to the life you once had...", "Old Man"],
+        ["Or face an eternity of a fate the mere thought neither of us may wish to entertain.", "Old Man"],
+        ["You may want to take this opportunity to reflect on your actions... as it may be the last chance you get.", "Old Man"],
+        ["...BAHAHAHAHA!! Oh, that's PRICELESS!! WAHAHAHAHAHAHA!!", "The Boss"],
+        ["Listen up, chump! I'll say it loud to get it through that cloak of yours!", "The Boss"],
+        ["I'm-a The Boss! I don't FEEL like dying yet, so I'm not letting death lay a finger on me!", "The Boss"],
+        ["Try and send me to Hell and I'll just climb out with my COLD GLOVED HANDS!! AAAHAAHAA!!", "The Boss"],
+        ["[...Is...Is he serious?]", "Old Man"],
+	]
+} 

@@ -1,0 +1,3 @@
+[
+	[ "Yeah, way to go!" , 0 ], [ "You murdered the fourteen-year-old!" , 0.9 ]
+]

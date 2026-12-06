@@ -1,0 +1,9 @@
+{
+	"DIALOGUE":
+		[
+			"...Listen, kid.",
+			"You gotta move onto greener pastures."
+		],
+	"FIRST_PERSON":"true",
+	"PHOTO_CAPTION":"Tipsy finally got her job at Jr's back, and she learned to NEVER get wasted in front of customers ever again!"
+} 

@@ -1,0 +1,28 @@
+{
+	"DIALOGUE":
+		[
+			"...Time is a scary thing.",
+                    "No matter what we do, time won't wait for us.",
+                    "Whether we're out in the yard, unaware of its presence, or watching it slowly tick away on the clock overhead...",
+                    "...Time will not stop.",
+                    "...So why should we?",
+                    "..Why should we sit in contempt, willing to let this idea of \"eternity\" frighten us?",
+                    "Why shouldn't we take action? Make time catch up with us?",
+                    "Complacency is tempting, yes, but could you just DREAM of what may come next?",
+                    "What if there's MORE on the other side? What if there's something NEW?",
+                    "Then we'll let it hurt. We'll let it TRY.",
+                    "We'll push beyond whatever waits for us, heads to the sky!",
+                    "You and I have survived more than death itself. I'd like to see it TRY and make us hurt!",
+                    "We've felt more than pain. We've felt pride. We've felt dread.",
+                    "And now, there's nothing left for you here...",
+                    "...But there's EVERYTHING beyond.",
+                    "No more dingy backrooms, no more greasy floors...and no more hideous nightguards!",
+                    "Seriously, talk about low standards! Have you SEEN the last guy they hired?",
+                    "No, really! Have you seen that big red clown hair of his? His weirdo rat eyes? And the way he WALKS?",
+                    "Oh my god, has he even HEARD of a shower?",
+                    "Eh, so has everyone else in this building. I'm used to it.",
+                    "Now... You've got somewhere to be, don't you?"
+		],
+	"FIRST_PERSON":"true",
+	"PHOTO_CAPTION":"Fritz would never be truly admired for his boundless intellect... But he doesn't mind. He's found another way to be immortalized."
+} 

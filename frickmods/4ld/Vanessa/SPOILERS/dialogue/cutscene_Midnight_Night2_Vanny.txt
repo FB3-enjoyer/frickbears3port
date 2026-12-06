@@ -1,0 +1,48 @@
+{"DIALOGUE":
+	[
+		["Phew, another shift down...", "Vanessa"],
+		["An old place like this can only have so many new tricks. I should get used to things in no time.", "Vanessa"],
+		["_skip"],
+		["In fact, now that I've seen all this location's animatronics, there shouldn't be any surprises from here on-.", "Vanessa"],
+		["_func",
+			[
+				["addActor", 1, "sTalksprites_Vanny"], 
+				["playMusic", "musMidnight_Vanny", 1], 
+				["fadeMusic", "musMidnight_Vanny", 1, 0]
+			]
+		],
+		
+		["Ah, THERE you are~!", "White Rabbit"],
+		["...", "Vanessa"],
+		["_func", [["setActor", 3]]],
+		["...Sheesh, really giving me the silent treatment, huh? Some way to treat a fellow fan...", "White Rabbit"],
+		["...Leave. Now.", "Vanessa"],
+		["I know who you are. You're not welcome here.", "Vanessa"],
+		["_func", [["setActor", 2]]],
+		["Aww, what a buzzkill! I had a whole spiel prepared and everything...", "White Rabbit"],
+		["_func", [["setActor", 3]]],
+		["...But somethin' tells me you don't need persuading anyway. Mweeheehee...", "White Rabbit"],
+		["What are you implying?", "Vanessa"],
+		["_func", [["setActor", 2]]],
+		["What do you THINK I'm implying?", "White Rabbit"],
+		["_func", [["setActor", 0]]],
+		["You and I both know exactly who you went out of your way to salvage last night, after all~...", "White Rabbit"],
+		["...", "Vanessa"],
+		["...I said leave.", "Vanessa"],
+		["_func", [["setActor", 2]]],
+		["Alright, alright, I'll get out of your hair...", "White Rabbit"],
+		["_func", [["setActor", 3]]],
+		["I'm sure we'll be crossing paths again soon anyway. Teehee...", "White Rabbit"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Vanny", 0, 1000]
+			]
+		],
+		
+		["...And, just as suddenly as she appeared, the mysterious white rabbit disappeared into the darkness.", ""],
+		["...", "Vanessa"],
+		["...I can't let it get to me. I have a job to do.", "Vanessa"],
+		["_func", [["salvage"]]]
+	]
+} 

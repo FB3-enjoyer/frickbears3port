@@ -1,0 +1,3 @@
+[
+	[ "It wasn't supposed to be like this.", 0], ["Now it's all a mess...", 2.5]
+]

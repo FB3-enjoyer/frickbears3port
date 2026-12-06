@@ -1,0 +1,3 @@
+[
+	[ "I'm on a hot streak, baby! YEAH!" , 0 ], [ "But not too hot. Just..." , 3.4 ], [ "Just kinda warm." , 5.3 ]
+]

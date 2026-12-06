@@ -1,0 +1,3 @@
+[
+	[ "I'll never give into despair!" , 0 ], [ "I just gotta BELIEVE!" , 1.8 ]
+]

@@ -1,0 +1,3 @@
+[
+	[ "I don't wanna die...", 0], ["PLEASE don't let me die...!", 2.6]
+]

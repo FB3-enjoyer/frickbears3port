@@ -1,0 +1,32 @@
+{"DIALOGUE":
+	[
+		["Hey, kiddo...", "DustBun"],
+		["Uhm...I don't really know how it feels to be here for a VERY long time....", "DustBun"],
+		["And...I don't know what's on the other side either...", "DustBun"],
+		["...But whatever you'll face on the other side...I just hope it isn't worse than being here...", "DustBun"],
+		["(God I'm not good at talking with children...)", "DustBun"],
+		["But...your friends will go with you!...No...?", "DustBun"],
+		["...But, after all that I did...", "Cassidy"],
+		["...Would they even st-still want to be my friends anymore?", "Cassidy"],
+		["Uhm...", "DustBun"],
+		["...", "DustBun"],
+		["...I'm not entirely sure...", "DustBun"],
+		["But you care for them, no...?", "DustBun"],
+		["I think they'll be mad at first...but you gotta give them time.", "DustBun"],
+		["If...they are mad. You just need to become a better person for them.", "DustBun"],
+		["You...", "DustBun"],
+		["You just need to do what's best for them.", "DustBun"],
+		["I...", "Cassidy"],
+		["...", "Cassidy"],
+		["...You're right.", "Cassidy"],
+		["It...it isn't right to keep them all down here.", "Cassidy"],
+		["...It isn't right to keep myself down here.", "Cassidy"],
+		["Whatever's there for us after everything's over...they're still my friends. At least, I still believe that...", "Cassidy"],
+		["...Still, I...I don't like saying goodbye.", "Cassidy"],
+		["I'll...I'll see you again someday, won't I?", "Cassidy"],
+		["Uhm...maybe not TOO soon...eheh...", "DustBun"],
+		["...But, really, take care of yourself, kiddo.", "DustBun"],
+		["...Haha, yeah...", "Cassidy"],
+		["It's...", "Cassidy"]
+	]
+}

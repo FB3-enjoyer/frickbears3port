@@ -1,0 +1,77 @@
+{"DIALOGUE":
+	[
+		["...It seems someone's outside.", "Toy Chica"],
+		["_func",
+			[
+				["addActor", 1, "sTalksprites_Michael"], 
+				["playMusic", "musMidnight_Michael", 1], 
+				["fadeMusic", "musMidnight_Michael", 1, 0]
+			]
+		],
+		
+		["Pardon me, but... are YOU the night watchman at this location?", "Hooded Man"],
+		["(Oh, this guy looks a little... odd.)", "Toy Chica"],
+		["Yup! The name is Toy Chica!", "Toy Chica"],
+		["_func", [["setActor", 4]]],
+		["Ah, so you ARE an animatronic, how strange.", "Hooded Man"],
+		["_func", [["setActor", 1]]],
+		["Regardless, my name is Michael.", "Michael"],
+		["Nice to meet you.", "Toy Chica"],
+		["_func", [["setActor", 0]]],
+		["Yes...there is something I want to ask of you.", "Michael"],
+		["Oh, anything I can help with?", "Toy Chica"],
+		["_func", [["setActor", 1]]],
+		["Do you recognize this?", "Michael"],
+		["Out from his dingy sweater, Michael presents something familiar...", ""],
+		["...It's that Freddy mask you pried from the puppet's hands last night!", ""],
+		["Oh hey, yeah! You mean...?", "Toy Chica"],
+		["Wait, how'd you get that, I had that in my office?", "Toy Chica"],
+		["_func", [["setActor", 2]]],
+		["I would've thought even you newer hires would remember to keep the entrances locked...", "Michael"],
+		["Especially an animatronic like yourself.", "Michael"],
+		["_func", [["setActor", 3]]],
+		["Did your training go with the rest of the budget cuts?", "Michael"],
+		["I think my trainer died, actually.", "Toy Chica"],
+		
+		["_func", [["setActor", 2]]],
+		["...Regardless.", "Michael"],
+		["_func", [["setActor", 5]]],
+		["I just couldn't help but wonder what use you would have for something like this, knowing the hoops you must've jumped through to get it.", "Michael"],
+		["Well, it wasn't tHAT hard to get. Why do you want it, tho?", "Toy Chica"],
+		["_func", [["setActor", 0]]],
+		["...Right, I suppose I never did explain myself, did I?", "Michael"],
+		["_func", [["setActor", 4]]],
+		["You see, as for myself...I suppose you could say I have a...loose end or two to tie up. A bit of a personal score to settle.", "Michael"],
+		["_func", [["setActor", 3]]],
+		["And in order to do so...I need these masks. All four of them.", "Michael"],
+		["And you want me to find the rest?", "Toy Chica"],
+		["_func", [["setActor", 0]]],
+		["And bring them to me, yes.", "Michael"],
+		["_func", [["setActor", 2]]],
+		["If you intend to continue visiting the other abandoned Freddy's locations as you have been already, you should quickly find the rest.", "Michael"],
+		["_func", [["setActor", 5]]],
+		["I simply ask that you continue to collect them all and bring them to me.", "Michael"],
+		["Well, I'll gladly do it, but what do I get out of it?", "Toy Chica"],
+		["_func", [["setActor", 2]]],
+		["Why would you get anything out of this? You're an animatronic.", "Michael"],
+		["_func", [["setActor", 0]]],
+		["Just collect the masks as you're told.", "Michael"],
+		["_func", [["setActor", 1]]],
+		["...For the sake of my old friend.", "Michael"],
+		["_func", [["setActor", 3]]],
+		["I expect you to make the right decision.", "Michael"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Michael", 0, 1000]
+			]
+		],
+		
+		["...And, just as suddenly as he appeared, the mysterious hooded man disappeared into the darkness.", ""],
+		["What an odd guy.", "Toy Chica"],
+		["Tho I suppose if he's doing this to make a friend of his happy,", "Toy Chica"],
+		["The LEAST I could do is fetch those masks for him.", "Toy Chica"],
+		["Anyways, time for my next salvage job.", "Toy Chica"],
+		["_func", [["salvage"]]]
+	]
+} 

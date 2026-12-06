@@ -1,0 +1,1 @@
+[ [ "There's nothing to be nervous about sweetie." , "I dont bite" , "Well, not unless you ask me to. hmhm~" ] , [ 0 , 2.5 , 3.5] ]

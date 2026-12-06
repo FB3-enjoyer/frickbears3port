@@ -1,0 +1,18 @@
+{
+	"DIALOGUE":
+		[
+			"...Cassidy.",
+			"We've all done bad things in our lives...",
+			"...But, that shouldn't make us who we are.",
+			"We may be broken, But we are much more than that.",
+			"We can still change our ways, We can still repair what has been broken...",
+			"We... can still fix ourselves.",
+			"...",
+			"...Here.",
+			"It may not look like it, but the yellow rabbit will right there to protect you, and your friends.",
+			"So whatever what happens, at least there's still someone who will look after you.",
+			"So, do you think you're ready?"
+		],
+	"FIRST_PERSON":"true",
+	"PHOTO_CAPTION":"No one knows what happened to the man in the rabbit suit, But I guess some mysteries are best left unsolved..."
+} 

@@ -1,0 +1,6 @@
+{
+	"FULL_NAME": "Vanessa Shelley",
+	"DEV_NOTES": "As you may have noticed, there's a bit of a running theme between all the playable night guards in that each sorta resembles one of the original four animatronics. While she probably looks like her counterpart the least of the four, Vanessa is meant to line up with Chica, taking design cues from Toy Chica specifically. See if you can guess who the others are supposed to line up with!",
+	"DESCRIPTION": "Vanessa stands out as one of the few employees from before the company buyout to still be around - not just as a Fazbear employee, but also just in general. Getting her start in the company's game division, she somehow found herself hired on as a security guard at their flagship location, despite having no previous qualifications. Even then, she quickly proved herself as a natural at the job, and has stuck with that position ever since. While she feels she should probably find a safer line of work, she's found it harder and harder to pry herself away from the company as time has gone on. What could it be that tethers her to this chain...?",
+	"VACredit": "angelfaise"
+} 

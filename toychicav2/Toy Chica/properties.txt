@@ -1,0 +1,64 @@
+{
+	"player_height": 48,
+	"player_sneak_height": 16,
+	
+	"maze_rules_poster": [["...I don't even wanna think about what happened for that fourth one to be there.", "Toy Chica"]],
+	"maze_newspaper_1": [["...It went bankrupt? Well that explains a lot.", "Toy Chica"]],
+	"maze_newspaper_2": [["...They got the wrong cake?! Wow, they really deserved getting shut down.", "Toy Chica"]],
+	"maze_newspaper_3": [["...I mean, I guess the name's pretty funny.", "Toy Chica"]],
+	
+	"upgrade_cadet_story": [["Wait a minute, isn't this just Jack and the Beanstalk. You're telling me Jack and the Beanstalk.", "Toy Chica"],
+		["YOU ASKED FOR A STORY. I AM TELLING YOU A STORY. I DO NOT SEE THE ISSUE.", "Upgrade Cadet"],
+		["I was just expecting a new story, you know?", "Toy Chica"],
+		["YOU SHOULD HAVE SPECIFIED THAT WHEN YOU PAID FOR A STORY.", "Upgrade Cadet"],
+		["Fair enough, keep going then.", "Toy Chica"]],
+	"withered_bonnie": "animatrónica nalgosa de Chica",
+	"bb_quiz_answer": "Rogue Animatronic",
+	"helpy": [["Well, I guess some help could-", "Toy Chica"]],
+	"psy_friend_fredbear_house": [["Wait, this someone's home? Why am I salvaging here?", "Toy Chica"]],
+	"dreadbear": [["YOU! THICK CHICA ROBOT!", "Dreadbear"]],
+
+"ability": 1,
+	"fld_parameters":
+	{
+		"animatronics":              [ 8, 16 ],
+		"unkillable_animatronics":   [ 2, 8, 12, 48, 52, 69 ],
+		"unblockable_animatronics":  [ 2, 8, 12, 48, 52, 69 ],
+		"upgrades":                  [ ],
+		"minigames":                 [ 1 , 2 , 8 ],
+		"consumables":               [ ],
+		"perma_challenge":           -1,
+		"extra_money":               -5,
+		
+		"boosted_animatronics":      [ 2, 8, 12, 48, 52, 69 ],
+		"boosted_shops":             [ ],
+		"disabled_shops":            [ 2 ],
+		"natural_regimen":           -1,
+
+		"upgrades_purchasable":      true,
+		"cartridges_purchasable":    true,
+		"consumables_purchasable":   true,
+
+		"starting_power":            100,
+		"starting_tokens":           0,
+		"minigame_token_multiplier": 1,
+		"blocked_token_multiplier":  1.5,
+		"minigame_power_gain":       0,
+
+		"power_bonus_multiplier":    1,
+		"token_bonus_multiplier":    1,
+		"salvage_bonus_multiplier":  1,
+
+		"shop_discount":             1.5,
+		
+		"power_rate":                1,
+		"temperature_rate":          1,
+		"aggro_multiplier":          1,
+		"starting_quota_increase":   0,
+		"nightly_quota_increase":    0,
+
+		"point_goal_base":           50,
+		"point_goal_nightly":        0,
+		"randomize_minigames":	     false,
+	}
+}

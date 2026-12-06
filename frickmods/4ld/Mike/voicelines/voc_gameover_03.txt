@@ -1,0 +1,3 @@
+[
+	[ "Whatever.", 0], ["I'm taking a nap.", 0.8]
+]

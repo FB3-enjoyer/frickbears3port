@@ -1,0 +1,40 @@
+{"DIALOGUE":
+	[
+		["Phew, that was...scary...", "DustBun"],
+		["_skip"],
+		["But now I can fianlly go home, and-.", "DustBun"],
+		["_delay", 120],
+		["_func", [["playSound", "sfxPhoneRing", 10, true]]],
+		["...Who's calling me?", "DustBun"],
+		["Oh...It's...the boss of this location?", "DustBun"],
+		["_func",
+			[
+				["stopSound", "sfxPhoneRing"],
+				["playSound", "sfxPhonePickup", 10, false]
+			]
+		],
+		["_delay", 120],
+		
+		["Ring ring! Hey, is this stupid thing on?", "The Boss"],
+		["_func", [["playMusic", "musMidnight_TheBoss", 0.5]]],
+		["Hey, part-time stooge! Great work tonight or whatever.", "The Boss"],
+		["Big news! Your good-for-nothing coworker isn't picking up his calls, so it looks like you get to work overtime!", "The Boss"],
+		["Huh?! O-overtime?! But I'm doing this job part-time!", "DustBun"],
+		["Bah, quit your whining! You're still getting paid for this, you know.", "The Boss"],
+		["Go to the address I sent you! Some chump will explain the rest when you get there.", "The Boss"],
+		["Good luck or whatever!", "The Boss"],
+		["_skip", true],
+		["There must be a-", "DustBun"],
+		["_delay", 120],
+		["_func",
+			[
+				["stopSound", "musMidnight_TheBoss"],
+				["playSound", "sfxPhonePickup", 10, false]
+			]
+		],
+		
+		["...I'm never gonna go home, am I?", "DustBun"],
+		["...Guess I'm working overtime even as a part-timer...*sighs*", "DustBun"],
+		["_func", [["salvage"]]]
+	]
+} 

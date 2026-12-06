@@ -1,0 +1,3 @@
+[
+	[ "WOAH! High score!", 0]
+]

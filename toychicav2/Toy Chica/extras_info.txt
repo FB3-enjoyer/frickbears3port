@@ -1,0 +1,6 @@
+{
+	"FULL_NAME":"Toy Chica (Guard Ver.)",
+	"DEV_NOTES":"Created by Hector Collector.\n\nThe game's style intrigued me deeply, especially Vanny and Toy Chica if I may be so vulnerable, and it made me want to check the game out. And then I saw it had mod support and I was hit with the immediate urge to draw someone over the Security Guards. And so I decided on Toy Chica cause I love her design and the thought of an Animatronic in a Security Guard uniform was realy funny lol",
+	"DESCRIPTION":"DEBUT: Five Nights at Frickbear's 3 Mod (2026)\n\nA lost, curious Toy Chica animatronic that both simultaneously found a security guard uniform and some how ended up wandering to the entrance of Frickbear's Pizzeria. Curiousity got the best of her and now she ended up working the Night Shift in someone else's place. And darn it, she's gonna make the best of it!",
+	"VACredit": "Frostee"
+}

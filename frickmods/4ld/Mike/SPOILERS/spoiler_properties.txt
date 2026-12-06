@@ -1,0 +1,9 @@
+{
+	"new_cassidy_dialogue": "true",
+	
+	"molten_freddy": [["What're you supposed to be!?", "Mike"]],
+	"circus_baby": [["_skip"], ["What? Wait, I didn't say anything about-", "Mike"]],
+	"animdude": [["...Uh, hey?", "Mike"], ["Nice vest.", "Animdude"], ["...Thanks?", "Mike"]],
+	"popgoes": [["If I did, would that make you myPOPGOES?", "Mike"]],
+	"rodney": [["...Big name? I've never heard of you.", "Mike"]]
+}
