@@ -824,7 +824,7 @@ function __fbCrashScreen(text, sending) {
         btn("Report on GitHub", function () {
             var first = (text.split("\n")[0] || "Crash").slice(0, 90);
             var body = "**What were you doing when it crashed?**\n\n\n**Crash report (filled in automatically):**\n```\n" + text.slice(0, 5000) + "\n```";
-            window.open("https://github.com/Reeyuki/frickbears3port/issues/new?title=" + encodeURIComponent("Crash: " + first) +
+            window.open("https://github.com/FB3-enjoyer/frickbears3port/issues/new?title=" + encodeURIComponent("Crash: " + first) +
                 "&body=" + encodeURIComponent(body), "_blank", "noopener");
         });
         btn("Reload game", function () { location.reload(); });
